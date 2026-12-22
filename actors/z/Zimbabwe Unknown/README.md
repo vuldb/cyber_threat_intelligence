@@ -9,11 +9,11 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Zimbabwe Unknown:
 
 * [US](https://vuldb.com/country/us)
-* [DE](https://vuldb.com/country/de)
 * [EG](https://vuldb.com/country/eg)
+* [CN](https://vuldb.com/country/cn)
 * ...
 
-There are 39 more country items available. Please use our online service to access the data.
+There are 30 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -96,13 +96,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-22, CWE-23 | Path Traversal | High
-2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
-3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-4 | T1059 | CWE-88, CWE-94 | Argument Injection | High
-5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-6 | ... | ... | ... | ...
+2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+3 | T1059 | CWE-88, CWE-94 | Argument Injection | High
+4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+5 | ... | ... | ... | ...
 
-There are 18 more TTP items available. Please use our online service to access the data.
+There are 16 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -125,37 +124,33 @@ ID | Type | Indicator | Confidence
 13 | File | `/admin/emp-profile-avatar.php` | High
 14 | File | `/Admin/facilitator.php` | High
 15 | File | `/admin/index.php` | High
-16 | File | `/admin/index2.html` | High
-17 | File | `/admin/manage-pages.php` | High
-18 | File | `/admin/registration.php` | High
-19 | File | `/admin/reservation.php` | High
-20 | File | `/Admin/sports.php` | High
-21 | File | `/admin/view-appointment.php` | High
-22 | File | `/advanced-tools/nova/bin/netwatch` | High
-23 | File | `/ajax.php?action=save_ticket` | High
-24 | File | `/api/file/downloadUrl` | High
-25 | File | `/Api/TinyMce/UploadAjaxAPI.ashx` | High
-26 | File | `/api/user/update` | High
-27 | File | `/apilog.php` | Medium
-28 | File | `/appointment-history.php` | High
-29 | File | `/App_Resource/UEditor/server/upload.aspx` | High
-30 | File | `/assets/editNotes.php` | High
-31 | File | `/auth_pic.cgi` | High
-32 | File | `/cancelbookingpatient.php` | High
-33 | File | `/category.php` | High
-34 | File | `/cgi-bin/account_mgr.cgi?cmd=cgi_user_add` | High
-35 | File | `/cgi-bin/cstecgi.cgi` | High
-36 | File | `/cgi-bin/myMusic.cgi` | High
-37 | File | `/changeimage1.php` | High
-38 | File | `/ClickAndBanexDemo/admin/admin.asp` | High
-39 | File | `/cms/templates/templatesAssetsEditor` | High
-40 | File | `/CMSInstall/install.aspx` | High
-41 | File | `/Code/loginnew.php` | High
-42 | File | `/Code/sc_login.php` | High
-43 | File | `/com/esafenet/servlet/document/CDGAuthoriseTempletService.java` | High
-44 | ... | ... | ...
+16 | File | `/admin/manage-pages.php` | High
+17 | File | `/admin/registration.php` | High
+18 | File | `/admin/reservation.php` | High
+19 | File | `/Admin/sports.php` | High
+20 | File | `/admin/view-appointment.php` | High
+21 | File | `/advanced-tools/nova/bin/netwatch` | High
+22 | File | `/ajax.php?action=save_ticket` | High
+23 | File | `/api/file/downloadUrl` | High
+24 | File | `/Api/TinyMce/UploadAjaxAPI.ashx` | High
+25 | File | `/api/user/update` | High
+26 | File | `/appointment-history.php` | High
+27 | File | `/App_Resource/UEditor/server/upload.aspx` | High
+28 | File | `/assets/editNotes.php` | High
+29 | File | `/cancelbookingpatient.php` | High
+30 | File | `/category.php` | High
+31 | File | `/cgi-bin/account_mgr.cgi?cmd=cgi_user_add` | High
+32 | File | `/cgi-bin/cstecgi.cgi` | High
+33 | File | `/changeimage1.php` | High
+34 | File | `/ClickAndBanexDemo/admin/admin.asp` | High
+35 | File | `/cms/templates/templatesAssetsEditor` | High
+36 | File | `/CMSInstall/install.aspx` | High
+37 | File | `/Code/loginnew.php` | High
+38 | File | `/Code/sc_login.php` | High
+39 | File | `/com/esafenet/servlet/document/CDGAuthoriseTempletService.java` | High
+40 | ... | ... | ...
 
-There are 380 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 341 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

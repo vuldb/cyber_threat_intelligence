@@ -21,34 +21,37 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.2.75.164](https://vuldb.com/ip/5.2.75.164) | - | - | High
-2 | [5.8.8.100](https://vuldb.com/ip/5.8.8.100) | - | - | High
-3 | [5.255.110.224](https://vuldb.com/ip/5.255.110.224) | - | - | High
-4 | [23.95.243.114](https://vuldb.com/ip/23.95.243.114) | 23-95-243-114-host.colocrossing.com | - | High
-5 | [23.254.227.202](https://vuldb.com/ip/23.254.227.202) | client-23-254-227-202.hostwindsdns.com | - | High
-6 | [23.254.227.205](https://vuldb.com/ip/23.254.227.205) | client-23-254-227-205.hostwindsdns.com | - | High
-7 | [23.254.227.214](https://vuldb.com/ip/23.254.227.214) | pornytop.com | - | High
-8 | [34.138.169.8](https://vuldb.com/ip/34.138.169.8) | 8.169.138.34.bc.googleusercontent.com | - | Medium
-9 | [37.0.8.96](https://vuldb.com/ip/37.0.8.96) | - | - | High
-10 | [38.49.217.42](https://vuldb.com/ip/38.49.217.42) | - | - | High
-11 | [38.242.193.23](https://vuldb.com/ip/38.242.193.23) | vmi1299973.contaboserver.net | - | High
-12 | [45.137.22.92](https://vuldb.com/ip/45.137.22.92) | hosted-by.rootlayer.net | - | High
-13 | [45.137.22.248](https://vuldb.com/ip/45.137.22.248) | hosted-by.rootlayer.net | - | High
-14 | [45.137.117.184](https://vuldb.com/ip/45.137.117.184) | - | - | High
-15 | [45.225.135.61](https://vuldb.com/ip/45.225.135.61) | - | - | High
-16 | [46.183.222.51](https://vuldb.com/ip/46.183.222.51) | ip-222-51.dataclub.info | - | High
-17 | [46.183.223.21](https://vuldb.com/ip/46.183.223.21) | nat1.gratezer.com | - | High
-18 | [46.183.223.88](https://vuldb.com/ip/46.183.223.88) | ip-223-88.dataclub.info | - | High
-19 | [64.44.168.209](https://vuldb.com/ip/64.44.168.209) | 209-168-44-64-.reverse-dns | - | High
-20 | [67.21.33.181](https://vuldb.com/ip/67.21.33.181) | - | - | High
-21 | [75.127.7.164](https://vuldb.com/ip/75.127.7.164) | 75-127-7-164-host.colocrossing.com | - | High
-22 | [84.21.172.49](https://vuldb.com/ip/84.21.172.49) | - | - | High
-23 | [84.38.129.77](https://vuldb.com/ip/84.38.129.77) | ip-129-77.dataclub.info | - | High
-24 | [84.38.134.63](https://vuldb.com/ip/84.38.134.63) | ip-134-63.dataclub.info | - | High
-25 | [84.38.134.66](https://vuldb.com/ip/84.38.134.66) | ip-134-66.dataclub.info | - | High
-26 | ... | ... | ... | ...
+1 | [2.26.172.240](https://vuldb.com/ip/2.26.172.240) | - | - | High
+2 | [5.2.75.164](https://vuldb.com/ip/5.2.75.164) | - | - | High
+3 | [5.8.8.100](https://vuldb.com/ip/5.8.8.100) | - | - | High
+4 | [5.255.110.224](https://vuldb.com/ip/5.255.110.224) | - | - | High
+5 | [23.95.243.114](https://vuldb.com/ip/23.95.243.114) | 23-95-243-114-host.colocrossing.com | - | High
+6 | [23.254.227.202](https://vuldb.com/ip/23.254.227.202) | client-23-254-227-202.hostwindsdns.com | - | High
+7 | [23.254.227.205](https://vuldb.com/ip/23.254.227.205) | client-23-254-227-205.hostwindsdns.com | - | High
+8 | [23.254.227.214](https://vuldb.com/ip/23.254.227.214) | pornytop.com | - | High
+9 | [31.40.204.131](https://vuldb.com/ip/31.40.204.131) | 34200-28554.dchost.com | - | High
+10 | [34.138.169.8](https://vuldb.com/ip/34.138.169.8) | 8.169.138.34.bc.googleusercontent.com | - | Medium
+11 | [37.0.8.96](https://vuldb.com/ip/37.0.8.96) | - | - | High
+12 | [38.49.217.42](https://vuldb.com/ip/38.49.217.42) | - | - | High
+13 | [38.242.193.23](https://vuldb.com/ip/38.242.193.23) | vmi1299973.contaboserver.net | - | High
+14 | [45.137.22.92](https://vuldb.com/ip/45.137.22.92) | hosted-by.rootlayer.net | - | High
+15 | [45.137.22.248](https://vuldb.com/ip/45.137.22.248) | hosted-by.rootlayer.net | - | High
+16 | [45.137.117.184](https://vuldb.com/ip/45.137.117.184) | - | - | High
+17 | [45.225.135.61](https://vuldb.com/ip/45.225.135.61) | - | - | High
+18 | [46.183.222.27](https://vuldb.com/ip/46.183.222.27) | ip-222-27.dataclub.info | - | High
+19 | [46.183.222.51](https://vuldb.com/ip/46.183.222.51) | ip-222-51.dataclub.info | - | High
+20 | [46.183.223.21](https://vuldb.com/ip/46.183.223.21) | nat1.gratezer.com | - | High
+21 | [46.183.223.88](https://vuldb.com/ip/46.183.223.88) | ip-223-88.dataclub.info | - | High
+22 | [46.183.223.124](https://vuldb.com/ip/46.183.223.124) | ip-223-124.dataclub.info | - | High
+23 | [64.44.168.209](https://vuldb.com/ip/64.44.168.209) | 209-168-44-64-.reverse-dns | - | High
+24 | [67.21.33.181](https://vuldb.com/ip/67.21.33.181) | - | - | High
+25 | [75.127.7.164](https://vuldb.com/ip/75.127.7.164) | 75-127-7-164-host.colocrossing.com | - | High
+26 | [84.21.172.49](https://vuldb.com/ip/84.21.172.49) | - | - | High
+27 | [84.38.129.77](https://vuldb.com/ip/84.38.129.77) | ip-129-77.dataclub.info | - | High
+28 | [84.38.134.63](https://vuldb.com/ip/84.38.134.63) | ip-134-63.dataclub.info | - | High
+29 | ... | ... | ... | ...
 
-There are 98 more IOC items available. Please use our online service to access the data.
+There are 113 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -76,47 +79,59 @@ ID | Type | Indicator | Confidence
 3 | File | `/admin/add-module.php` | High
 4 | File | `/admin/add_expenses.php` | High
 5 | File | `/admin/archives_add.php` | High
-6 | File | `/admin/categories/save` | High
-7 | File | `/admin/contact-us.php` | High
-8 | File | `/admin/create-package.php` | High
-9 | File | `/admin/delete_user.php` | High
-10 | File | `/admin/index.php` | High
-11 | File | `/admin/newsletterdel.php` | High
-12 | File | `/admin/pages/` | High
-13 | File | `/admin/positions.php` | High
-14 | File | `/admin/receipt.php` | High
-15 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=0` | High
-16 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=1` | High
-17 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
-18 | File | `/Administrator/PHP/AdminEditUser.php` | High
-19 | File | `/Administrator/PHP/AdminReply.php` | High
-20 | File | `/admins` | Low
-21 | File | `/adv_mac_filter.php` | High
-22 | File | `/ajax.php?action=login` | High
-23 | File | `/ajax/getBasicInfo.php` | High
-24 | File | `/api/admin/system/store/order/list` | High
-25 | File | `/api/files/recipepictures/` | High
-26 | File | `/app/register.php?action=reg` | High
-27 | File | `/authentication.cgi` | High
-28 | File | `/boaform/formSamba` | High
-29 | File | `/boafrm/formDdns` | High
-30 | File | `/boafrm/formStats` | High
-31 | File | `/boafrm/formTracerouteDiagnosticRun` | High
-32 | File | `/boafrm/formVpnConfigSetup` | High
-33 | File | `/cgi-bin/cstecgi.cgi` | High
-34 | File | `/cgi-bin/wlogin.cgi` | High
-35 | File | `/clientdetails/admin/regester.php` | High
-36 | File | `/detailtransac.php` | High
-37 | File | `/dev/ptpX` | Medium
-38 | File | `/editeddonor.php` | High
-39 | File | `/editprofile.php` | High
-40 | File | `/farm/product.php` | High
-41 | File | `/foreigner-search.php` | High
-42 | File | `/FrontEnd/Albums.php` | High
-43 | File | `/function.php` | High
-44 | ... | ... | ...
+6 | File | `/admin/bwdates-reports-details.php` | High
+7 | File | `/admin/categories/save` | High
+8 | File | `/admin/category/controller.php` | High
+9 | File | `/admin/contact-us.php` | High
+10 | File | `/admin/create-package.php` | High
+11 | File | `/admin/create_product.php` | High
+12 | File | `/admin/delete_user.php` | High
+13 | File | `/admin/fetch_product_details.php` | High
+14 | File | `/admin/general.cgi` | High
+15 | File | `/admin/index.php` | High
+16 | File | `/admin/newsletterdel.php` | High
+17 | File | `/admin/pages/` | High
+18 | File | `/admin/positions.php` | High
+19 | File | `/admin/project/update/2` | High
+20 | File | `/admin/receipt.php` | High
+21 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=0` | High
+22 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=1` | High
+23 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
+24 | File | `/Administrator/PHP/AdminEditUser.php` | High
+25 | File | `/Administrator/PHP/AdminReply.php` | High
+26 | File | `/admins` | Low
+27 | File | `/adplanet/PlanetUser` | High
+28 | File | `/adv_mac_filter.php` | High
+29 | File | `/ajax.php?action=login` | High
+30 | File | `/ajax/getBasicInfo.php` | High
+31 | File | `/api/admin/system/store/order/list` | High
+32 | File | `/api/files/recipepictures/` | High
+33 | File | `/API/info` | Medium
+34 | File | `/app/register.php?action=reg` | High
+35 | File | `/att_add.php` | Medium
+36 | File | `/authentication.cgi` | High
+37 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+38 | File | `/Bloodgroop_process.php` | High
+39 | File | `/boaform/formSamba` | High
+40 | File | `/boafrm/formDdns` | High
+41 | File | `/boafrm/formStats` | High
+42 | File | `/boafrm/formTracerouteDiagnosticRun` | High
+43 | File | `/boafrm/formVpnConfigSetup` | High
+44 | File | `/cancelbookingpatient.php` | High
+45 | File | `/cgi-bin/cstecgi.cgi` | High
+46 | File | `/cgi-bin/jumpto.php?class=user&page=config_save&isphp=1` | High
+47 | File | `/cgi-bin/nas_sharing.cgi` | High
+48 | File | `/cgi-bin/wlogin.cgi` | High
+49 | File | `/clientdetails/admin/regester.php` | High
+50 | File | `/detailtransac.php` | High
+51 | File | `/dev/ptpX` | Medium
+52 | File | `/Digital-Infrastructure-9.6.7/y9-digitalbase-webapp/y9-module-filemanager/risenet-y9boot-webapp-filemanager/src/main/java/net/risesoft/y9public/controller/Y9FileController.java` | High
+53 | File | `/ecommerce/support_ticket` | High
+54 | File | `/editeddonor.php` | High
+55 | File | `/editprofile.php` | High
+56 | ... | ... | ...
 
-There are 377 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 493 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -132,6 +147,7 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://asec.ahnlab.com/en/51274/
 * https://asec.ahnlab.com/en/52488/
 * https://blog.sekoia.io/webdav-as-a-service-uncovering-the-infrastructure-behind-emmenhtal-loader-distribution/
+* https://blog.sicuranext.com/one-paste-to-rule-them-all-inside-a-clickfix-etherhiding-guloader-intrusion/
 * https://github.com/sophoslabs/IoCs/blob/master/Troj_GuLoader.csv
 * https://isc.sans.edu/diary/GuLoader+or+DBatLoaderModiLoaderstyle+infection+for+Remcos+RAT/29990
 * https://research.checkpoint.com/2023/unveiling-the-shadows-the-dark-alliance-between-guloader-and-remcos/
@@ -224,6 +240,22 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://urlhaus.abuse.ch/url/3865125/
 * https://urlhaus.abuse.ch/url/3883499/
 * https://urlhaus.abuse.ch/url/3884243/
+* https://urlhaus.abuse.ch/url/3896848/
+* https://urlhaus.abuse.ch/url/3900771/
+* https://urlhaus.abuse.ch/url/3901434/
+* https://urlhaus.abuse.ch/url/3902640/
+* https://urlhaus.abuse.ch/url/3902939/
+* https://urlhaus.abuse.ch/url/3920913/
+* https://urlhaus.abuse.ch/url/3929095/
+* https://urlhaus.abuse.ch/url/3929096/
+* https://urlhaus.abuse.ch/url/4035597/
+* https://urlhaus.abuse.ch/url/4036080/
+* https://urlhaus.abuse.ch/url/4041484/
+* https://urlhaus.abuse.ch/url/4042300/
+* https://urlhaus.abuse.ch/url/4061612/
+* https://urlhaus.abuse.ch/url/4067328/
+* https://urlhaus.abuse.ch/url/4067878/
+* https://urlhaus.abuse.ch/url/4070885/
 * https://www.elastic.co/security-labs/getting-gooey-with-guloader-downloader
 * https://www.malware-traffic-analysis.net/2024/08/26/index.html
 

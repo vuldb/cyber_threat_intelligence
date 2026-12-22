@@ -11,6 +11,9 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [VN](https://vuldb.com/country/vn)
 * [CN](https://vuldb.com/country/cn)
 * [UA](https://vuldb.com/country/ua)
+* ...
+
+There are 1 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -37,14 +40,15 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-24, CWE-25, CWE-29 | Path Traversal | High
-2 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
-3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-4 | T1068 | CWE-250, CWE-264, CWE-269, CWE-270, CWE-284 | Execution with Unnecessary Privileges | High
-5 | T1083 | CWE-548, CWE-552 | File and Directory Information Exposure | High
-6 | ... | ... | ... | ...
+1 | T1006 | CWE-21, CWE-22, CWE-24, CWE-29, CWE-35 | Path Traversal | High
+2 | T1040 | CWE-294, CWE-319 | Authentication Bypass by Capture-replay | High
+3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+4 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
+5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+6 | T1068 | CWE-250, CWE-264, CWE-269, CWE-270, CWE-284 | Execution with Unnecessary Privileges | High
+7 | ... | ... | ... | ...
 
-There are 19 more TTP items available. Please use our online service to access the data.
+There are 25 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -53,112 +57,108 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `../mtd/Config/Sha1Account1` | High
-2 | File | `/?explorer/index/zip` | High
-3 | File | `/?page=reserve` | High
-4 | File | `/about.php` | Medium
-5 | File | `/academy/tutor/filter` | High
-6 | File | `/actuator/heapdump` | High
-7 | File | `/add-company.php` | High
-8 | File | `/addCandidate.php` | High
-9 | File | `/addcat.php` | Medium
-10 | File | `/addproduct.php` | High
-11 | File | `/admin` | Low
+2 | File | `/.well-known/oauth-authorization-server` | High
+3 | File | `/academy/home/courses` | High
+4 | File | `/Actions.php?a=login` | High
+5 | File | `/add-company.php` | High
+6 | File | `/adduser-exec.php` | High
+7 | File | `/admin` | Low
+8 | File | `/admin-api/mp/material/upload-permanent` | High
+9 | File | `/admin-cp/media` | High
+10 | File | `/admin.php` | Medium
+11 | File | `/admin.php?&m=Public&a=login` | High
 12 | File | `/admin.php?id=inbox` | High
-13 | File | `/admin/?page=maintenance/brand` | High
-14 | File | `/admin/?page=reports` | High
-15 | File | `/admin/aboutus.php` | High
-16 | File | `/admin/add-module.php` | High
-17 | File | `/admin/add-team.php` | High
-18 | File | `/admin/admin-profile.php` | High
-19 | File | `/admin/api/theme-edit/` | High
-20 | File | `/admin/app/login_crud.php` | High
-21 | File | `/admin/asign-single-student-subjects.php` | High
-22 | File | `/admin/attachment/download` | High
-23 | File | `/admin/bookings/manage_booking.php` | High
-24 | File | `/admin/bwdates-report-details.php` | High
-25 | File | `/admin/category.php` | High
-26 | File | `/admin/category/add.do` | High
-27 | File | `/admin/check_admin.php` | High
-28 | File | `/admin/clientview.php` | High
-29 | File | `/admin/communitymanagement.php` | High
-30 | File | `/admin/contactus.php` | High
-31 | File | `/admin/create_product.php` | High
-32 | File | `/admin/deleteitem.php` | High
-33 | File | `/admin/delete_user.php` | High
-34 | File | `/admin/departments/view_department.php` | High
-35 | File | `/admin/edit-doc.php` | High
-36 | File | `/admin/edit.php` | High
-37 | File | `/admin/edit_content.php` | High
-38 | File | `/admin/edit_posts.php` | High
-39 | File | `/admin/edit_room.php` | High
-40 | File | `/admin/forgot-password.php` | High
-41 | File | `/admin/freelist_main.php` | High
-42 | File | `/admin/group/edit.do` | High
-43 | File | `/admin/home.php` | High
-44 | File | `/admin/index.php` | High
-45 | File | `/admin/index.php?act=reset_admin_psw` | High
-46 | File | `/admin/lab.php` | High
-47 | File | `/admin/login.php` | High
-48 | File | `/admin/manage-students.php` | High
-49 | File | `/admin/manage_station.php` | High
-50 | File | `/admin/modules/lesson/index.php` | High
-51 | File | `/admin/modules/product/controller.php?action=add` | High
-52 | File | `/admin/network/ajax_getChannelList` | High
-53 | File | `/admin/newsletterdel.php` | High
-54 | File | `/admin/productadd_back.php` | High
-55 | File | `/admin/profile.php` | High
-56 | File | `/admin/quote-details.php` | High
-57 | File | `/admin/robot/approval/list` | High
-58 | File | `/admin/room.php` | High
-59 | File | `/admin/sales-reports-detail.php` | High
-60 | File | `/admin/search-appointment.php` | High
-61 | File | `/admin/search-directory.php.` | High
-62 | File | `/admin/store/edit/` | High
-63 | File | `/admin/system/dict/add.json?sqlid=system.dict.save` | High
-64 | File | `/admin/tag.php` | High
-65 | File | `/admin/theme/Upload.html` | High
-66 | File | `/admin/update-progress.php` | High
-67 | File | `/admin/update-user.php` | High
-68 | File | `/admin/user.php` | High
-69 | File | `/admin/user/controller.php?action=photos` | High
-70 | File | `/admin/user/manage_user.php` | High
-71 | File | `/admin/users.php` | High
-72 | File | `/Adminadd.php` | High
-73 | File | `/Administrator/PHP/AdminAddAlbum.php` | High
-74 | File | `/Administrator/PHP/AdminAddCategory.php` | High
-75 | File | `/Administrator/PHP/AdminViewSongs.php` | High
-76 | File | `/adminLogin.php` | High
-77 | File | `/adminPage/conf/saveCmd` | High
-78 | File | `/admin_class.php` | High
-79 | File | `/ajax.php` | Medium
-80 | File | `/ajax.php?action=login` | High
-81 | File | `/all-orders.php` | High
-82 | File | `/apartment-visitor/edit-apartment.php` | High
-83 | File | `/api/advanced-search` | High
-84 | File | `/api/article/del` | High
-85 | File | `/api/backend/v1/user/create` | High
-86 | File | `/api/blocks/{block_id}/execute` | High
-87 | File | `/api/client/editemedia.php` | High
-88 | File | `/api/code/upload` | High
-89 | File | `/api/course/enroll-course` | High
-90 | File | `/api/file` | Medium
-91 | File | `/api/users/{id}/preferences` | High
-92 | File | `/api/v1/assignments/{assignment_id}/tasks/{task_id}/sub_file` | High
-93 | File | `/api/v1/getbaseconfig` | High
-94 | File | `/api/v1/text-to-speech/generate` | High
-95 | File | `/api/website/title` | High
-96 | File | `/app/ajax/search_sales_report.php` | High
-97 | File | `/App/Tpl/Admin/Default/Channel/index.html.Attackers` | High
-98 | File | `/application/index/controller/Datament.php` | High
-99 | File | `/application/index/controller/Icon.php` | High
-100 | File | `/application/pay/controller/Api.php` | High
-101 | File | `/artist-display.php` | High
-102 | File | `/att_single_view.php` | High
-103 | File | `/backend/admin/his_admin_add_vendor.php` | High
-104 | File | `/bin/httpd` | Medium
-105 | ... | ... | ...
+13 | File | `/admin/?page=product/manage_product&id=2` | High
+14 | File | `/admin/?page=reminders/view_reminder` | High
+15 | File | `/admin/?page=sales/view_sale` | High
+16 | File | `/admin/aboutus.php` | High
+17 | File | `/admin/add-art-medium.php` | High
+18 | File | `/admin/add-team.php` | High
+19 | File | `/admin/add_product.php` | High
+20 | File | `/admin/admin-profile.php` | High
+21 | File | `/admin/admin_action.php` | High
+22 | File | `/admin/ajax.php?action=save_category` | High
+23 | File | `/admin/assets/plugins/DataTables/media/unit_testing/templates/complex_header_2.php` | High
+24 | File | `/admin/attachment/download` | High
+25 | File | `/admin/booking-bwdates-reports-details.php` | High
+26 | File | `/admin/booking-search.php` | High
+27 | File | `/admin/bwdates-report-details.php` | High
+28 | File | `/admin/category/index.php` | High
+29 | File | `/Admin/changepassword.php` | High
+30 | File | `/admin/checkout_query.php` | High
+31 | File | `/admin/check_availability.php` | High
+32 | File | `/admin/create_product.php` | High
+33 | File | `/admin/edit-brand.php` | High
+34 | File | `/admin/edituser.php` | High
+35 | File | `/admin/foreigner-search.php` | High
+36 | File | `/admin/index.php` | High
+37 | File | `/admin/login.php` | High
+38 | File | `/admin/manage-animals.php` | High
+39 | File | `/admin/menu_save.php` | High
+40 | File | `/admin/modules/class/index.php?view=view` | High
+41 | File | `/admin/operations/booking.php` | High
+42 | File | `/admin/return_add.php` | High
+43 | File | `/admin/robot/approval/list` | High
+44 | File | `/admin/search.php` | High
+45 | File | `/admin/show.php` | High
+46 | File | `/admin/sys/user/list` | High
+47 | File | `/admin/template/update` | High
+48 | File | `/admin/theme/Upload.html` | High
+49 | File | `/admin/update_room.php` | High
+50 | File | `/admin/update_s1.php` | High
+51 | File | `/admin/view-incomingvehicle-detail.php` | High
+52 | File | `/Administrator/PHP/AdminViewSongs.php` | High
+53 | File | `/adminPage/conf/saveCmd` | High
+54 | File | `/AFLplusplus/tsMuxer_prev/tsMuxer/hevc.cpp` | High
+55 | File | `/ajax.php` | Medium
+56 | File | `/ajax.php?action=read_msg` | High
+57 | File | `/ajax.php?action=save_position` | High
+58 | File | `/Android/data/com.myairtelapp/files/` | High
+59 | File | `/apartment-visitor/edit-apartment.php` | High
+60 | File | `/api/backend/v1/user/create` | High
+61 | File | `/api/blade-user/export-user` | High
+62 | File | `/api/blocks/{block_id}/execute` | High
+63 | File | `/api/code/upload` | High
+64 | File | `/api/es/admin/v3/security/user/1` | High
+65 | File | `/api/file/upload` | High
+66 | File | `/Api/FileUploadApi.ashx` | High
+67 | File | `/api/open/forms/` | High
+68 | File | `/api/Security/` | High
+69 | File | `/api/system/dept/tree?sort=parentId%2Casc&sort=sort%2Casc` | High
+70 | File | `/api/v1/getbaseconfig` | High
+71 | File | `/api/v2/open/rowsInfo` | High
+72 | File | `/api/wechat/app_auth` | High
+73 | File | `/app/ajax/search_sales_report.php` | High
+74 | File | `/App/Tpl/Admin/Default/Log/index.html` | High
+75 | File | `/App/Tpl/Member/Default/Order/index.html.Attackers` | High
+76 | File | `/approve_lawyer.php` | High
+77 | File | `/author_posts.php` | High
+78 | File | `/b2b-supermarket/shopping-cart` | High
+79 | File | `/bank/show.php` | High
+80 | File | `/bidnow.php` | Medium
+81 | File | `/bilal final/edit_stud.php` | High
+82 | File | `/Blood/A-.php` | High
+83 | File | `/boa/formWSC` | Medium
+84 | File | `/boafrm/formDdns` | High
+85 | File | `/boafrm/formLtefotaUpgradeFibocom` | High
+86 | File | `/boafrm/formMapDel` | High
+87 | File | `/boafrm/formPortFw` | High
+88 | File | `/boafrm/formStaticDHCP` | High
+89 | File | `/boafrm/formSysLog` | High
+90 | File | `/boafrm/formWsc` | High
+91 | File | `/book_car.php` | High
+92 | File | `/branch_viewmore.php` | High
+93 | File | `/C6/JHSoft.Web.AcceptAip/AcceptShow.aspx/` | High
+94 | File | `/c6/Jhsoft.Web.message/ToolBar/DelTemp.aspx` | High
+95 | File | `/C6/JHSoft.Web.PlanSummarize/PlanGiveOut.aspx` | High
+96 | File | `/card_activation.sql` | High
+97 | File | `/catalog/compare` | High
+98 | File | `/catcompany.php` | High
+99 | File | `/cgi-bin/adm.cgi` | High
+100 | File | `/cgi-bin/cstecgi.cgi` | High
+101 | ... | ... | ...
 
-There are 933 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 897 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

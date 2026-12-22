@@ -8,12 +8,9 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Slovakia Unknown:
 
-* [US](https://vuldb.com/country/us)
 * [SK](https://vuldb.com/country/sk)
+* [US](https://vuldb.com/country/us)
 * [IN](https://vuldb.com/country/in)
-* ...
-
-There are 1 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -177,11 +174,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-2 | T1068 | CWE-284 | Execution with Unnecessary Privileges | High
-3 | T1110.001 | CWE-307 | Hard-coded Credentials | High
+2 | T1202 | CWE-77, CWE-78 | Command Shell in Externally Accessible Directory | High
+3 | T1505 | CWE-89 | SQL Injection | High
 4 | ... | ... | ... | ...
 
-There are 6 more TTP items available. Please use our online service to access the data.
+There are 1 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -189,15 +186,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/admin/regester.php` | High
-2 | File | `/ajax.php?action=delete_payment` | High
-3 | File | `/api/Security/` | High
-4 | File | `/bin/httpd` | Medium
-5 | File | `/cgi-bin/cstecgi.cgi` | High
-6 | File | `/cgi-bin/nas_sharing.cgi` | High
-7 | ... | ... | ...
+1 | File | `/ajax.php?action=delete_payment` | High
+2 | File | `/api/Security/` | High
+3 | File | `/bin/httpd` | Medium
+4 | ... | ... | ...
 
-There are 50 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 24 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

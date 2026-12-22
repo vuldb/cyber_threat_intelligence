@@ -1,15 +1,19 @@
 # P2Pinfect - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [P2Pinfect](https://vuldb.com/?actor.p2pinfect). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [P2Pinfect](https://vuldb.com/actor/p2pinfect). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.p2pinfect](https://vuldb.com/?actor.p2pinfect)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/p2pinfect](https://vuldb.com/actor/p2pinfect)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with P2Pinfect:
 
-* [CN](https://vuldb.com/?country.cn)
-* [US](https://vuldb.com/?country.us)
+* [CN](https://vuldb.com/country/cn)
+* [US](https://vuldb.com/country/us)
+* [SG](https://vuldb.com/country/sg)
+* ...
+
+There are 2 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -17,16 +21,24 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [8.209.252.153](https://vuldb.com/?ip.8.209.252.153) | - | - | High
-2 | [8.210.11.81](https://vuldb.com/?ip.8.210.11.81) | - | - | High
-3 | [8.210.122.125](https://vuldb.com/?ip.8.210.122.125) | - | - | High
-4 | [8.217.21.175](https://vuldb.com/?ip.8.217.21.175) | - | - | High
-5 | [8.218.125.202](https://vuldb.com/?ip.8.218.125.202) | - | - | High
-6 | [23.249.28.118](https://vuldb.com/?ip.23.249.28.118) | - | - | High
-7 | [47.83.202.230](https://vuldb.com/?ip.47.83.202.230) | - | - | High
-8 | ... | ... | ... | ...
+1 | [8.209.252.153](https://vuldb.com/ip/8.209.252.153) | - | - | High
+2 | [8.210.11.81](https://vuldb.com/ip/8.210.11.81) | - | - | High
+3 | [8.210.50.65](https://vuldb.com/ip/8.210.50.65) | - | - | High
+4 | [8.210.122.125](https://vuldb.com/ip/8.210.122.125) | - | - | High
+5 | [8.217.21.175](https://vuldb.com/ip/8.217.21.175) | - | - | High
+6 | [8.218.125.202](https://vuldb.com/ip/8.218.125.202) | - | - | High
+7 | [8.219.62.229](https://vuldb.com/ip/8.219.62.229) | - | - | High
+8 | [8.219.69.227](https://vuldb.com/ip/8.219.69.227) | - | - | High
+9 | [8.219.85.120](https://vuldb.com/ip/8.219.85.120) | - | - | High
+10 | [8.219.108.63](https://vuldb.com/ip/8.219.108.63) | - | - | High
+11 | [8.219.155.47](https://vuldb.com/ip/8.219.155.47) | - | - | High
+12 | [8.219.169.170](https://vuldb.com/ip/8.219.169.170) | - | - | High
+13 | [8.219.201.139](https://vuldb.com/ip/8.219.201.139) | - | - | High
+14 | [8.219.210.218](https://vuldb.com/ip/8.219.210.218) | - | - | High
+15 | [8.219.239.117](https://vuldb.com/ip/8.219.239.117) | - | - | High
+16 | ... | ... | ... | ...
 
-There are 27 more IOC items available. Please use our online service to access the data.
+There are 62 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -78,24 +90,24 @@ ID | Type | Indicator | Confidence
 26 | File | `/admin/leancloud.php` | High
 27 | File | `/admin/manage-pages.php` | High
 28 | File | `/admin/manage-scdetails.php` | High
-29 | File | `/admin/print1.php` | High
-30 | File | `/admin/profile.php` | High
-31 | File | `/admin/report.php` | High
-32 | File | `/admin/search-medicalcard.php` | High
-33 | File | `/admin/state.php` | High
-34 | File | `/admin/students/manage.php` | High
-35 | File | `/admin/student_edit_photo.php` | High
-36 | File | `/admin/twitter.php` | High
-37 | File | `/admin/update_student.php` | High
-38 | File | `/admin/update_users.php` | High
-39 | File | `/admin/users.php` | High
-40 | File | `/admin/view-request.php` | High
-41 | File | `/admin/voters_edit.php` | High
-42 | File | `/adminUser/updateImg` | High
-43 | File | `/admin_class.php` | High
-44 | File | `/adv_macbypass.php` | High
-45 | File | `/ajax.php` | Medium
-46 | File | `/ajax.php?action=save_membership` | High
+29 | File | `/admin/newsletterdel.php` | High
+30 | File | `/admin/print-payment.php` | High
+31 | File | `/admin/profile.php` | High
+32 | File | `/admin/report.php` | High
+33 | File | `/admin/search-medicalcard.php` | High
+34 | File | `/admin/state.php` | High
+35 | File | `/admin/students/manage.php` | High
+36 | File | `/admin/student_edit_photo.php` | High
+37 | File | `/admin/twitter.php` | High
+38 | File | `/admin/update_student.php` | High
+39 | File | `/admin/update_users.php` | High
+40 | File | `/admin/users.php` | High
+41 | File | `/admin/view-request.php` | High
+42 | File | `/admin/voters_edit.php` | High
+43 | File | `/adminUser/updateImg` | High
+44 | File | `/admin_class.php` | High
+45 | File | `/adv_macbypass.php` | High
+46 | File | `/ajax.php` | Medium
 47 | File | `/ajax.php?action=save_payroll` | High
 48 | File | `/api.php` | Medium
 49 | File | `/api/` | Low
@@ -111,27 +123,28 @@ ID | Type | Indicator | Confidence
 59 | File | `/BBfile/Blood/o+.php` | High
 60 | File | `/bigquery` | Medium
 61 | File | `/bin/boa` | Medium
-62 | File | `/bin/goahead` | Medium
-63 | File | `/bin/webs` | Medium
-64 | File | `/boafrm/formParentControl` | High
-65 | File | `/boafrm/formPortFw` | High
-66 | File | `/boafrm/formStats` | High
-67 | File | `/book-appointment.php` | High
-68 | File | `/bookingconfirm.php` | High
-69 | File | `/cache/` | Low
-70 | File | `/cancel.php` | Medium
-71 | File | `/CDGServer3/logManagement/ClientSortLog.jsp` | High
-72 | File | `/CDGServer3/workflowE/useractivate/updateorg.jsp` | High
-73 | File | `/cgi-bin/cstecgi.cgi` | High
-74 | File | `/change-password.php` | High
+62 | File | `/bin/webs` | Medium
+63 | File | `/boafrm/formParentControl` | High
+64 | File | `/boafrm/formPortFw` | High
+65 | File | `/boafrm/formStats` | High
+66 | File | `/book-appointment.php` | High
+67 | File | `/bookingconfirm.php` | High
+68 | File | `/cache/` | Low
+69 | File | `/cancel.php` | Medium
+70 | File | `/CDGServer3/logManagement/ClientSortLog.jsp` | High
+71 | File | `/CDGServer3/workflowE/useractivate/updateorg.jsp` | High
+72 | File | `/cgi-bin/cstecgi.cgi` | High
+73 | File | `/change-password.php` | High
+74 | File | `/changepassemp.php` | High
 75 | ... | ... | ...
 
-There are 661 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 658 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
 The following list contains _external sources_ which discuss the actor and the associated activities:
 
+* https://threatfox.abuse.ch
 * https://urlhaus.abuse.ch/url/3525742/
 * https://urlhaus.abuse.ch/url/3525743/
 * https://urlhaus.abuse.ch/url/3525744/
@@ -162,15 +175,28 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://urlhaus.abuse.ch/url/3772613/
 * https://urlhaus.abuse.ch/url/3772614/
 * https://urlhaus.abuse.ch/url/3773447/
+* https://urlhaus.abuse.ch/url/3913024/
+* https://urlhaus.abuse.ch/url/3913025/
+* https://urlhaus.abuse.ch/url/3913026/
+* https://urlhaus.abuse.ch/url/3913028/
+* https://urlhaus.abuse.ch/url/3913029/
+* https://urlhaus.abuse.ch/url/3913030/
+* https://urlhaus.abuse.ch/url/3913031/
+* https://urlhaus.abuse.ch/url/3913032/
+* https://urlhaus.abuse.ch/url/3913033/
+* https://urlhaus.abuse.ch/url/3913034/
+* https://urlhaus.abuse.ch/url/3913035/
+* https://urlhaus.abuse.ch/url/3913036/
 * https://www.cadosecurity.com/blog/from-dormant-to-dangerous-p2pinfect-evolves-to-deploy-new-ransomware-and-cryptominer
+* https://www.fortinet.com/blog/threat-research/misconfigured-enrolled-and-dormant-anatomy-of-a-p2pinfect-kubernetes-compromise
 
 ## Literature
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

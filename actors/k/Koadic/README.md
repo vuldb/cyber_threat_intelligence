@@ -26,7 +26,7 @@ ID | IP address | Hostname | Campaign | Confidence
 3 | [91.219.239.49](https://vuldb.com/ip/91.219.239.49) | emojohbokloc-dedicated.serverastra.com | - | High
 4 | ... | ... | ... | ...
 
-There are 3 more IOC items available. Please use our online service to access the data.
+There are 4 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -66,12 +66,13 @@ ID | Type | Indicator | Confidence
 16 | File | `/includes/rrdtool.inc.php` | High
 17 | ... | ... | ...
 
-There are 133 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 136 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
 The following list contains _external sources_ which discuss the actor and the associated activities:
 
+* https://bazaar.abuse.ch/sample/ae4144ff75a9b6371fd4d0ce0cce0e1d7be82f3c28eeea62ed5b9b0bea3450a6/
 * https://jp.security.ntt/tech_blog/102g1u7
 * https://urlhaus.abuse.ch/url/3682752/
 * https://urlhaus.abuse.ch/url/3700850/

@@ -9,11 +9,11 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Frankfurt Unknown:
 
 * [US](https://vuldb.com/country/us)
-* [DE](https://vuldb.com/country/de)
 * [RU](https://vuldb.com/country/ru)
+* [DE](https://vuldb.com/country/de)
 * ...
 
-There are 3 more country items available. Please use our online service to access the data.
+There are 1 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -105,12 +105,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1059 | CWE-94 | Argument Injection | High
-2 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-3 | T1068 | CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
+1 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+2 | T1068 | CWE-269 | Execution with Unnecessary Privileges | High
+3 | T1202 | CWE-77, CWE-78 | Command Shell in Externally Accessible Directory | High
 4 | ... | ... | ... | ...
 
-There are 10 more TTP items available. Please use our online service to access the data.
+There are 5 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -119,17 +119,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/admin/edit-pass-detail.php` | High
-2 | File | `/admin/SysModule/upload/ajaxmodel/upload/uploadfilepath/sysmodule_1` | High
-3 | File | `/admin/system.html` | High
-4 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-5 | File | `/C6/JHSoft.Web.AcceptAip/AcceptShow.aspx/` | High
-6 | File | `/cgi-bin/cstecgi.cgi` | High
-7 | File | `/cgi-bin/p1_ftpserver.php` | High
-8 | File | `/classes/Users.php?f=save_client` | High
-9 | File | `/endpoint/add-folder.php` | High
-10 | ... | ... | ...
+2 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+3 | File | `/C6/JHSoft.Web.AcceptAip/AcceptShow.aspx/` | High
+4 | File | `/cgi-bin/cstecgi.cgi` | High
+5 | ... | ... | ...
 
-There are 73 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 32 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

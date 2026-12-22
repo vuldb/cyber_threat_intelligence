@@ -1,15 +1,14 @@
 # Socks5 Systemz - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Socks5 Systemz](https://vuldb.com/?actor.socks5_systemz). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Socks5 Systemz](https://vuldb.com/actor/socks5_systemz). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.socks5_systemz](https://vuldb.com/?actor.socks5_systemz)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/socks5_systemz](https://vuldb.com/actor/socks5_systemz)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Socks5 Systemz:
 
-* [NL](https://vuldb.com/?country.nl)
-* [US](https://vuldb.com/?country.us)
+* [NL](https://vuldb.com/country/nl)
 
 ## IOC - Indicator of Compromise
 
@@ -17,41 +16,43 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.135.136.152](https://vuldb.com/?ip.5.135.136.152) | ns327574.ip-5-135-136.eu | - | High
-2 | [31.214.157.42](https://vuldb.com/?ip.31.214.157.42) | - | - | High
-3 | [31.214.157.103](https://vuldb.com/?ip.31.214.157.103) | umrived.club | - | High
-4 | [31.214.157.206](https://vuldb.com/?ip.31.214.157.206) | mail.willione.biz.ua | - | High
-5 | [34.16.47.102](https://vuldb.com/?ip.34.16.47.102) | 102.47.16.34.bc.googleusercontent.com | - | Medium
-6 | [34.29.85.190](https://vuldb.com/?ip.34.29.85.190) | 190.85.29.34.bc.googleusercontent.com | - | Medium
-7 | [37.187.122.227](https://vuldb.com/?ip.37.187.122.227) | 519.gra.ovh.abcd.network | - | High
-8 | [37.187.142.187](https://vuldb.com/?ip.37.187.142.187) | 2416.gra1.ovh.abcd.network | - | High
-9 | [37.187.143.172](https://vuldb.com/?ip.37.187.143.172) | ns372109.ip-37-187-143.eu | - | High
-10 | [37.187.148.204](https://vuldb.com/?ip.37.187.148.204) | ns3010993.ip-37-187-148.eu | - | High
-11 | [45.11.182.29](https://vuldb.com/?ip.45.11.182.29) | - | - | High
-12 | [45.11.182.82](https://vuldb.com/?ip.45.11.182.82) | - | - | High
-13 | [45.11.182.147](https://vuldb.com/?ip.45.11.182.147) | - | - | High
-14 | [45.74.40.3](https://vuldb.com/?ip.45.74.40.3) | - | - | High
-15 | [45.88.90.160](https://vuldb.com/?ip.45.88.90.160) | - | - | High
-16 | [45.142.214.240](https://vuldb.com/?ip.45.142.214.240) | vm2232303.stark-industries.solutions | - | High
-17 | [45.155.249.96](https://vuldb.com/?ip.45.155.249.96) | - | - | High
-18 | [45.155.249.117](https://vuldb.com/?ip.45.155.249.117) | - | - | High
-19 | [45.155.249.212](https://vuldb.com/?ip.45.155.249.212) | - | - | High
-20 | [45.155.250.89](https://vuldb.com/?ip.45.155.250.89) | - | - | High
-21 | [45.155.250.90](https://vuldb.com/?ip.45.155.250.90) | - | - | High
-22 | [45.155.250.128](https://vuldb.com/?ip.45.155.250.128) | - | - | High
-23 | [45.155.250.188](https://vuldb.com/?ip.45.155.250.188) | - | - | High
-24 | [45.155.250.224](https://vuldb.com/?ip.45.155.250.224) | - | - | High
-25 | [45.155.250.229](https://vuldb.com/?ip.45.155.250.229) | - | - | High
-26 | [45.156.23.96](https://vuldb.com/?ip.45.156.23.96) | - | - | High
-27 | [46.8.225.74](https://vuldb.com/?ip.46.8.225.74) | - | - | High
-28 | [51.159.29.96](https://vuldb.com/?ip.51.159.29.96) | 51-159-29-96.rev.poneytelecom.eu | - | High
-29 | [51.159.66.125](https://vuldb.com/?ip.51.159.66.125) | 51-159-66-125.rev.poneytelecom.eu | - | High
-30 | [51.255.81.133](https://vuldb.com/?ip.51.255.81.133) | ns3037282.ip-51-255-81.eu | - | High
-31 | [62.210.116.204](https://vuldb.com/?ip.62.210.116.204) | 62-210-116-204.rev.poneytelecom.eu | - | High
-32 | [62.210.201.223](https://vuldb.com/?ip.62.210.201.223) | 62-210-201-223.rev.poneytelecom.eu | - | High
-33 | ... | ... | ... | ...
+1 | [5.135.136.152](https://vuldb.com/ip/5.135.136.152) | ns327574.ip-5-135-136.eu | - | High
+2 | [31.214.157.42](https://vuldb.com/ip/31.214.157.42) | - | - | High
+3 | [31.214.157.103](https://vuldb.com/ip/31.214.157.103) | umrived.club | - | High
+4 | [31.214.157.206](https://vuldb.com/ip/31.214.157.206) | mail.willione.biz.ua | - | High
+5 | [34.16.47.102](https://vuldb.com/ip/34.16.47.102) | 102.47.16.34.bc.googleusercontent.com | - | Medium
+6 | [34.29.85.190](https://vuldb.com/ip/34.29.85.190) | 190.85.29.34.bc.googleusercontent.com | - | Medium
+7 | [37.187.122.227](https://vuldb.com/ip/37.187.122.227) | 519.gra.ovh.abcd.network | - | High
+8 | [37.187.142.187](https://vuldb.com/ip/37.187.142.187) | 2416.gra1.ovh.abcd.network | - | High
+9 | [37.187.143.172](https://vuldb.com/ip/37.187.143.172) | ns372109.ip-37-187-143.eu | - | High
+10 | [37.187.148.204](https://vuldb.com/ip/37.187.148.204) | ns3010993.ip-37-187-148.eu | - | High
+11 | [38.244.156.247](https://vuldb.com/ip/38.244.156.247) | - | - | High
+12 | [45.11.182.29](https://vuldb.com/ip/45.11.182.29) | - | - | High
+13 | [45.11.182.82](https://vuldb.com/ip/45.11.182.82) | - | - | High
+14 | [45.11.182.147](https://vuldb.com/ip/45.11.182.147) | - | - | High
+15 | [45.74.40.3](https://vuldb.com/ip/45.74.40.3) | - | - | High
+16 | [45.88.90.160](https://vuldb.com/ip/45.88.90.160) | - | - | High
+17 | [45.142.214.240](https://vuldb.com/ip/45.142.214.240) | vm2232303.stark-industries.solutions | - | High
+18 | [45.155.249.96](https://vuldb.com/ip/45.155.249.96) | - | - | High
+19 | [45.155.249.117](https://vuldb.com/ip/45.155.249.117) | - | - | High
+20 | [45.155.249.212](https://vuldb.com/ip/45.155.249.212) | - | - | High
+21 | [45.155.250.89](https://vuldb.com/ip/45.155.250.89) | - | - | High
+22 | [45.155.250.90](https://vuldb.com/ip/45.155.250.90) | - | - | High
+23 | [45.155.250.126](https://vuldb.com/ip/45.155.250.126) | - | - | High
+24 | [45.155.250.128](https://vuldb.com/ip/45.155.250.128) | - | - | High
+25 | [45.155.250.188](https://vuldb.com/ip/45.155.250.188) | - | - | High
+26 | [45.155.250.224](https://vuldb.com/ip/45.155.250.224) | - | - | High
+27 | [45.155.250.229](https://vuldb.com/ip/45.155.250.229) | - | - | High
+28 | [45.156.23.96](https://vuldb.com/ip/45.156.23.96) | - | - | High
+29 | [46.8.225.74](https://vuldb.com/ip/46.8.225.74) | - | - | High
+30 | [51.159.29.96](https://vuldb.com/ip/51.159.29.96) | 51-159-29-96.rev.poneytelecom.eu | - | High
+31 | [51.159.66.125](https://vuldb.com/ip/51.159.66.125) | 51-159-66-125.rev.poneytelecom.eu | - | High
+32 | [51.255.81.133](https://vuldb.com/ip/51.255.81.133) | ns3037282.ip-51-255-81.eu | - | High
+33 | [62.210.116.204](https://vuldb.com/ip/62.210.116.204) | 62-210-116-204.rev.poneytelecom.eu | - | High
+34 | [62.210.201.223](https://vuldb.com/ip/62.210.201.223) | 62-210-201-223.rev.poneytelecom.eu | - | High
+35 | ... | ... | ... | ...
 
-There are 127 more IOC items available. Please use our online service to access the data.
+There are 137 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -59,12 +60,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1040 | CWE-294 | Authentication Bypass by Capture-replay | High
-2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059 | CWE-94 | Argument Injection | High
+1 | T1059 | CWE-94 | Argument Injection | High
+2 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+3 | T1068 | CWE-284 | Execution with Unnecessary Privileges | High
 4 | ... | ... | ... | ...
 
-There are 8 more TTP items available. Please use our online service to access the data.
+There are 4 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -75,10 +76,9 @@ ID | Type | Indicator | Confidence
 1 | File | `/api/front/search/books` | High
 2 | File | `/api/mjkj-chat/chat/mng/update/questionCou` | High
 3 | File | `/application/index/controller/Screen.php` | High
-4 | File | `/apply.cgi` | Medium
-5 | ... | ... | ...
+4 | ... | ... | ...
 
-There are 28 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 12 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -107,9 +107,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

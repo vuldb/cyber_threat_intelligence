@@ -1,16 +1,16 @@
 # Bunitu - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Bunitu](https://vuldb.com/?actor.bunitu). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Bunitu](https://vuldb.com/actor/bunitu). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.bunitu](https://vuldb.com/?actor.bunitu)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/bunitu](https://vuldb.com/actor/bunitu)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Bunitu:
 
-* [US](https://vuldb.com/?country.us)
-* [ES](https://vuldb.com/?country.es)
-* [RU](https://vuldb.com/?country.ru)
+* [US](https://vuldb.com/country/us)
+* [ES](https://vuldb.com/country/es)
+* [RU](https://vuldb.com/country/ru)
 * ...
 
 There are 12 more country items available. Please use our online service to access the data.
@@ -21,12 +21,12 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.61.40.13](https://vuldb.com/?ip.5.61.40.13) | - | - | High
-2 | [5.61.42.235](https://vuldb.com/?ip.5.61.42.235) | - | - | High
-3 | [5.104.230.200](https://vuldb.com/?ip.5.104.230.200) | hosted-by.snel.com | - | High
-4 | [5.199.174.223](https://vuldb.com/?ip.5.199.174.223) | - | - | High
-5 | [18.133.158.66](https://vuldb.com/?ip.18.133.158.66) | ec2-18-133-158-66.eu-west-2.compute.amazonaws.com | - | Medium
-6 | [23.21.42.25](https://vuldb.com/?ip.23.21.42.25) | ec2-23-21-42-25.compute-1.amazonaws.com | - | Medium
+1 | [5.61.40.13](https://vuldb.com/ip/5.61.40.13) | - | - | High
+2 | [5.61.42.235](https://vuldb.com/ip/5.61.42.235) | - | - | High
+3 | [5.104.230.200](https://vuldb.com/ip/5.104.230.200) | hosted-by.snel.com | - | High
+4 | [5.199.174.223](https://vuldb.com/ip/5.199.174.223) | - | - | High
+5 | [18.133.158.66](https://vuldb.com/ip/18.133.158.66) | ec2-18-133-158-66.eu-west-2.compute.amazonaws.com | - | Medium
+6 | [23.21.42.25](https://vuldb.com/ip/23.21.42.25) | ec2-23-21-42-25.compute-1.amazonaws.com | - | Medium
 7 | ... | ... | ... | ...
 
 There are 23 more IOC items available. Please use our online service to access the data.
@@ -68,37 +68,37 @@ ID | Type | Indicator | Confidence
 13 | File | `/cgi-bin/kerbynet` | High
 14 | File | `/cgi-bin/luci;stok=/locale` | High
 15 | File | `/cgi-bin/pass` | High
-16 | File | `/classes/Master.php?f=save_item` | High
-17 | File | `/classes/SystemSettings.php?f=update_settings` | High
-18 | File | `/collection/all` | High
-19 | File | `/ctpms/admin/?page=applications/view_application` | High
-20 | File | `/dev/tcx0` | Medium
-21 | File | `/dev/urandom` | Medium
-22 | File | `/etc/environment` | High
-23 | File | `/etc/keystone/user-project-map.json` | High
-24 | File | `/etc/passwd` | Medium
-25 | File | `/goform/wirelessRestart` | High
-26 | File | `/home.jsp` | Medium
-27 | File | `/inc/campaign/view-campaign-list.php` | High
-28 | File | `/include/menu_v.inc.php` | High
-29 | File | `/index.php/weblinks-categories` | High
-30 | File | `/librarian/bookdetails.php` | High
-31 | File | `/servlet/webacc` | High
-32 | File | `/student-grading-system/rms.php?page=school_year` | High
-33 | File | `/system?action=ServiceAdmin` | High
-34 | File | `/usr/` | Low
-35 | File | `/usr/bin/pkexec` | High
-36 | File | `/wp-admin/admin.php?page=cpabc_appointments.php` | High
-37 | File | `ActiveMQConnection.java` | High
-38 | File | `addq.php` | Medium
-39 | File | `admin-ajax.php` | High
-40 | File | `admin.php` | Medium
-41 | File | `admin/ad_list.php` | High
-42 | File | `admin/panels/uploader/admin.uploader.php` | High
-43 | File | `admin/status/realtime/bandwidth_status` | High
+16 | File | `/cgi-bin/system_mgr.cgi` | High
+17 | File | `/classes/Master.php?f=save_item` | High
+18 | File | `/classes/SystemSettings.php?f=update_settings` | High
+19 | File | `/collection/all` | High
+20 | File | `/ctpms/admin/?page=applications/view_application` | High
+21 | File | `/dev/tcx0` | Medium
+22 | File | `/dev/urandom` | Medium
+23 | File | `/etc/environment` | High
+24 | File | `/etc/keystone/user-project-map.json` | High
+25 | File | `/etc/passwd` | Medium
+26 | File | `/goform/operateMacFilter` | High
+27 | File | `/goform/wirelessRestart` | High
+28 | File | `/home.jsp` | Medium
+29 | File | `/inc/campaign/view-campaign-list.php` | High
+30 | File | `/include/menu_v.inc.php` | High
+31 | File | `/index.php/weblinks-categories` | High
+32 | File | `/librarian/bookdetails.php` | High
+33 | File | `/servlet/webacc` | High
+34 | File | `/student-grading-system/rms.php?page=school_year` | High
+35 | File | `/system?action=ServiceAdmin` | High
+36 | File | `/usr/` | Low
+37 | File | `/usr/bin/pkexec` | High
+38 | File | `/wp-admin/admin.php?page=cpabc_appointments.php` | High
+39 | File | `ActiveMQConnection.java` | High
+40 | File | `addq.php` | Medium
+41 | File | `admin-ajax.php` | High
+42 | File | `admin.php` | Medium
+43 | File | `admin/ad_list.php` | High
 44 | ... | ... | ...
 
-There are 377 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 384 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -111,9 +111,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

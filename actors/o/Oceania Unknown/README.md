@@ -8,8 +8,8 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Oceania Unknown:
 
-* [NZ](https://vuldb.com/country/nz)
 * [AU](https://vuldb.com/country/au)
+* [GU](https://vuldb.com/country/gu)
 
 ## IOC - Indicator of Compromise
 
@@ -5081,8 +5081,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-2 | T1505 | CWE-89 | SQL Injection | High
+1 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+2 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+3 | T1068 | CWE-269 | Execution with Unnecessary Privileges | High
+4 | ... | ... | ... | ...
+
+There are 4 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -5090,8 +5094,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `griptape/tools/sql/tool.py` | High
-2 | Argument | `href` | Low
+1 | File | `/admin/archives/edit` | High
+2 | File | `/search.php` | Medium
+3 | File | `/src/main/java/com/hope/controller/WebController.java` | High
+4 | ... | ... | ...
+
+There are 13 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

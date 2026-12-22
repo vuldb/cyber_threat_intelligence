@@ -8,6 +8,7 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Bolivia Unknown:
 
+* [BO](https://vuldb.com/country/bo)
 * [US](https://vuldb.com/country/us)
 
 ## IOC - Indicator of Compromise
@@ -80,7 +81,16 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1592 | CWE-534 | Invocation of Process Using Visible Sensitive Information | High
+1 | T1068 | CWE-284 | Execution with Unnecessary Privileges | High
+2 | T1592 | CWE-534 | Invocation of Process Using Visible Sensitive Information | High
+
+## IOA - Indicator of Attack
+
+These _indicators of attack_ (IOA) list the potential fragments used for technical activities like reconnaissance, exploitation, privilege escalation, and exfiltration by Bolivia Unknown. This data is unique as it uses our predictive model for actor profiling.
+
+ID | Type | Indicator | Confidence
+-- | ---- | --------- | ----------
+1 | File | `/cgi-bin/dsk_mgr.cgi` | High
 
 ## References
 

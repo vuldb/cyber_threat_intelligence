@@ -1,16 +1,16 @@
 # Powload - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Powload](https://vuldb.com/?actor.powload). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Powload](https://vuldb.com/actor/powload). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.powload](https://vuldb.com/?actor.powload)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/powload](https://vuldb.com/actor/powload)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Powload:
 
-* [US](https://vuldb.com/?country.us)
-* [CL](https://vuldb.com/?country.cl)
-* [VN](https://vuldb.com/?country.vn)
+* [VN](https://vuldb.com/country/vn)
+* [CL](https://vuldb.com/country/cl)
+* [US](https://vuldb.com/country/us)
 * ...
 
 There are 4 more country items available. Please use our online service to access the data.
@@ -21,13 +21,13 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.61.29.155](https://vuldb.com/?ip.5.61.29.155) | 5-61-29-155.nrp.co | - | High
-2 | [31.14.103.164](https://vuldb.com/?ip.31.14.103.164) | dns103164.phdns19.es | - | High
-3 | [37.211.38.50](https://vuldb.com/?ip.37.211.38.50) | - | - | High
-4 | [42.114.73.81](https://vuldb.com/?ip.42.114.73.81) | - | - | High
-5 | [45.40.251.243](https://vuldb.com/?ip.45.40.251.243) | - | - | High
-6 | [47.99.85.122](https://vuldb.com/?ip.47.99.85.122) | - | - | High
-7 | [50.99.132.7](https://vuldb.com/?ip.50.99.132.7) | s50-99-132-7.ab.hsia.telus.net | - | High
+1 | [5.61.29.155](https://vuldb.com/ip/5.61.29.155) | 5-61-29-155.nrp.co | - | High
+2 | [31.14.103.164](https://vuldb.com/ip/31.14.103.164) | dns103164.phdns19.es | - | High
+3 | [37.211.38.50](https://vuldb.com/ip/37.211.38.50) | - | - | High
+4 | [42.114.73.81](https://vuldb.com/ip/42.114.73.81) | - | - | High
+5 | [45.40.251.243](https://vuldb.com/ip/45.40.251.243) | - | - | High
+6 | [47.99.85.122](https://vuldb.com/ip/47.99.85.122) | - | - | High
+7 | [50.99.132.7](https://vuldb.com/ip/50.99.132.7) | s50-99-132-7.ab.hsia.telus.net | - | High
 8 | ... | ... | ... | ...
 
 There are 26 more IOC items available. Please use our online service to access the data.
@@ -44,7 +44,7 @@ ID | Technique | Weakness | Description | Confidence
 4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 5 | ... | ... | ... | ...
 
-There are 14 more TTP items available. Please use our online service to access the data.
+There are 15 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -122,57 +122,56 @@ ID | Type | Indicator | Confidence
 68 | File | `/adminpanel/admin/facebox_modal/updateCourse.php` | High
 69 | File | `/adminpanel/admin/facebox_modal/updateExaminee.php` | High
 70 | File | `/adminpanel/admin/query/addCourseExe.php` | High
-71 | File | `/adminpanel/admin/query/deleteCourseExe.php` | High
-72 | File | `/adminpanel/admin/query/deleteExamExe.php` | High
-73 | File | `/adminpanel/admin/query/deleteQuestionExe.php` | High
-74 | File | `/adminpanel/admin/query/loginExe.php` | High
-75 | File | `/admin_class.php` | High
-76 | File | `/ajax.php` | Medium
-77 | File | `/api/blade-user/export-user` | High
-78 | File | `/api/process.php` | High
-79 | File | `/api/v2/maps` | Medium
-80 | File | `/app/uploading/upload-mp3.php` | High
-81 | File | `/application/controller/Pelanggan.php` | High
-82 | File | `/application/controller/Pengeluaran.php` | High
-83 | File | `/application/controller/Transaki.php` | High
-84 | File | `/assoc_table.php` | High
-85 | File | `/attendancelist.php` | High
-86 | File | `/backend/register.php` | High
-87 | File | `/cart.php` | Medium
-88 | File | `/catalog/all-products` | High
-89 | File | `/cgi-bin/koha/opac-MARCdetail.pl` | High
-90 | File | `/checkout` | Medium
-91 | File | `/classes/Master.php?f=delete_category` | High
-92 | File | `/classes/Master.php?f=load_registration` | High
-93 | File | `/classes/Master.php?f=log_employee` | High
-94 | File | `/classes/Master.php?f=log_visitor` | High
-95 | File | `/classes/Master.php?f=save_category` | High
-96 | File | `/classes/SystemSettings.php?f=update_settings` | High
-97 | File | `/classes/Users.php` | High
-98 | File | `/classes/Users.php?f=delete` | High
-99 | File | `/classes/Users.php?f=save` | High
-100 | File | `/cms/classes/Users.php?f=delete_client` | High
-101 | File | `/command_port.ini` | High
-102 | File | `/control/activate_case.php` | High
-103 | File | `/control/addcase_stage.php` | High
-104 | File | `/control/adds.php` | High
-105 | File | `/control/deactivate_case.php` | High
-106 | File | `/control/register_case.php` | High
-107 | File | `/deletefile.php` | High
-108 | File | `/description.php` | High
-109 | File | `/device.rsp?opt=sys&cmd=___S_O_S_T_R_E_A_MAX___` | High
-110 | File | `/Device/Device/GetDeviceInfoList?deviceCode=&searchField=&deviceState=` | High
-111 | File | `/diag_s.php` | Medium
-112 | File | `/doctor/view-appointment-detail.php` | High
-113 | File | `/edit-subject.php` | High
-114 | File | `/edit_book.php` | High
-115 | File | `/emgui/rest/ums/messages` | High
-116 | File | `/Employee/apply_leave.php` | High
-117 | File | `/Employee/changepassword.php` | High
-118 | File | `/Employee/delete_leave.php` | High
-119 | ... | ... | ...
+71 | File | `/admin_class.php` | High
+72 | File | `/ajax.php` | Medium
+73 | File | `/api/blade-user/export-user` | High
+74 | File | `/api/process.php` | High
+75 | File | `/api/v2/maps` | Medium
+76 | File | `/app/uploading/upload-mp3.php` | High
+77 | File | `/application/controller/Pelanggan.php` | High
+78 | File | `/application/controller/Pengeluaran.php` | High
+79 | File | `/application/controller/Transaki.php` | High
+80 | File | `/assoc_table.php` | High
+81 | File | `/attendancelist.php` | High
+82 | File | `/backend/register.php` | High
+83 | File | `/catalog/all-products` | High
+84 | File | `/cgi-bin/koha/opac-MARCdetail.pl` | High
+85 | File | `/checkout` | Medium
+86 | File | `/classes/Master.php?f=delete_category` | High
+87 | File | `/classes/Master.php?f=load_registration` | High
+88 | File | `/classes/Master.php?f=log_employee` | High
+89 | File | `/classes/Master.php?f=log_visitor` | High
+90 | File | `/classes/Master.php?f=save_category` | High
+91 | File | `/classes/SystemSettings.php?f=update_settings` | High
+92 | File | `/classes/Users.php` | High
+93 | File | `/classes/Users.php?f=delete` | High
+94 | File | `/classes/Users.php?f=save` | High
+95 | File | `/cms/classes/Users.php?f=delete_client` | High
+96 | File | `/command_port.ini` | High
+97 | File | `/control/activate_case.php` | High
+98 | File | `/control/addcase_stage.php` | High
+99 | File | `/control/adds.php` | High
+100 | File | `/control/deactivate_case.php` | High
+101 | File | `/control/register_case.php` | High
+102 | File | `/deletefile.php` | High
+103 | File | `/device.rsp?opt=sys&cmd=___S_O_S_T_R_E_A_MAX___` | High
+104 | File | `/Device/Device/GetDeviceInfoList?deviceCode=&searchField=&deviceState=` | High
+105 | File | `/diag_s.php` | Medium
+106 | File | `/doctor/view-appointment-detail.php` | High
+107 | File | `/edit-subject.php` | High
+108 | File | `/edit_book.php` | High
+109 | File | `/emgui/rest/ums/messages` | High
+110 | File | `/Employee/apply_leave.php` | High
+111 | File | `/Employee/changepassword.php` | High
+112 | File | `/Employee/delete_leave.php` | High
+113 | File | `/Employee/edit-profile.php` | High
+114 | File | `/employee_gatepass/classes/Users.php?f=ssave` | High
+115 | File | `/endpoint/add-image.php` | High
+116 | File | `/endpoint/delete-bill.php` | High
+117 | File | `/endpoint/delete-bookmark.php?bookmark=1` | High
+118 | ... | ... | ...
 
-There are 1058 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 1050 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -189,9 +188,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

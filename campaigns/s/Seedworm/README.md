@@ -66,9 +66,9 @@ ID | Type | Indicator | Confidence
 6 | File | `/admin.php?c=upload&f=zip&_noCache=0.1683794968` | High
 7 | File | `/admin/?page=zone` | High
 8 | File | `/admin/aboutus.php` | High
-9 | File | `/admin/action/delete-vaccine.php` | High
-10 | File | `/admin/actions/check-attendance.php` | High
-11 | File | `/admin/add-table.php` | High
+9 | File | `/admin/actions/check-attendance.php` | High
+10 | File | `/admin/add-table.php` | High
+11 | File | `/admin/add_trainers.php` | High
 12 | File | `/admin/admin_running.php` | High
 13 | File | `/Admin/akun_edit.php` | High
 14 | File | `/admin/apply.php` | High
@@ -110,16 +110,16 @@ ID | Type | Indicator | Confidence
 50 | File | `/ajax.php?Ajax=GetModal_Sensor_Graph` | High
 51 | File | `/alphaware/summary.php` | High
 52 | File | `/api/admin` | Medium
-53 | File | `/api/File/downloadFile` | High
-54 | File | `/api/settings` | High
-55 | File | `/api/store_integral/order/detail/:uni` | High
-56 | File | `/api/sys/login` | High
-57 | File | `/api/wizard/getCapability` | High
-58 | File | `/api/wizard/setLanguage` | High
-59 | File | `/app/api/controller/collect.php` | High
-60 | File | `/app/api/v1/openvpn.py` | High
-61 | File | `/app/controller/Api.php` | High
-62 | File | `/app/index/controller/Common.php` | High
+53 | File | `/api/advanced-search` | High
+54 | File | `/api/File/downloadFile` | High
+55 | File | `/api/settings` | High
+56 | File | `/api/store_integral/order/detail/:uni` | High
+57 | File | `/api/sys/login` | High
+58 | File | `/api/wizard/getCapability` | High
+59 | File | `/api/wizard/setLanguage` | High
+60 | File | `/app/api/controller/collect.php` | High
+61 | File | `/app/api/v1/openvpn.py` | High
+62 | File | `/app/controller/Api.php` | High
 63 | File | `/app/register.php?action=reg` | High
 64 | File | `/app/sys1.php` | High
 65 | File | `/applications/core/modules/admin/editor/toolbar.php` | High
@@ -136,9 +136,10 @@ ID | Type | Indicator | Confidence
 76 | File | `/boafrm/formTmultiAP` | High
 77 | File | `/borrow.php` | Medium
 78 | File | `/browse.php` | Medium
-79 | ... | ... | ...
+79 | File | `/cgi-bin/apkg_mgr.cgi` | High
+80 | ... | ... | ...
 
-There are 696 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 700 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

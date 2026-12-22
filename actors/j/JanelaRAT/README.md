@@ -39,7 +39,7 @@ ID | Technique | Weakness | Description | Confidence
 3 | T1059 | CWE-88, CWE-94 | Argument Injection | High
 4 | ... | ... | ... | ...
 
-There are 13 more TTP items available. Please use our online service to access the data.
+There are 14 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -88,10 +88,10 @@ ID | Type | Indicator | Confidence
 39 | File | `/SVFE2/pages/feegroups/country_group.jsf` | High
 40 | File | `/SystemMng.ashx` | High
 41 | File | `/textpattern/index.php` | High
-42 | File | `/upfile.cgi` | Medium
+42 | File | `/topic/queryAll` | High
 43 | ... | ... | ...
 
-There are 372 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 373 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

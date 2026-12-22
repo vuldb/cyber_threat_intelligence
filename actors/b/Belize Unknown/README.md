@@ -93,7 +93,7 @@ ID | Technique | Weakness | Description | Confidence
 4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 5 | ... | ... | ... | ...
 
-There are 18 more TTP items available. Please use our online service to access the data.
+There are 16 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -108,41 +108,39 @@ ID | Type | Indicator | Confidence
 5 | File | `/admin/categories/save` | High
 6 | File | `/admin/contact-us.php` | High
 7 | File | `/admin/delete_user.php` | High
-8 | File | `/admin/index.php` | High
-9 | File | `/admin/newsletterdel.php` | High
-10 | File | `/admin/pages/` | High
+8 | File | `/admin/fetch_product_details.php` | High
+9 | File | `/admin/index.php` | High
+10 | File | `/admin/newsletterdel.php` | High
 11 | File | `/admin/positions.php` | High
-12 | File | `/admin/receipt.php` | High
-13 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=0` | High
-14 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=1` | High
-15 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
-16 | File | `/Administrator/PHP/AdminEditUser.php` | High
-17 | File | `/Administrator/PHP/AdminReply.php` | High
-18 | File | `/admins` | Low
+12 | File | `/admin/project/update/2` | High
+13 | File | `/admin/receipt.php` | High
+14 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=0` | High
+15 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=1` | High
+16 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
+17 | File | `/Administrator/PHP/AdminEditUser.php` | High
+18 | File | `/Administrator/PHP/AdminReply.php` | High
 19 | File | `/adv_mac_filter.php` | High
 20 | File | `/ajax.php?action=login` | High
-21 | File | `/ajax/getBasicInfo.php` | High
-22 | File | `/api/files/recipepictures/` | High
-23 | File | `/app/register.php?action=reg` | High
-24 | File | `/authentication.cgi` | High
-25 | File | `/boaform/formSamba` | High
-26 | File | `/boafrm/formDdns` | High
-27 | File | `/boafrm/formTracerouteDiagnosticRun` | High
-28 | File | `/boafrm/formVpnConfigSetup` | High
-29 | File | `/boafrm/formWanConfigSetup` | High
-30 | File | `/cgi-bin/cstecgi.cgi` | High
-31 | File | `/cgi-bin/wlogin.cgi` | High
-32 | File | `/clientdetails/admin/regester.php` | High
-33 | File | `/detailtransac.php` | High
-34 | File | `/dev/ptpX` | Medium
-35 | File | `/editeddonor.php` | High
-36 | File | `/editprofile.php` | High
-37 | File | `/farm/product.php` | High
-38 | File | `/foreigner-search.php` | High
-39 | File | `/FrontEnd/Albums.php` | High
-40 | ... | ... | ...
+21 | File | `/api/files/recipepictures/` | High
+22 | File | `/app/register.php?action=reg` | High
+23 | File | `/authentication.cgi` | High
+24 | File | `/boaform/formSamba` | High
+25 | File | `/boafrm/formDdns` | High
+26 | File | `/boafrm/formTracerouteDiagnosticRun` | High
+27 | File | `/boafrm/formVpnConfigSetup` | High
+28 | File | `/boafrm/formWanConfigSetup` | High
+29 | File | `/cgi-bin/cstecgi.cgi` | High
+30 | File | `/detailtransac.php` | High
+31 | File | `/dev/ptpX` | Medium
+32 | File | `/editeddonor.php` | High
+33 | File | `/editprofile.php` | High
+34 | File | `/foreigner-search.php` | High
+35 | File | `/FrontEnd/Albums.php` | High
+36 | File | `/function.php` | High
+37 | File | `/gallery/api/status/` | High
+38 | ... | ... | ...
 
-There are 344 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 328 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

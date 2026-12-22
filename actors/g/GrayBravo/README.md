@@ -1,8 +1,8 @@
 # GrayBravo - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [GrayBravo](https://vuldb.com/?actor.graybravo). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [GrayBravo](https://vuldb.com/actor/graybravo). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.graybravo](https://vuldb.com/?actor.graybravo)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/graybravo](https://vuldb.com/actor/graybravo)
 
 ## Campaigns
 
@@ -14,12 +14,12 @@ The following _campaigns_ are known and can be associated with GrayBravo:
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with GrayBravo:
 
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* [RU](https://vuldb.com/?country.ru)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [RU](https://vuldb.com/country/ru)
 * ...
 
-There are 13 more country items available. Please use our online service to access the data.
+There are 14 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -27,23 +27,23 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.35.44.176](https://vuldb.com/?ip.5.35.44.176) | v348180.hosted-by-vdsina.com | CastleRAT / CastleLoader | High
-2 | [31.58.50.160](https://vuldb.com/?ip.31.58.50.160) | - | CastleRAT / CastleLoader | High
-3 | [31.58.87.132](https://vuldb.com/?ip.31.58.87.132) | - | CastleRAT / CastleLoader | High
-4 | [34.72.90.40](https://vuldb.com/?ip.34.72.90.40) | 40.90.72.34.bc.googleusercontent.com | CastleRAT / CastleLoader | Medium
-5 | [45.11.180.174](https://vuldb.com/?ip.45.11.180.174) | - | CastleRAT / CastleLoader | High
-6 | [45.11.180.198](https://vuldb.com/?ip.45.11.180.198) | - | CastleRAT / CastleLoader | High
-7 | [45.11.181.59](https://vuldb.com/?ip.45.11.181.59) | - | CastleRAT / CastleLoader | High
-8 | [45.11.183.19](https://vuldb.com/?ip.45.11.183.19) | - | CastleRAT / CastleLoader | High
-9 | [45.11.183.45](https://vuldb.com/?ip.45.11.183.45) | - | CastleRAT / CastleLoader | High
-10 | [45.11.183.165](https://vuldb.com/?ip.45.11.183.165) | - | CastleRAT / CastleLoader | High
-11 | [45.32.69.11](https://vuldb.com/?ip.45.32.69.11) | 45.32.69.11.vultrusercontent.com | CastleRAT / CastleLoader | Medium
-12 | [45.61.136.81](https://vuldb.com/?ip.45.61.136.81) | - | CastleRAT / CastleLoader | High
-13 | [45.134.26.41](https://vuldb.com/?ip.45.134.26.41) | - | CastleRAT / CastleLoader | High
-14 | [45.135.232.149](https://vuldb.com/?ip.45.135.232.149) | - | CastleRAT / CastleLoader | High
-15 | [45.144.53.62](https://vuldb.com/?ip.45.144.53.62) | 137397.h2.nexus | CastleRAT / CastleLoader | High
-16 | [45.155.249.121](https://vuldb.com/?ip.45.155.249.121) | - | CastleRAT / CastleLoader | High
-17 | [46.28.67.22](https://vuldb.com/?ip.46.28.67.22) | vds1514425.hosted-by-itldc.com | CastleRAT / CastleLoader | High
+1 | [5.35.44.176](https://vuldb.com/ip/5.35.44.176) | v348180.hosted-by-vdsina.com | CastleRAT / CastleLoader | High
+2 | [31.58.50.160](https://vuldb.com/ip/31.58.50.160) | - | CastleRAT / CastleLoader | High
+3 | [31.58.87.132](https://vuldb.com/ip/31.58.87.132) | - | CastleRAT / CastleLoader | High
+4 | [34.72.90.40](https://vuldb.com/ip/34.72.90.40) | 40.90.72.34.bc.googleusercontent.com | CastleRAT / CastleLoader | Medium
+5 | [45.11.180.174](https://vuldb.com/ip/45.11.180.174) | - | CastleRAT / CastleLoader | High
+6 | [45.11.180.198](https://vuldb.com/ip/45.11.180.198) | - | CastleRAT / CastleLoader | High
+7 | [45.11.181.59](https://vuldb.com/ip/45.11.181.59) | - | CastleRAT / CastleLoader | High
+8 | [45.11.183.19](https://vuldb.com/ip/45.11.183.19) | - | CastleRAT / CastleLoader | High
+9 | [45.11.183.45](https://vuldb.com/ip/45.11.183.45) | - | CastleRAT / CastleLoader | High
+10 | [45.11.183.165](https://vuldb.com/ip/45.11.183.165) | - | CastleRAT / CastleLoader | High
+11 | [45.32.69.11](https://vuldb.com/ip/45.32.69.11) | 45.32.69.11.vultrusercontent.com | CastleRAT / CastleLoader | Medium
+12 | [45.61.136.81](https://vuldb.com/ip/45.61.136.81) | - | CastleRAT / CastleLoader | High
+13 | [45.134.26.41](https://vuldb.com/ip/45.134.26.41) | - | CastleRAT / CastleLoader | High
+14 | [45.135.232.149](https://vuldb.com/ip/45.135.232.149) | - | CastleRAT / CastleLoader | High
+15 | [45.144.53.62](https://vuldb.com/ip/45.144.53.62) | 137397.h2.nexus | CastleRAT / CastleLoader | High
+16 | [45.155.249.121](https://vuldb.com/ip/45.155.249.121) | - | CastleRAT / CastleLoader | High
+17 | [46.28.67.22](https://vuldb.com/ip/46.28.67.22) | vds1514425.hosted-by-itldc.com | CastleRAT / CastleLoader | High
 18 | ... | ... | ... | ...
 
 There are 68 more IOC items available. Please use our online service to access the data.
@@ -61,7 +61,7 @@ ID | Technique | Weakness | Description | Confidence
 5 | T1068 | CWE-250, CWE-264, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
 6 | ... | ... | ... | ...
 
-There are 21 more TTP items available. Please use our online service to access the data.
+There are 22 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -118,9 +118,10 @@ ID | Type | Indicator | Confidence
 47 | File | `/cms/category/list` | High
 48 | File | `/CoinExchange_CryptoExchange_Java-master/00_framework/core/src/main/java/com/bizzan/bitrade/util/UploadFileUtil.java` | High
 49 | File | `/courses/` | Medium
-50 | ... | ... | ...
+50 | File | `/data/data/com.phonepe.app/databases/` | High
+51 | ... | ... | ...
 
-There are 439 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 448 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -132,9 +133,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

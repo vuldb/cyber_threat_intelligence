@@ -1,16 +1,16 @@
 # Bugsleep - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Bugsleep](https://vuldb.com/?actor.bugsleep). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Bugsleep](https://vuldb.com/actor/bugsleep). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.bugsleep](https://vuldb.com/?actor.bugsleep)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/bugsleep](https://vuldb.com/actor/bugsleep)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Bugsleep:
 
-* [US](https://vuldb.com/?country.us)
-* [CH](https://vuldb.com/?country.ch)
-* [RU](https://vuldb.com/?country.ru)
+* [US](https://vuldb.com/country/us)
+* [CH](https://vuldb.com/country/ch)
+* [RU](https://vuldb.com/country/ru)
 * ...
 
 There are 17 more country items available. Please use our online service to access the data.
@@ -21,9 +21,9 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [1.235.234.202](https://vuldb.com/?ip.1.235.234.202) | - | - | High
-2 | [5.239.61.97](https://vuldb.com/?ip.5.239.61.97) | - | - | High
-3 | [46.19.143.14](https://vuldb.com/?ip.46.19.143.14) | hostedby.privatelayer.com | - | High
+1 | [1.235.234.202](https://vuldb.com/ip/1.235.234.202) | - | - | High
+2 | [5.239.61.97](https://vuldb.com/ip/5.239.61.97) | - | - | High
+3 | [46.19.143.14](https://vuldb.com/ip/46.19.143.14) | hostedby.privatelayer.com | - | High
 4 | ... | ... | ... | ...
 
 There are 1 more IOC items available. Please use our online service to access the data.
@@ -41,7 +41,7 @@ ID | Technique | Weakness | Description | Confidence
 5 | T1068 | CWE-250, CWE-264, CWE-266, CWE-269, CWE-274, CWE-284 | Execution with Unnecessary Privileges | High
 6 | ... | ... | ... | ...
 
-There are 19 more TTP items available. Please use our online service to access the data.
+There are 18 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -102,31 +102,32 @@ ID | Type | Indicator | Confidence
 51 | File | `/api/settings` | High
 52 | File | `/api/sys/login` | High
 53 | File | `/api/wizard/getCapability` | High
-54 | File | `/app/api/controller/collect.php` | High
-55 | File | `/app/api/v1/openvpn.py` | High
-56 | File | `/app/controller/Api.php` | High
-57 | File | `/app/index/controller/Common.php` | High
-58 | File | `/app/register.php?action=reg` | High
-59 | File | `/app/sys1.php` | High
-60 | File | `/applications/core/modules/admin/editor/toolbar.php` | High
-61 | File | `/Applications/Google\ Drive.app/Contents/MacOS` | High
-62 | File | `/applications/nexus/modules/front/store/store.php` | High
-63 | File | `/assetsGroupReport/assetsService.j%73p` | High
-64 | File | `/auth.asp` | Medium
-65 | File | `/backend/doc/his_doc_update-account.php` | High
-66 | File | `/bin/httpd` | Medium
-67 | File | `/bitrix/admin/ldap_server_edit.php` | High
-68 | File | `/biurl_grou` | Medium
-69 | File | `/boaform/formSysCmd` | High
-70 | File | `/boafrm/formDMZ` | High
-71 | File | `/boafrm/formTmultiAP` | High
-72 | File | `/borrow.php` | Medium
-73 | File | `/browse.php` | Medium
-74 | File | `/cgi-bin/apkg_mgr.cgi` | High
-75 | File | `/cgi-bin/cstecgi.cgi` | High
-76 | ... | ... | ...
+54 | File | `/api/wizard/setLanguage` | High
+55 | File | `/app/api/controller/collect.php` | High
+56 | File | `/app/api/v1/openvpn.py` | High
+57 | File | `/app/controller/Api.php` | High
+58 | File | `/app/index/controller/Common.php` | High
+59 | File | `/app/register.php?action=reg` | High
+60 | File | `/app/sys1.php` | High
+61 | File | `/applications/core/modules/admin/editor/toolbar.php` | High
+62 | File | `/Applications/Google\ Drive.app/Contents/MacOS` | High
+63 | File | `/applications/nexus/modules/front/store/store.php` | High
+64 | File | `/assetsGroupReport/assetsService.j%73p` | High
+65 | File | `/auth.asp` | Medium
+66 | File | `/backend/doc/his_doc_update-account.php` | High
+67 | File | `/bin/httpd` | Medium
+68 | File | `/bitrix/admin/ldap_server_edit.php` | High
+69 | File | `/biurl_grou` | Medium
+70 | File | `/boaform/formSysCmd` | High
+71 | File | `/boafrm/formDMZ` | High
+72 | File | `/boafrm/formTmultiAP` | High
+73 | File | `/borrow.php` | Medium
+74 | File | `/browse.php` | Medium
+75 | File | `/cgi-bin/apkg_mgr.cgi` | High
+76 | File | `/cgi-bin/cstecgi.cgi` | High
+77 | ... | ... | ...
 
-There are 664 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 680 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -138,9 +139,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

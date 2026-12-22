@@ -1,19 +1,19 @@
 # Blackshades - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Blackshades](https://vuldb.com/?actor.blackshades). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Blackshades](https://vuldb.com/actor/blackshades). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.blackshades](https://vuldb.com/?actor.blackshades)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/blackshades](https://vuldb.com/actor/blackshades)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Blackshades:
 
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* [AR](https://vuldb.com/?country.ar)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [AR](https://vuldb.com/country/ar)
 * ...
 
-There are 3 more country items available. Please use our online service to access the data.
+There are 2 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -21,25 +21,25 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [3.25.79.112](https://vuldb.com/?ip.3.25.79.112) | ec2-3-25-79-112.ap-southeast-2.compute.amazonaws.com | - | Medium
-2 | [3.26.57.58](https://vuldb.com/?ip.3.26.57.58) | ec2-3-26-57-58.ap-southeast-2.compute.amazonaws.com | - | Medium
-3 | [3.28.207.122](https://vuldb.com/?ip.3.28.207.122) | ec2-3-28-207-122.me-central-1.compute.amazonaws.com | - | Medium
-4 | [3.29.129.59](https://vuldb.com/?ip.3.29.129.59) | ec2-3-29-129-59.me-central-1.compute.amazonaws.com | - | Medium
-5 | [3.36.49.39](https://vuldb.com/?ip.3.36.49.39) | ec2-3-36-49-39.ap-northeast-2.compute.amazonaws.com | - | Medium
-6 | [3.69.51.52](https://vuldb.com/?ip.3.69.51.52) | ec2-3-69-51-52.eu-central-1.compute.amazonaws.com | - | Medium
-7 | [3.95.187.183](https://vuldb.com/?ip.3.95.187.183) | ec2-3-95-187-183.compute-1.amazonaws.com | - | Medium
-8 | [3.95.223.25](https://vuldb.com/?ip.3.95.223.25) | ec2-3-95-223-25.compute-1.amazonaws.com | - | Medium
-9 | [3.124.115.208](https://vuldb.com/?ip.3.124.115.208) | ec2-3-124-115-208.eu-central-1.compute.amazonaws.com | - | Medium
-10 | [3.124.185.25](https://vuldb.com/?ip.3.124.185.25) | ec2-3-124-185-25.eu-central-1.compute.amazonaws.com | - | Medium
-11 | [3.249.210.217](https://vuldb.com/?ip.3.249.210.217) | ec2-3-249-210-217.eu-west-1.compute.amazonaws.com | - | Medium
-12 | [13.36.240.203](https://vuldb.com/?ip.13.36.240.203) | ec2-13-36-240-203.eu-west-3.compute.amazonaws.com | - | Medium
-13 | [13.37.235.159](https://vuldb.com/?ip.13.37.235.159) | ec2-13-37-235-159.eu-west-3.compute.amazonaws.com | - | Medium
-14 | [13.39.158.86](https://vuldb.com/?ip.13.39.158.86) | ec2-13-39-158-86.eu-west-3.compute.amazonaws.com | - | Medium
-15 | [13.40.64.210](https://vuldb.com/?ip.13.40.64.210) | ec2-13-40-64-210.eu-west-2.compute.amazonaws.com | - | Medium
-16 | [13.49.46.48](https://vuldb.com/?ip.13.49.46.48) | ec2-13-49-46-48.eu-north-1.compute.amazonaws.com | - | Medium
-17 | [13.61.196.0](https://vuldb.com/?ip.13.61.196.0) | ec2-13-61-196-0.eu-north-1.compute.amazonaws.com | - | Medium
-18 | [13.203.75.50](https://vuldb.com/?ip.13.203.75.50) | ec2-13-203-75-50.ap-south-1.compute.amazonaws.com | - | Medium
-19 | [13.203.75.52](https://vuldb.com/?ip.13.203.75.52) | ec2-13-203-75-52.ap-south-1.compute.amazonaws.com | - | Medium
+1 | [3.25.79.112](https://vuldb.com/ip/3.25.79.112) | ec2-3-25-79-112.ap-southeast-2.compute.amazonaws.com | - | Medium
+2 | [3.26.57.58](https://vuldb.com/ip/3.26.57.58) | ec2-3-26-57-58.ap-southeast-2.compute.amazonaws.com | - | Medium
+3 | [3.28.207.122](https://vuldb.com/ip/3.28.207.122) | ec2-3-28-207-122.me-central-1.compute.amazonaws.com | - | Medium
+4 | [3.29.129.59](https://vuldb.com/ip/3.29.129.59) | ec2-3-29-129-59.me-central-1.compute.amazonaws.com | - | Medium
+5 | [3.36.49.39](https://vuldb.com/ip/3.36.49.39) | ec2-3-36-49-39.ap-northeast-2.compute.amazonaws.com | - | Medium
+6 | [3.69.51.52](https://vuldb.com/ip/3.69.51.52) | ec2-3-69-51-52.eu-central-1.compute.amazonaws.com | - | Medium
+7 | [3.95.187.183](https://vuldb.com/ip/3.95.187.183) | ec2-3-95-187-183.compute-1.amazonaws.com | - | Medium
+8 | [3.95.223.25](https://vuldb.com/ip/3.95.223.25) | ec2-3-95-223-25.compute-1.amazonaws.com | - | Medium
+9 | [3.124.115.208](https://vuldb.com/ip/3.124.115.208) | ec2-3-124-115-208.eu-central-1.compute.amazonaws.com | - | Medium
+10 | [3.124.185.25](https://vuldb.com/ip/3.124.185.25) | ec2-3-124-185-25.eu-central-1.compute.amazonaws.com | - | Medium
+11 | [3.249.210.217](https://vuldb.com/ip/3.249.210.217) | ec2-3-249-210-217.eu-west-1.compute.amazonaws.com | - | Medium
+12 | [13.36.240.203](https://vuldb.com/ip/13.36.240.203) | ec2-13-36-240-203.eu-west-3.compute.amazonaws.com | - | Medium
+13 | [13.37.235.159](https://vuldb.com/ip/13.37.235.159) | ec2-13-37-235-159.eu-west-3.compute.amazonaws.com | - | Medium
+14 | [13.39.158.86](https://vuldb.com/ip/13.39.158.86) | ec2-13-39-158-86.eu-west-3.compute.amazonaws.com | - | Medium
+15 | [13.40.64.210](https://vuldb.com/ip/13.40.64.210) | ec2-13-40-64-210.eu-west-2.compute.amazonaws.com | - | Medium
+16 | [13.49.46.48](https://vuldb.com/ip/13.49.46.48) | ec2-13-49-46-48.eu-north-1.compute.amazonaws.com | - | Medium
+17 | [13.61.196.0](https://vuldb.com/ip/13.61.196.0) | ec2-13-61-196-0.eu-north-1.compute.amazonaws.com | - | Medium
+18 | [13.203.75.50](https://vuldb.com/ip/13.203.75.50) | ec2-13-203-75-50.ap-south-1.compute.amazonaws.com | - | Medium
+19 | [13.203.75.52](https://vuldb.com/ip/13.203.75.52) | ec2-13-203-75-52.ap-south-1.compute.amazonaws.com | - | Medium
 20 | ... | ... | ... | ...
 
 There are 76 more IOC items available. Please use our online service to access the data.
@@ -56,7 +56,7 @@ ID | Technique | Weakness | Description | Confidence
 4 | T1059.007 | CWE-79, CWE-84 | Basic Cross Site Scripting | High
 5 | ... | ... | ... | ...
 
-There are 16 more TTP items available. Please use our online service to access the data.
+There are 15 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -99,10 +99,9 @@ ID | Type | Indicator | Confidence
 33 | File | `/boafrm/formNewSchedule` | High
 34 | File | `/boafrm/formOpMode` | High
 35 | File | `/boafrm/formVpnConfigSetup` | High
-36 | File | `/boafrm/formWlAc` | High
-37 | ... | ... | ...
+36 | ... | ... | ...
 
-There are 319 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 313 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -206,9 +205,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

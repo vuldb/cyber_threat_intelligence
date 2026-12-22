@@ -39,7 +39,7 @@ ID | Technique | Weakness | Description | Confidence
 3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 4 | ... | ... | ... | ...
 
-There are 12 more TTP items available. Please use our online service to access the data.
+There are 13 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -53,22 +53,23 @@ ID | Type | Indicator | Confidence
 4 | File | `/admin/group` | Medium
 5 | File | `/admin/group/list/` | High
 6 | File | `/admin/service/stop/` | High
-7 | File | `/CCMAdmin/serverlist.asp` | High
-8 | File | `/cgi-bin/wapopen` | High
-9 | File | `/cgi.cgi` | Medium
-10 | File | `/de/cgi/dfs_guest/` | High
-11 | File | `/forum/away.php` | High
-12 | File | `/front/roomtype-details.php` | High
-13 | File | `/index.php` | Medium
-14 | File | `/member/index.php` | High
-15 | File | `/public/plugins/` | High
-16 | File | `/roomtype-details.php` | High
-17 | File | `/sbin/conf.d/SuSEconfig.javarunt` | High
-18 | File | `/snews/` | Low
-19 | File | `/sputum_form.php` | High
-20 | ... | ... | ...
+7 | File | `/adminapi/product/product_export` | High
+8 | File | `/CCMAdmin/serverlist.asp` | High
+9 | File | `/cgi-bin/wapopen` | High
+10 | File | `/cgi.cgi` | Medium
+11 | File | `/de/cgi/dfs_guest/` | High
+12 | File | `/forum/away.php` | High
+13 | File | `/front/roomtype-details.php` | High
+14 | File | `/goform/DhcpSetSe` | High
+15 | File | `/index.php` | Medium
+16 | File | `/index.php/Search` | High
+17 | File | `/member/index.php` | High
+18 | File | `/public/plugins/` | High
+19 | File | `/register.php` | High
+20 | File | `/roomtype-details.php` | High
+21 | ... | ... | ...
 
-There are 166 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 178 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

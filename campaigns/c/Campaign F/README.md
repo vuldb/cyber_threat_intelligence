@@ -1,16 +1,16 @@
 # Campaign F - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the campaign known as _Campaign F_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the campaign known as _Campaign F_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor](https://vuldb.com/?actor)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Campaign F:
 
-* [RO](https://vuldb.com/?country.ro)
-* [TT](https://vuldb.com/?country.tt)
-* [US](https://vuldb.com/?country.us)
+* [RO](https://vuldb.com/country/ro)
+* [TT](https://vuldb.com/country/tt)
+* [US](https://vuldb.com/country/us)
 * ...
 
 There are 5 more country items available. Please use our online service to access the data.
@@ -21,7 +21,7 @@ These _actors_ are associated with Campaign F or other actors linked to the camp
 
 ID | Actor | Confidence
 -- | ----- | ----------
-1 | [Kwampirs](https://vuldb.com/?actor.kwampirs) | High
+1 | [Kwampirs](https://vuldb.com/actor/kwampirs) | High
 
 ## IOC - Indicator of Compromise
 
@@ -29,15 +29,15 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [5.141.117.26](https://vuldb.com/?ip.5.141.117.26) | - | [Kwampirs](https://vuldb.com/?actor.kwampirs) | High
-2 | [16.98.53.86](https://vuldb.com/?ip.16.98.53.86) | 016-098-053-086.res.spectrum.com | [Kwampirs](https://vuldb.com/?actor.kwampirs) | High
-3 | [16.137.46.91](https://vuldb.com/?ip.16.137.46.91) | - | [Kwampirs](https://vuldb.com/?actor.kwampirs) | High
-4 | [17.125.84.121](https://vuldb.com/?ip.17.125.84.121) | - | [Kwampirs](https://vuldb.com/?actor.kwampirs) | High
-5 | [20.26.32.106](https://vuldb.com/?ip.20.26.32.106) | - | [Kwampirs](https://vuldb.com/?actor.kwampirs) | High
-6 | [21.124.73.107](https://vuldb.com/?ip.21.124.73.107) | - | [Kwampirs](https://vuldb.com/?actor.kwampirs) | High
-7 | [25.28.74.29](https://vuldb.com/?ip.25.28.74.29) | - | [Kwampirs](https://vuldb.com/?actor.kwampirs) | High
-8 | [26.128.82.46](https://vuldb.com/?ip.26.128.82.46) | - | [Kwampirs](https://vuldb.com/?actor.kwampirs) | High
-9 | [37.132.64.55](https://vuldb.com/?ip.37.132.64.55) | 55.64.132.37.dynamic.jazztel.es | [Kwampirs](https://vuldb.com/?actor.kwampirs) | High
+1 | [5.141.117.26](https://vuldb.com/ip/5.141.117.26) | - | [Kwampirs](https://vuldb.com/actor/kwampirs) | High
+2 | [16.98.53.86](https://vuldb.com/ip/16.98.53.86) | 016-098-053-086.res.spectrum.com | [Kwampirs](https://vuldb.com/actor/kwampirs) | High
+3 | [16.137.46.91](https://vuldb.com/ip/16.137.46.91) | - | [Kwampirs](https://vuldb.com/actor/kwampirs) | High
+4 | [17.125.84.121](https://vuldb.com/ip/17.125.84.121) | - | [Kwampirs](https://vuldb.com/actor/kwampirs) | High
+5 | [20.26.32.106](https://vuldb.com/ip/20.26.32.106) | - | [Kwampirs](https://vuldb.com/actor/kwampirs) | High
+6 | [21.124.73.107](https://vuldb.com/ip/21.124.73.107) | - | [Kwampirs](https://vuldb.com/actor/kwampirs) | High
+7 | [25.28.74.29](https://vuldb.com/ip/25.28.74.29) | - | [Kwampirs](https://vuldb.com/actor/kwampirs) | High
+8 | [26.128.82.46](https://vuldb.com/ip/26.128.82.46) | - | [Kwampirs](https://vuldb.com/actor/kwampirs) | High
+9 | [37.132.64.55](https://vuldb.com/ip/37.132.64.55) | 55.64.132.37.dynamic.jazztel.es | [Kwampirs](https://vuldb.com/actor/kwampirs) | High
 10 | ... | ... | ... | ...
 
 There are 36 more IOC items available. Please use our online service to access the data.
@@ -78,9 +78,9 @@ The following list contains _external sources_ which discuss the campaign and th
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

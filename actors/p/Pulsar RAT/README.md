@@ -8,8 +8,8 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Pulsar RAT:
 
-* [UY](https://vuldb.com/country/uy)
 * [US](https://vuldb.com/country/us)
+* [UY](https://vuldb.com/country/uy)
 * [NL](https://vuldb.com/country/nl)
 * ...
 
@@ -44,20 +44,21 @@ ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/?page=reports` | High
 2 | File | `/aboutedit.php` | High
-3 | File | `/admin/admin-profile.php` | High
-4 | File | `/admin/save_user.php` | High
-5 | File | `/api/v4/teams/{team_id}/channels/ids` | High
-6 | File | `/app/controller/share.class.php` | High
-7 | File | `/boafrm/formNewSchedule` | High
-8 | File | `/boafrm/formWirelessTbl` | High
-9 | File | `/boafrm/formWlwds` | High
-10 | File | `/cgi-bin/cstecgi.cgi` | High
-11 | File | `/check_availability.php` | High
-12 | File | `/classes/Master.php` | High
-13 | File | `/classes/Master.php?f=delete_category` | High
-14 | ... | ... | ...
+3 | File | `/admin/addadvertisement.php` | High
+4 | File | `/admin/admin-profile.php` | High
+5 | File | `/admin/save_user.php` | High
+6 | File | `/api/v4/teams/{team_id}/channels/ids` | High
+7 | File | `/app/controller/share.class.php` | High
+8 | File | `/boafrm/formNewSchedule` | High
+9 | File | `/boafrm/formWirelessTbl` | High
+10 | File | `/boafrm/formWlwds` | High
+11 | File | `/cgi-bin/cstecgi.cgi` | High
+12 | File | `/check_availability.php` | High
+13 | File | `/classes/Master.php` | High
+14 | File | `/classes/Master.php?f=delete_category` | High
+15 | ... | ... | ...
 
-There are 109 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 115 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

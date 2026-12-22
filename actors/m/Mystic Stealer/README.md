@@ -167,7 +167,7 @@ ID | Type | Indicator | Confidence
 102 | File | `/admin/wangkan_list.php` | High
 103 | ... | ... | ...
 
-There are 908 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 910 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

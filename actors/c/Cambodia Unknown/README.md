@@ -8,7 +8,7 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Cambodia Unknown:
 
-* [CN](https://vuldb.com/country/cn)
+* [KH](https://vuldb.com/country/kh)
 
 ## IOC - Indicator of Compromise
 
@@ -228,7 +228,7 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1202 | CWE-77 | Command Shell in Externally Accessible Directory | High
+1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
 
 ## IOA - Indicator of Attack
 
@@ -236,7 +236,8 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/goform/telnet` | High
+1 | File | `/admin/add-propertytype.php` | High
+2 | Argument | `Land Property Type` | High
 
 ## References
 

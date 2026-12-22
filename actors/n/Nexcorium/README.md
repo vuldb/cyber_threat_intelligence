@@ -8,6 +8,7 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Nexcorium:
 
+* [US](https://vuldb.com/country/us)
 * [NL](https://vuldb.com/country/nl)
 
 ## IOC - Indicator of Compromise
@@ -25,7 +26,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1574 | CWE-427 | Untrusted Search Path | High
+1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+2 | T1505 | CWE-89 | SQL Injection | High
+3 | T1574 | CWE-427 | Untrusted Search Path | High
+4 | ... | ... | ... | ...
+
+There are 1 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -33,7 +39,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | Library | `tak_deco_lib.dll` | High
+1 | File | `/account.php?q=quiz` | High
+2 | File | `/classes/Users.php?f=save` | High
+3 | File | `bfd/elflink.c` | High
+4 | ... | ... | ...
+
+There are 10 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -45,7 +56,7 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License

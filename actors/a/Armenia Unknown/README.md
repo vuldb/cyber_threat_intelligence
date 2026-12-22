@@ -8,7 +8,7 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Armenia Unknown:
 
-* [US](https://vuldb.com/country/us)
+* [GB](https://vuldb.com/country/gb)
 
 ## IOC - Indicator of Compromise
 
@@ -116,25 +116,14 @@ ID | IP address | Hostname | Campaign | Confidence
 
 There are 383 more IOC items available. Please use our online service to access the data.
 
-## TTP - Tactics, Techniques, Procedures
-
-_Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK techniques used by _Armenia Unknown_. This data is unique as it uses our predictive model for actor profiling.
-
-ID | Technique | Weakness | Description | Confidence
--- | --------- | -------- | ----------- | ----------
-1 | T1068 | CWE-264 | Execution with Unnecessary Privileges | High
-2 | T1505 | CWE-89 | SQL Injection | High
-3 | T1592 | CWE-497 | Invocation of Process Using Visible Sensitive Information | High
-
 ## IOA - Indicator of Attack
 
 These _indicators of attack_ (IOA) list the potential fragments used for technical activities like reconnaissance, exploitation, privilege escalation, and exfiltration by Armenia Unknown. This data is unique as it uses our predictive model for actor profiling.
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/auth/auth.php?user=1` | High
-2 | File | `ESConfigTool.exe` | High
-3 | Argument | `username` | Medium
+1 | Library | `struct2json/inc/s2jdef.h` | High
+2 | Argument | `valuestring` | Medium
 
 ## References
 
@@ -149,7 +138,7 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License

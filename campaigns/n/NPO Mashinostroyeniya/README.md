@@ -9,8 +9,8 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with NPO Mashinostroyeniya:
 
 * [US](https://vuldb.com/country/us)
-* [DE](https://vuldb.com/country/de)
 * [FR](https://vuldb.com/country/fr)
+* [DE](https://vuldb.com/country/de)
 * ...
 
 There are 2 more country items available. Please use our online service to access the data.
@@ -42,12 +42,13 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-2 | T1068 | CWE-284 | Execution with Unnecessary Privileges | High
-3 | T1202 | CWE-77, CWE-78 | Command Shell in Externally Accessible Directory | High
-4 | ... | ... | ... | ...
+1 | T1006 | CWE-22 | Path Traversal | High
+2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+3 | T1059 | CWE-94 | Argument Injection | High
+4 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+5 | ... | ... | ... | ...
 
-There are 4 more TTP items available. Please use our online service to access the data.
+There are 15 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -55,12 +56,21 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `arch/x86/kernel/fpu/regset.c` | High
-2 | File | `Forms/tools_admin_1` | High
-3 | File | `index.php` | Medium
-4 | ... | ... | ...
+1 | File | `/auth/user/signup` | High
+2 | File | `/bin/httpd` | Medium
+3 | File | `/callback/order/submit` | High
+4 | File | `/cgi-bin/cstecgi.cgi` | High
+5 | File | `/cgi-bin/index.php` | High
+6 | File | `/cgi-bin/vitogate.cgi` | High
+7 | File | `/controller/api/Room.php` | High
+8 | File | `/etc/rc.d/init.d/mountfs` | High
+9 | File | `/file/infoAdd.php` | High
+10 | File | `/general/user-info` | High
+11 | File | `/goform/formWlanMP` | High
+12 | File | `/goform/RouteStatic` | High
+13 | ... | ... | ...
 
-There are 10 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 103 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

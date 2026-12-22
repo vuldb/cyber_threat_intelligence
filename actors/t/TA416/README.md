@@ -55,13 +55,14 @@ ID | Type | Indicator | Confidence
 5 | File | `/admin/departments/view_department.php` | High
 6 | File | `/admin/newsletterdel.php` | High
 7 | File | `/admin_delete.php` | High
-8 | File | `/brand/queryAll` | High
-9 | File | `/educacenso/consulta` | High
-10 | File | `/etc/hosts` | Medium
-11 | File | `/file/upload/1` | High
-12 | ... | ... | ...
+8 | File | `/boafrm/formDebugDiagnosticRun` | High
+9 | File | `/brand/queryAll` | High
+10 | File | `/cgi-bin/glc` | Medium
+11 | File | `/educacenso/consulta` | High
+12 | File | `/etc/hosts` | Medium
+13 | ... | ... | ...
 
-There are 94 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 101 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

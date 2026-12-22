@@ -1,8 +1,8 @@
 # Gafgyt - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Gafgyt](https://vuldb.com/?actor.gafgyt). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Gafgyt](https://vuldb.com/actor/gafgyt). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.gafgyt](https://vuldb.com/?actor.gafgyt)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/gafgyt](https://vuldb.com/actor/gafgyt)
 
 ## Campaigns
 
@@ -12,213 +12,127 @@ The following _campaigns_ are known and can be associated with Gafgyt:
 * CVE-2017-5638 / CVE-2018-9866
 * DDoS Ukraine
 
-## Countries
-
-These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Gafgyt:
-
-* [VN](https://vuldb.com/?country.vn)
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* ...
-
-There are 1 more country items available. Please use our online service to access the data.
-
 ## IOC - Indicator of Compromise
 
 These _indicators of compromise_ (IOC) indicate associated network resources which are known to be part of research and attack activities of Gafgyt.
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [2.58.113.219](https://vuldb.com/?ip.2.58.113.219) | tube-server.com | - | High
-2 | [5.175.192.151](https://vuldb.com/?ip.5.175.192.151) | static.151.192.175.5.clients.magichosting.de | - | High
-3 | [5.175.249.52](https://vuldb.com/?ip.5.175.249.52) | - | - | High
-4 | [5.180.82.153](https://vuldb.com/?ip.5.180.82.153) | - | - | High
-5 | [5.180.82.194](https://vuldb.com/?ip.5.180.82.194) | - | - | High
-6 | [5.253.86.21](https://vuldb.com/?ip.5.253.86.21) | - | - | High
-7 | [5.255.115.105](https://vuldb.com/?ip.5.255.115.105) | - | - | High
-8 | [5.255.121.213](https://vuldb.com/?ip.5.255.121.213) | - | - | High
-9 | [23.137.100.69](https://vuldb.com/?ip.23.137.100.69) | - | - | High
-10 | [23.154.80.50](https://vuldb.com/?ip.23.154.80.50) | - | - | High
-11 | [23.160.193.251](https://vuldb.com/?ip.23.160.193.251) | wind.chi.vuxio.net | - | High
-12 | [23.177.185.39](https://vuldb.com/?ip.23.177.185.39) | - | - | High
-13 | [23.177.185.84](https://vuldb.com/?ip.23.177.185.84) | - | - | High
-14 | [31.56.39.249](https://vuldb.com/?ip.31.56.39.249) | - | - | High
-15 | [31.58.58.113](https://vuldb.com/?ip.31.58.58.113) | - | - | High
-16 | [31.179.176.102](https://vuldb.com/?ip.31.179.176.102) | 31-179-176-102.dynamic.play.pl | - | High
-17 | [34.28.122.156](https://vuldb.com/?ip.34.28.122.156) | 156.122.28.34.bc.googleusercontent.com | - | Medium
-18 | [34.41.157.27](https://vuldb.com/?ip.34.41.157.27) | 27.157.41.34.bc.googleusercontent.com | - | Medium
-19 | [34.58.79.106](https://vuldb.com/?ip.34.58.79.106) | 106.79.58.34.bc.googleusercontent.com | - | Medium
-20 | [34.59.59.232](https://vuldb.com/?ip.34.59.59.232) | 232.59.59.34.bc.googleusercontent.com | - | Medium
-21 | [34.70.31.122](https://vuldb.com/?ip.34.70.31.122) | 122.31.70.34.bc.googleusercontent.com | - | Medium
-22 | [34.91.168.191](https://vuldb.com/?ip.34.91.168.191) | 191.168.91.34.bc.googleusercontent.com | - | Medium
-23 | [35.192.52.207](https://vuldb.com/?ip.35.192.52.207) | 207.52.192.35.bc.googleusercontent.com | - | Medium
-24 | [35.238.122.152](https://vuldb.com/?ip.35.238.122.152) | 152.122.238.35.bc.googleusercontent.com | - | Medium
-25 | [37.114.63.119](https://vuldb.com/?ip.37.114.63.119) | 119.63.114.37.in-addr.arpa | - | High
-26 | [37.221.93.5](https://vuldb.com/?ip.37.221.93.5) | 5.93.221.37.in-addr.arpa | - | High
-27 | [38.34.15.2](https://vuldb.com/?ip.38.34.15.2) | - | - | High
-28 | [38.54.17.161](https://vuldb.com/?ip.38.54.17.161) | - | - | High
-29 | [38.60.249.97](https://vuldb.com/?ip.38.60.249.97) | - | - | High
-30 | [38.244.151.138](https://vuldb.com/?ip.38.244.151.138) | - | - | High
-31 | [41.216.189.20](https://vuldb.com/?ip.41.216.189.20) | - | - | High
-32 | [41.216.189.149](https://vuldb.com/?ip.41.216.189.149) | - | - | High
-33 | [41.231.37.153](https://vuldb.com/?ip.41.231.37.153) | - | - | High
-34 | [42.112.26.45](https://vuldb.com/?ip.42.112.26.45) | - | - | High
-35 | [45.8.145.215](https://vuldb.com/?ip.45.8.145.215) | darky.com | - | High
-36 | [45.9.2.5](https://vuldb.com/?ip.45.9.2.5) | - | - | High
-37 | [45.11.229.228](https://vuldb.com/?ip.45.11.229.228) | 228.229.11.45.in-addr.arpa | - | High
-38 | [45.13.225.203](https://vuldb.com/?ip.45.13.225.203) | 203.225.13.45.in-addr.arpa | - | High
-39 | [45.13.227.97](https://vuldb.com/?ip.45.13.227.97) | tube-server.com | - | High
-40 | [45.67.138.196](https://vuldb.com/?ip.45.67.138.196) | lain.45.67.138.196.aluy.net | - | High
-41 | [45.74.16.86](https://vuldb.com/?ip.45.74.16.86) | - | - | High
-42 | [45.80.158.76](https://vuldb.com/?ip.45.80.158.76) | - | - | High
-43 | [45.83.178.15](https://vuldb.com/?ip.45.83.178.15) | server-45-83-178-15.root.md.178.83.45.in-addr.arpa | - | High
-44 | [45.85.249.192](https://vuldb.com/?ip.45.85.249.192) | vmi2657556.contaboserver.net | - | High
-45 | [45.86.155.156](https://vuldb.com/?ip.45.86.155.156) | 156.155.86.45.in-addr.arpa | - | High
-46 | [45.90.12.79](https://vuldb.com/?ip.45.90.12.79) | hosted-by.royalehosting.net | - | High
-47 | [45.90.116.132](https://vuldb.com/?ip.45.90.116.132) | hosted-by.royalehosting.net | - | High
-48 | [45.95.169.114](https://vuldb.com/?ip.45.95.169.114) | - | - | High
-49 | [45.125.33.82](https://vuldb.com/?ip.45.125.33.82) | pcuwoczzmhkp.universenumber.com | - | High
-50 | [45.125.66.95](https://vuldb.com/?ip.45.125.66.95) | - | - | High
-51 | [45.135.194.45](https://vuldb.com/?ip.45.135.194.45) | - | - | High
-52 | [45.135.194.115](https://vuldb.com/?ip.45.135.194.115) | - | - | High
-53 | [45.135.194.156](https://vuldb.com/?ip.45.135.194.156) | - | - | High
-54 | [45.137.70.218](https://vuldb.com/?ip.45.137.70.218) | wolfpack.airforce.black | - | High
-55 | [45.143.166.71](https://vuldb.com/?ip.45.143.166.71) | - | - | High
-56 | [45.144.174.2](https://vuldb.com/?ip.45.144.174.2) | - | - | High
-57 | [45.153.34.32](https://vuldb.com/?ip.45.153.34.32) | hosted-by.vmheaven.io | - | High
-58 | [45.153.34.78](https://vuldb.com/?ip.45.153.34.78) | hosted-by.vmheaven.io | - | High
-59 | [45.153.34.194](https://vuldb.com/?ip.45.153.34.194) | hosted-by.vmheaven.io | - | High
-60 | [45.153.34.242](https://vuldb.com/?ip.45.153.34.242) | hosted-by.vmheaven.io | - | High
-61 | [45.153.34.244](https://vuldb.com/?ip.45.153.34.244) | hosted-by.vmheaven.io | - | High
-62 | [45.153.34.252](https://vuldb.com/?ip.45.153.34.252) | - | - | High
-63 | [45.156.87.83](https://vuldb.com/?ip.45.156.87.83) | hosted-by.vmheaven.io | - | High
-64 | [45.156.87.107](https://vuldb.com/?ip.45.156.87.107) | - | - | High
-65 | [45.156.87.142](https://vuldb.com/?ip.45.156.87.142) | hosted-by.vmheaven.io | - | High
-66 | [45.156.87.184](https://vuldb.com/?ip.45.156.87.184) | hosted-by.vmheaven.io | - | High
-67 | [45.159.229.194](https://vuldb.com/?ip.45.159.229.194) | vmi2642136.contaboserver.net | - | High
-68 | [45.170.245.23](https://vuldb.com/?ip.45.170.245.23) | - | - | High
-69 | [45.170.248.16](https://vuldb.com/?ip.45.170.248.16) | - | - | High
-70 | [46.23.108.133](https://vuldb.com/?ip.46.23.108.133) | - | - | High
-71 | [46.23.108.231](https://vuldb.com/?ip.46.23.108.231) | - | - | High
-72 | [46.29.235.158](https://vuldb.com/?ip.46.29.235.158) | - | - | High
-73 | ... | ... | ... | ...
+1 | [2.25.179.221](https://vuldb.com/ip/2.25.179.221) | srv1696799.hstgr.cloud | - | High
+2 | [2.26.81.123](https://vuldb.com/ip/2.26.81.123) | - | - | High
+3 | [2.58.113.219](https://vuldb.com/ip/2.58.113.219) | tube-server.com | - | High
+4 | [5.175.174.231](https://vuldb.com/ip/5.175.174.231) | hegmann.glencairnforest.com | - | High
+5 | [5.175.192.151](https://vuldb.com/ip/5.175.192.151) | static.151.192.175.5.clients.magichosting.de | - | High
+6 | [5.175.211.23](https://vuldb.com/ip/5.175.211.23) | - | - | High
+7 | [5.175.217.137](https://vuldb.com/ip/5.175.217.137) | - | - | High
+8 | [5.175.222.236](https://vuldb.com/ip/5.175.222.236) | static.236.222.175.5.clients.ryzehosting.com | - | High
+9 | [5.175.223.124](https://vuldb.com/ip/5.175.223.124) | . | - | High
+10 | [5.175.249.52](https://vuldb.com/ip/5.175.249.52) | - | - | High
+11 | [5.180.82.153](https://vuldb.com/ip/5.180.82.153) | - | - | High
+12 | [5.180.82.194](https://vuldb.com/ip/5.180.82.194) | - | - | High
+13 | [5.230.74.12](https://vuldb.com/ip/5.230.74.12) | - | - | High
+14 | [5.231.230.158](https://vuldb.com/ip/5.231.230.158) | mail.xipher.pro | - | High
+15 | [5.253.86.21](https://vuldb.com/ip/5.253.86.21) | - | - | High
+16 | [5.255.115.105](https://vuldb.com/ip/5.255.115.105) | - | - | High
+17 | [5.255.121.213](https://vuldb.com/ip/5.255.121.213) | - | - | High
+18 | [8.213.214.55](https://vuldb.com/ip/8.213.214.55) | - | - | High
+19 | [16.171.140.194](https://vuldb.com/ip/16.171.140.194) | ec2-16-171-140-194.eu-north-1.compute.amazonaws.com | - | Medium
+20 | [23.132.164.27](https://vuldb.com/ip/23.132.164.27) | - | - | High
+21 | [23.137.100.69](https://vuldb.com/ip/23.137.100.69) | - | - | High
+22 | [23.154.80.50](https://vuldb.com/ip/23.154.80.50) | - | - | High
+23 | [23.160.193.251](https://vuldb.com/ip/23.160.193.251) | wind.chi.vuxio.net | - | High
+24 | [23.177.185.39](https://vuldb.com/ip/23.177.185.39) | - | - | High
+25 | [23.177.185.84](https://vuldb.com/ip/23.177.185.84) | - | - | High
+26 | [23.251.34.31](https://vuldb.com/ip/23.251.34.31) | - | - | High
+27 | [31.56.39.249](https://vuldb.com/ip/31.56.39.249) | - | - | High
+28 | [31.56.209.210](https://vuldb.com/ip/31.56.209.210) | - | - | High
+29 | [31.56.209.222](https://vuldb.com/ip/31.56.209.222) | - | - | High
+30 | [31.56.209.229](https://vuldb.com/ip/31.56.209.229) | - | - | High
+31 | [31.58.58.113](https://vuldb.com/ip/31.58.58.113) | - | - | High
+32 | [31.58.58.121](https://vuldb.com/ip/31.58.58.121) | - | - | High
+33 | [31.179.176.102](https://vuldb.com/ip/31.179.176.102) | 31-179-176-102.dynamic.play.pl | - | High
+34 | [34.28.122.156](https://vuldb.com/ip/34.28.122.156) | 156.122.28.34.bc.googleusercontent.com | - | Medium
+35 | [34.41.157.27](https://vuldb.com/ip/34.41.157.27) | 27.157.41.34.bc.googleusercontent.com | - | Medium
+36 | [34.58.79.106](https://vuldb.com/ip/34.58.79.106) | 106.79.58.34.bc.googleusercontent.com | - | Medium
+37 | [34.59.59.232](https://vuldb.com/ip/34.59.59.232) | 232.59.59.34.bc.googleusercontent.com | - | Medium
+38 | [34.70.31.122](https://vuldb.com/ip/34.70.31.122) | 122.31.70.34.bc.googleusercontent.com | - | Medium
+39 | [34.91.168.191](https://vuldb.com/ip/34.91.168.191) | 191.168.91.34.bc.googleusercontent.com | - | Medium
+40 | [35.192.52.207](https://vuldb.com/ip/35.192.52.207) | 207.52.192.35.bc.googleusercontent.com | - | Medium
+41 | [35.238.122.152](https://vuldb.com/ip/35.238.122.152) | 152.122.238.35.bc.googleusercontent.com | - | Medium
+42 | [37.49.227.136](https://vuldb.com/ip/37.49.227.136) | - | - | High
+43 | [37.114.63.119](https://vuldb.com/ip/37.114.63.119) | 119.63.114.37.in-addr.arpa | - | High
+44 | [37.221.93.5](https://vuldb.com/ip/37.221.93.5) | 5.93.221.37.in-addr.arpa | - | High
+45 | [38.34.15.2](https://vuldb.com/ip/38.34.15.2) | - | - | High
+46 | [38.54.17.161](https://vuldb.com/ip/38.54.17.161) | - | - | High
+47 | [38.60.249.97](https://vuldb.com/ip/38.60.249.97) | - | - | High
+48 | [38.244.151.138](https://vuldb.com/ip/38.244.151.138) | - | - | High
+49 | [41.216.189.20](https://vuldb.com/ip/41.216.189.20) | - | - | High
+50 | [41.216.189.149](https://vuldb.com/ip/41.216.189.149) | - | - | High
+51 | [41.216.189.157](https://vuldb.com/ip/41.216.189.157) | - | - | High
+52 | [41.216.189.183](https://vuldb.com/ip/41.216.189.183) | - | - | High
+53 | [41.216.189.236](https://vuldb.com/ip/41.216.189.236) | - | - | High
+54 | [41.231.37.153](https://vuldb.com/ip/41.231.37.153) | - | - | High
+55 | [42.112.26.45](https://vuldb.com/ip/42.112.26.45) | - | - | High
+56 | [45.8.145.215](https://vuldb.com/ip/45.8.145.215) | darky.com | - | High
+57 | [45.9.2.5](https://vuldb.com/ip/45.9.2.5) | - | - | High
+58 | [45.11.229.145](https://vuldb.com/ip/45.11.229.145) | 145.229.11.45.in-addr.arpa | - | High
+59 | [45.11.229.228](https://vuldb.com/ip/45.11.229.228) | 228.229.11.45.in-addr.arpa | - | High
+60 | [45.13.225.203](https://vuldb.com/ip/45.13.225.203) | 203.225.13.45.in-addr.arpa | - | High
+61 | [45.13.227.97](https://vuldb.com/ip/45.13.227.97) | tube-server.com | - | High
+62 | [45.66.228.93](https://vuldb.com/ip/45.66.228.93) | - | - | High
+63 | [45.66.228.176](https://vuldb.com/ip/45.66.228.176) | - | - | High
+64 | [45.66.228.200](https://vuldb.com/ip/45.66.228.200) | - | - | High
+65 | [45.67.138.196](https://vuldb.com/ip/45.67.138.196) | lain.45.67.138.196.aluy.net | - | High
+66 | [45.74.16.86](https://vuldb.com/ip/45.74.16.86) | - | - | High
+67 | [45.74.244.59](https://vuldb.com/ip/45.74.244.59) | go.cmplistsonline.com | - | High
+68 | [45.80.158.76](https://vuldb.com/ip/45.80.158.76) | - | - | High
+69 | [45.83.178.15](https://vuldb.com/ip/45.83.178.15) | server-45-83-178-15.root.md.178.83.45.in-addr.arpa | - | High
+70 | [45.85.249.192](https://vuldb.com/ip/45.85.249.192) | vmi2657556.contaboserver.net | - | High
+71 | [45.86.155.156](https://vuldb.com/ip/45.86.155.156) | 156.155.86.45.in-addr.arpa | - | High
+72 | [45.88.9.60](https://vuldb.com/ip/45.88.9.60) | - | - | High
+73 | [45.90.12.79](https://vuldb.com/ip/45.90.12.79) | hosted-by.royalehosting.net | - | High
+74 | [45.90.116.132](https://vuldb.com/ip/45.90.116.132) | hosted-by.royalehosting.net | - | High
+75 | [45.90.163.37](https://vuldb.com/ip/45.90.163.37) | - | - | High
+76 | [45.91.133.229](https://vuldb.com/ip/45.91.133.229) | - | - | High
+77 | [45.95.169.114](https://vuldb.com/ip/45.95.169.114) | - | - | High
+78 | [45.125.33.82](https://vuldb.com/ip/45.125.33.82) | pcuwoczzmhkp.universenumber.com | - | High
+79 | [45.125.66.95](https://vuldb.com/ip/45.125.66.95) | - | - | High
+80 | [45.131.64.121](https://vuldb.com/ip/45.131.64.121) | 121.64.131.45.in-addr.arpa | - | High
+81 | [45.135.193.113](https://vuldb.com/ip/45.135.193.113) | 45.135.193.113.ptr.pfcloud.network | - | High
+82 | [45.135.194.45](https://vuldb.com/ip/45.135.194.45) | - | - | High
+83 | [45.135.194.47](https://vuldb.com/ip/45.135.194.47) | 45.135.194.47.ptr.pfcloud.network | - | High
+84 | [45.135.194.50](https://vuldb.com/ip/45.135.194.50) | 45.135.194.50.ptr.pfcloud.network | - | High
+85 | [45.135.194.115](https://vuldb.com/ip/45.135.194.115) | - | - | High
+86 | [45.135.194.156](https://vuldb.com/ip/45.135.194.156) | - | - | High
+87 | [45.137.70.218](https://vuldb.com/ip/45.137.70.218) | wolfpack.airforce.black | - | High
+88 | [45.142.107.217](https://vuldb.com/ip/45.142.107.217) | zd3qwgt3w2g | - | High
+89 | [45.143.166.71](https://vuldb.com/ip/45.143.166.71) | - | - | High
+90 | [45.144.174.2](https://vuldb.com/ip/45.144.174.2) | - | - | High
+91 | [45.150.110.50](https://vuldb.com/ip/45.150.110.50) | kosovabotnet | - | High
+92 | [45.153.34.32](https://vuldb.com/ip/45.153.34.32) | hosted-by.vmheaven.io | - | High
+93 | [45.153.34.78](https://vuldb.com/ip/45.153.34.78) | hosted-by.vmheaven.io | - | High
+94 | [45.153.34.194](https://vuldb.com/ip/45.153.34.194) | hosted-by.vmheaven.io | - | High
+95 | [45.153.34.242](https://vuldb.com/ip/45.153.34.242) | hosted-by.vmheaven.io | - | High
+96 | [45.153.34.244](https://vuldb.com/ip/45.153.34.244) | hosted-by.vmheaven.io | - | High
+97 | [45.153.34.252](https://vuldb.com/ip/45.153.34.252) | - | - | High
+98 | [45.154.98.128](https://vuldb.com/ip/45.154.98.128) | 45.154.98.128.powered.by.rdp.sh | - | High
+99 | [45.156.87.83](https://vuldb.com/ip/45.156.87.83) | hosted-by.vmheaven.io | - | High
+100 | [45.156.87.107](https://vuldb.com/ip/45.156.87.107) | - | - | High
+101 | [45.156.87.140](https://vuldb.com/ip/45.156.87.140) | - | - | High
+102 | [45.156.87.142](https://vuldb.com/ip/45.156.87.142) | hosted-by.vmheaven.io | - | High
+103 | [45.156.87.184](https://vuldb.com/ip/45.156.87.184) | hosted-by.vmheaven.io | - | High
+104 | [45.159.229.194](https://vuldb.com/ip/45.159.229.194) | vmi2642136.contaboserver.net | - | High
+105 | [45.170.245.23](https://vuldb.com/ip/45.170.245.23) | - | - | High
+106 | [45.170.248.16](https://vuldb.com/ip/45.170.248.16) | - | - | High
+107 | [45.192.97.47](https://vuldb.com/ip/45.192.97.47) | - | - | High
+108 | [45.198.224.88](https://vuldb.com/ip/45.198.224.88) | - | - | High
+109 | [46.23.108.133](https://vuldb.com/ip/46.23.108.133) | - | - | High
+110 | [46.23.108.231](https://vuldb.com/ip/46.23.108.231) | - | - | High
+111 | [46.23.108.236](https://vuldb.com/ip/46.23.108.236) | - | - | High
+112 | [46.23.108.238](https://vuldb.com/ip/46.23.108.238) | - | - | High
+113 | ... | ... | ... | ...
 
-There are 286 more IOC items available. Please use our online service to access the data.
-
-## TTP - Tactics, Techniques, Procedures
-
-_Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK techniques used by _Gafgyt_. This data is unique as it uses our predictive model for actor profiling.
-
-ID | Technique | Weakness | Description | Confidence
--- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-23, CWE-24, CWE-29, CWE-35, CWE-425 | Path Traversal | High
-2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
-3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-4 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
-5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-6 | ... | ... | ... | ...
-
-There are 20 more TTP items available. Please use our online service to access the data.
-
-## IOA - Indicator of Attack
-
-These _indicators of attack_ (IOA) list the potential fragments used for technical activities like reconnaissance, exploitation, privilege escalation, and exfiltration by Gafgyt. This data is unique as it uses our predictive model for actor profiling.
-
-ID | Type | Indicator | Confidence
--- | ---- | --------- | ----------
-1 | File | `/acceptoffres.php` | High
-2 | File | `/add-notes.php` | High
-3 | File | `/addCandidate.php` | High
-4 | File | `/addcategory.php` | High
-5 | File | `/addfriend.php` | High
-6 | File | `/addQuestion.php` | High
-7 | File | `/add_contestant.php` | High
-8 | File | `/admin-api/infra/file/upload` | High
-9 | File | `/admin.php` | Medium
-10 | File | `/admin.php?id=inbox` | High
-11 | File | `/admin/?page=purchase_order/view_po` | High
-12 | File | `/admin/about.php` | High
-13 | File | `/admin/aboutus.php` | High
-14 | File | `/admin/actions/delete-equipment.php` | High
-15 | File | `/admin/add-directory.php` | High
-16 | File | `/admin/add_account.php` | High
-17 | File | `/admin/add_content.php` | High
-18 | File | `/admin/add_query_account.php` | High
-19 | File | `/admin/add_subject.php` | High
-20 | File | `/admin/add_unit.php` | High
-21 | File | `/admin/admin_football.php` | High
-22 | File | `/admin/app/login_crud.php` | High
-23 | File | `/admin/archives_add.php` | High
-24 | File | `/admin/ballot_up.php` | High
-25 | File | `/admin/bwdates-report-details.php` | High
-26 | File | `/admin/contact-us.php` | High
-27 | File | `/admin/content/editor` | High
-28 | File | `/admin/edit-equipmentform.php` | High
-29 | File | `/admin/edit-post.php` | High
-30 | File | `/admin/edit-teacher-info.php` | High
-31 | File | `/admin/edit.php` | High
-32 | File | `/admin/editempeducation.php` | High
-33 | File | `/admin/educloud/videobind.html` | High
-34 | File | `/admin/fields/manage_field.php` | High
-35 | File | `/admin/index.php` | High
-36 | File | `/admin/index.php?add_product` | High
-37 | File | `/admin/index.php?r=banner%2Fbanner-create` | High
-38 | File | `/admin/invoices.php` | High
-39 | File | `/admin/login.php` | High
-40 | File | `/Admin/login.php` | High
-41 | File | `/admin/manage-services.php` | High
-42 | File | `/admin/menus/view_menu.php` | High
-43 | File | `/admin/offenses/view_details.php` | High
-44 | File | `/admin/receipt.php` | High
-45 | File | `/admin/report.php` | High
-46 | File | `/admin/reservation.php` | High
-47 | File | `/admin/roomdel.php` | High
-48 | File | `/admin/save_teacher.php` | High
-49 | File | `/admin/search-appointment.php` | High
-50 | File | `/admin/show.php` | High
-51 | File | `/admin/spec_add.php` | High
-52 | File | `/admin/theme-edit.php` | High
-53 | File | `/admin/update_s4.php` | High
-54 | File | `/admin/user/index.php` | High
-55 | File | `/admin/user/manage_user.php` | High
-56 | File | `/admin/usersetting.php` | High
-57 | File | `/admin/view-appointment.php` | High
-58 | File | `/admin/view-member-report.php` | High
-59 | File | `/adminapi/product/product_export` | High
-60 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
-61 | File | `/admin_class.php` | High
-62 | File | `/admin_cron.php` | High
-63 | File | `/ajax.php` | Medium
-64 | File | `/ajax.php?action=delete_course` | High
-65 | File | `/ajax.php?action=login` | High
-66 | File | `/ajax.php?action=read_msg` | High
-67 | File | `/ajax.php?action=save_loan_type` | High
-68 | File | `/ajax.php?action=save_user` | High
-69 | File | `/all-orders.php` | High
-70 | File | `/api/admin/update_account/` | High
-71 | File | `/api/config/list` | High
-72 | File | `/api/file` | Medium
-73 | File | `/api/file/upload` | High
-74 | File | `/app/action/add_staff.php` | High
-75 | File | `/application/common.php` | High
-76 | File | `/application/index/controller/Icon.php` | High
-77 | File | `/apps/meteor/app/irc/server/servers/RFC2813/parseMessage.js` | High
-78 | File | `/assets/uploadSllyabus.php` | High
-79 | File | `/Auth.php` | Medium
-80 | File | `/auth_files/photo/` | High
-81 | File | `/b2c/package-information` | High
-82 | File | `/boafrm/formDefRoute` | High
-83 | File | `/boafrm/formIpQoS` | High
-84 | File | `/boafrm/formReflashClientTbl` | High
-85 | File | `/book-nurse.php?bookid=1` | High
-86 | File | `/calculate` | Medium
-87 | File | `/category.php` | High
-88 | File | `/cgi-bin/api.values.post` | High
-89 | File | `/cgi-bin/cstecgi.cg` | High
-90 | File | `/cgi-bin/cstecgi.cgi` | High
-91 | ... | ... | ...
-
-There are 807 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 448 more IOC items available. Please use our online service to access the data.
 
 ## References
 
@@ -577,15 +491,215 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://urlhaus.abuse.ch/url/3764739/
 * https://urlhaus.abuse.ch/url/3765074/
 * https://urlhaus.abuse.ch/url/3765550/
+* https://urlhaus.abuse.ch/url/3767042/
+* https://urlhaus.abuse.ch/url/3767423/
+* https://urlhaus.abuse.ch/url/3767443/
+* https://urlhaus.abuse.ch/url/3771716/
+* https://urlhaus.abuse.ch/url/3771909/
+* https://urlhaus.abuse.ch/url/3772248/
+* https://urlhaus.abuse.ch/url/3772688/
+* https://urlhaus.abuse.ch/url/3772895/
+* https://urlhaus.abuse.ch/url/3772953/
+* https://urlhaus.abuse.ch/url/3772989/
+* https://urlhaus.abuse.ch/url/3773056/
+* https://urlhaus.abuse.ch/url/3773060/
+* https://urlhaus.abuse.ch/url/3773092/
+* https://urlhaus.abuse.ch/url/3773847/
+* https://urlhaus.abuse.ch/url/3774488/
+* https://urlhaus.abuse.ch/url/3776187/
+* https://urlhaus.abuse.ch/url/3776330/
+* https://urlhaus.abuse.ch/url/3777312/
+* https://urlhaus.abuse.ch/url/3777388/
+* https://urlhaus.abuse.ch/url/3778715/
+* https://urlhaus.abuse.ch/url/3778912/
+* https://urlhaus.abuse.ch/url/3779722/
+* https://urlhaus.abuse.ch/url/3780116/
+* https://urlhaus.abuse.ch/url/3780567/
+* https://urlhaus.abuse.ch/url/3780977/
+* https://urlhaus.abuse.ch/url/3781906/
+* https://urlhaus.abuse.ch/url/3782576/
+* https://urlhaus.abuse.ch/url/3782875/
+* https://urlhaus.abuse.ch/url/3783682/
+* https://urlhaus.abuse.ch/url/3783683/
+* https://urlhaus.abuse.ch/url/3783986/
+* https://urlhaus.abuse.ch/url/3785276/
+* https://urlhaus.abuse.ch/url/3785621/
+* https://urlhaus.abuse.ch/url/3786369/
+* https://urlhaus.abuse.ch/url/3788494/
+* https://urlhaus.abuse.ch/url/3788857/
+* https://urlhaus.abuse.ch/url/3788918/
+* https://urlhaus.abuse.ch/url/3789069/
+* https://urlhaus.abuse.ch/url/3789921/
+* https://urlhaus.abuse.ch/url/3789976/
+* https://urlhaus.abuse.ch/url/3790684/
+* https://urlhaus.abuse.ch/url/3790892/
+* https://urlhaus.abuse.ch/url/3790908/
+* https://urlhaus.abuse.ch/url/3790955/
+* https://urlhaus.abuse.ch/url/3794991/
+* https://urlhaus.abuse.ch/url/3795276/
+* https://urlhaus.abuse.ch/url/3796915/
+* https://urlhaus.abuse.ch/url/3798076/
+* https://urlhaus.abuse.ch/url/3800511/
+* https://urlhaus.abuse.ch/url/3803551/
+* https://urlhaus.abuse.ch/url/3804234/
+* https://urlhaus.abuse.ch/url/3805319/
+* https://urlhaus.abuse.ch/url/3805641/
+* https://urlhaus.abuse.ch/url/3805650/
+* https://urlhaus.abuse.ch/url/3806086/
+* https://urlhaus.abuse.ch/url/3806418/
+* https://urlhaus.abuse.ch/url/3807935/
+* https://urlhaus.abuse.ch/url/3808191/
+* https://urlhaus.abuse.ch/url/3809057/
+* https://urlhaus.abuse.ch/url/3809110/
+* https://urlhaus.abuse.ch/url/3812845/
+* https://urlhaus.abuse.ch/url/3813028/
+* https://urlhaus.abuse.ch/url/3813617/
+* https://urlhaus.abuse.ch/url/3815324/
+* https://urlhaus.abuse.ch/url/3816086/
+* https://urlhaus.abuse.ch/url/3816329/
+* https://urlhaus.abuse.ch/url/3816365/
+* https://urlhaus.abuse.ch/url/3816968/
+* https://urlhaus.abuse.ch/url/3824518/
+* https://urlhaus.abuse.ch/url/3824591/
+* https://urlhaus.abuse.ch/url/3824637/
+* https://urlhaus.abuse.ch/url/3824791/
+* https://urlhaus.abuse.ch/url/3825151/
+* https://urlhaus.abuse.ch/url/3825323/
+* https://urlhaus.abuse.ch/url/3826938/
+* https://urlhaus.abuse.ch/url/3826940/
+* https://urlhaus.abuse.ch/url/3827170/
+* https://urlhaus.abuse.ch/url/3828020/
+* https://urlhaus.abuse.ch/url/3829013/
+* https://urlhaus.abuse.ch/url/3830262/
+* https://urlhaus.abuse.ch/url/3831412/
+* https://urlhaus.abuse.ch/url/3831523/
+* https://urlhaus.abuse.ch/url/3831641/
+* https://urlhaus.abuse.ch/url/3831758/
+* https://urlhaus.abuse.ch/url/3831953/
+* https://urlhaus.abuse.ch/url/3832108/
+* https://urlhaus.abuse.ch/url/3832244/
+* https://urlhaus.abuse.ch/url/3834062/
+* https://urlhaus.abuse.ch/url/3834633/
+* https://urlhaus.abuse.ch/url/3834727/
+* https://urlhaus.abuse.ch/url/3834758/
+* https://urlhaus.abuse.ch/url/3834963/
+* https://urlhaus.abuse.ch/url/3834989/
+* https://urlhaus.abuse.ch/url/3835848/
+* https://urlhaus.abuse.ch/url/3836028/
+* https://urlhaus.abuse.ch/url/3836544/
+* https://urlhaus.abuse.ch/url/3836736/
+* https://urlhaus.abuse.ch/url/3836791/
+* https://urlhaus.abuse.ch/url/3836803/
+* https://urlhaus.abuse.ch/url/3837676/
+* https://urlhaus.abuse.ch/url/3838177/
+* https://urlhaus.abuse.ch/url/3838226/
+* https://urlhaus.abuse.ch/url/3844815/
+* https://urlhaus.abuse.ch/url/3845748/
+* https://urlhaus.abuse.ch/url/3845764/
+* https://urlhaus.abuse.ch/url/3847990/
+* https://urlhaus.abuse.ch/url/3848244/
+* https://urlhaus.abuse.ch/url/3848941/
+* https://urlhaus.abuse.ch/url/3849295/
+* https://urlhaus.abuse.ch/url/3850570/
+* https://urlhaus.abuse.ch/url/3851953/
+* https://urlhaus.abuse.ch/url/3852543/
+* https://urlhaus.abuse.ch/url/3852580/
+* https://urlhaus.abuse.ch/url/3852685/
+* https://urlhaus.abuse.ch/url/3852930/
+* https://urlhaus.abuse.ch/url/3853252/
+* https://urlhaus.abuse.ch/url/3853743/
+* https://urlhaus.abuse.ch/url/3855491/
+* https://urlhaus.abuse.ch/url/3855848/
+* https://urlhaus.abuse.ch/url/3856625/
+* https://urlhaus.abuse.ch/url/3857196/
+* https://urlhaus.abuse.ch/url/3857826/
+* https://urlhaus.abuse.ch/url/3859029/
+* https://urlhaus.abuse.ch/url/3859044/
+* https://urlhaus.abuse.ch/url/3859179/
+* https://urlhaus.abuse.ch/url/3859579/
+* https://urlhaus.abuse.ch/url/3860571/
+* https://urlhaus.abuse.ch/url/3861568/
+* https://urlhaus.abuse.ch/url/3862135/
+* https://urlhaus.abuse.ch/url/3862848/
+* https://urlhaus.abuse.ch/url/3863766/
+* https://urlhaus.abuse.ch/url/3865539/
+* https://urlhaus.abuse.ch/url/3865946/
+* https://urlhaus.abuse.ch/url/3867633/
+* https://urlhaus.abuse.ch/url/3868146/
+* https://urlhaus.abuse.ch/url/3868285/
+* https://urlhaus.abuse.ch/url/3868538/
+* https://urlhaus.abuse.ch/url/3876694/
+* https://urlhaus.abuse.ch/url/3876986/
+* https://urlhaus.abuse.ch/url/3877729/
+* https://urlhaus.abuse.ch/url/3877975/
+* https://urlhaus.abuse.ch/url/3878150/
+* https://urlhaus.abuse.ch/url/3878213/
+* https://urlhaus.abuse.ch/url/3878378/
+* https://urlhaus.abuse.ch/url/3878398/
+* https://urlhaus.abuse.ch/url/3878824/
+* https://urlhaus.abuse.ch/url/3879173/
+* https://urlhaus.abuse.ch/url/3879913/
+* https://urlhaus.abuse.ch/url/3880205/
+* https://urlhaus.abuse.ch/url/3881476/
+* https://urlhaus.abuse.ch/url/3883721/
+* https://urlhaus.abuse.ch/url/3884981/
+* https://urlhaus.abuse.ch/url/3885811/
+* https://urlhaus.abuse.ch/url/3886451/
+* https://urlhaus.abuse.ch/url/3886648/
+* https://urlhaus.abuse.ch/url/3887241/
+* https://urlhaus.abuse.ch/url/3887367/
+* https://urlhaus.abuse.ch/url/3887394/
+* https://urlhaus.abuse.ch/url/3887576/
+* https://urlhaus.abuse.ch/url/3887811/
+* https://urlhaus.abuse.ch/url/3889386/
+* https://urlhaus.abuse.ch/url/3889400/
+* https://urlhaus.abuse.ch/url/3890428/
+* https://urlhaus.abuse.ch/url/3890860/
+* https://urlhaus.abuse.ch/url/3892589/
+* https://urlhaus.abuse.ch/url/3898072/
+* https://urlhaus.abuse.ch/url/3898300/
+* https://urlhaus.abuse.ch/url/3901496/
+* https://urlhaus.abuse.ch/url/3901545/
+* https://urlhaus.abuse.ch/url/3903423/
+* https://urlhaus.abuse.ch/url/3903443/
+* https://urlhaus.abuse.ch/url/3905746/
+* https://urlhaus.abuse.ch/url/3906030/
+* https://urlhaus.abuse.ch/url/3907832/
+* https://urlhaus.abuse.ch/url/3908455/
+* https://urlhaus.abuse.ch/url/3908640/
+* https://urlhaus.abuse.ch/url/3908674/
+* https://urlhaus.abuse.ch/url/3909733/
+* https://urlhaus.abuse.ch/url/3911701/
+* https://urlhaus.abuse.ch/url/3912921/
+* https://urlhaus.abuse.ch/url/3912995/
+* https://urlhaus.abuse.ch/url/3913144/
+* https://urlhaus.abuse.ch/url/3913206/
+* https://urlhaus.abuse.ch/url/3914420/
+* https://urlhaus.abuse.ch/url/3916488/
+* https://urlhaus.abuse.ch/url/3917745/
+* https://urlhaus.abuse.ch/url/3918303/
+* https://urlhaus.abuse.ch/url/3918313/
+* https://urlhaus.abuse.ch/url/3918610/
+* https://urlhaus.abuse.ch/url/3923027/
+* https://urlhaus.abuse.ch/url/3927745/
+* https://urlhaus.abuse.ch/url/3927816/
+* https://urlhaus.abuse.ch/url/3929014/
+* https://urlhaus.abuse.ch/url/3929424/
+* https://urlhaus.abuse.ch/url/3944390/
+* https://urlhaus.abuse.ch/url/3949970/
+* https://urlhaus.abuse.ch/url/3949976/
+* https://urlhaus.abuse.ch/url/3951848/
+* https://urlhaus.abuse.ch/url/3952319/
 * https://www.aquasec.com/blog/gafgyt-malware-variant-exploits-gpu-power-and-cloud-native-environments/
+* https://www.fortinet.com/blog/threat-research/inside-cross-platform-propagation-of-new-gafgyt-variant-c0xmo
 
 ## Literature
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

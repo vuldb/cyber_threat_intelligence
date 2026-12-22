@@ -130,19 +130,20 @@ ID | Type | Indicator | Confidence
 68 | File | `/app/register.php?action=reg` | High
 69 | File | `/app/sys1.php` | High
 70 | File | `/applications/core/modules/admin/editor/toolbar.php` | High
-71 | File | `/Applications/Google\ Drive.app/Contents/MacOS` | High
-72 | File | `/applications/nexus/modules/front/store/store.php` | High
-73 | File | `/assetsGroupReport/assetsService.j%73p` | High
-74 | File | `/auth.asp` | Medium
-75 | File | `/backend/doc/his_doc_update-account.php` | High
-76 | File | `/bin/httpd` | Medium
-77 | File | `/biurl_grou` | Medium
-78 | File | `/boaform/formSysCmd` | High
-79 | File | `/boafrm/formDMZ` | High
-80 | File | `/boafrm/formTmultiAP` | High
-81 | ... | ... | ...
+71 | File | `/applications/nexus/modules/front/store/store.php` | High
+72 | File | `/assetsGroupReport/assetsService.j%73p` | High
+73 | File | `/auth.asp` | Medium
+74 | File | `/backend/doc/his_doc_update-account.php` | High
+75 | File | `/bin/httpd` | Medium
+76 | File | `/biurl_grou` | Medium
+77 | File | `/boaform/formSysCmd` | High
+78 | File | `/boafrm/formDMZ` | High
+79 | File | `/boafrm/formTmultiAP` | High
+80 | File | `/boafrm/formVpnConfigSetup` | High
+81 | File | `/borrow.php` | Medium
+82 | ... | ... | ...
 
-There are 714 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 722 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

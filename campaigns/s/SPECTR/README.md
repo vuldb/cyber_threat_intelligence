@@ -146,9 +146,10 @@ ID | Type | Indicator | Confidence
 83 | File | `/cgi-bin/photocenter_mgr.cgi` | High
 84 | File | `/cgi-bin/supervisor/CloudSetup.cgi` | High
 85 | File | `/cgi-bin/system_mgr.cgi` | High
-86 | ... | ... | ...
+86 | File | `/cgi-bin/wlogin.cgi` | High
+87 | ... | ... | ...
 
-There are 759 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 767 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

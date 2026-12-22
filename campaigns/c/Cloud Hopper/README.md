@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [CH](https://vuldb.com/country/ch)
 * ...
 
-There are 2 more country items available. Please use our online service to access the data.
+There are 1 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -61,11 +61,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-21, CWE-22 | Path Traversal | High
-2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
+2 | T1059 | CWE-88, CWE-94 | Argument Injection | High
+3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 4 | ... | ... | ... | ...
 
-There are 12 more TTP items available. Please use our online service to access the data.
+There are 9 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -82,27 +82,17 @@ ID | Type | Indicator | Confidence
 7 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
 8 | File | `/Bloodgroop_process.php` | High
 9 | File | `/cancelbookingpatient.php` | High
-10 | File | `/CCMAdmin/serverlist.asp` | High
-11 | File | `/cgi-bin/cstecgi.cgi` | High
-12 | File | `/cgi-bin/jumpto.php?class=user&page=config_save&isphp=1` | High
-13 | File | `/cgi-bin/nas_sharing.cgi` | High
-14 | File | `/cgi/get_param.cgi` | High
-15 | File | `/cstecgi.cgi` | Medium
-16 | File | `/Digital-Infrastructure-9.6.7/y9-digitalbase-webapp/y9-module-filemanager/risenet-y9boot-webapp-filemanager/src/main/java/net/risesoft/y9public/controller/Y9FileController.java` | High
-17 | File | `/ecommerce/support_ticket` | High
-18 | File | `/forum/away.php` | High
-19 | File | `/goform/SetVirtualServerCfg` | High
-20 | File | `/goform/verifyFacebookLike` | High
-21 | File | `/home/search` | Medium
-22 | File | `/licenses` | Medium
-23 | File | `/mhds/clinic/view_details.php` | High
-24 | File | `/out.php` | Medium
-25 | File | `/owa/auth/logon.aspx` | High
-26 | File | `/paySuccess` | Medium
-27 | File | `/rest/api/latest/projectvalidate/key` | High
-28 | ... | ... | ...
+10 | File | `/cgi-bin/cstecgi.cgi` | High
+11 | File | `/cgi-bin/jumpto.php?class=user&page=config_save&isphp=1` | High
+12 | File | `/cgi-bin/nas_sharing.cgi` | High
+13 | File | `/Digital-Infrastructure-9.6.7/y9-digitalbase-webapp/y9-module-filemanager/risenet-y9boot-webapp-filemanager/src/main/java/net/risesoft/y9public/controller/Y9FileController.java` | High
+14 | File | `/ecommerce/support_ticket` | High
+15 | File | `/forum/away.php` | High
+16 | File | `/goform/SetVirtualServerCfg` | High
+17 | File | `/goform/verifyFacebookLike` | High
+18 | ... | ... | ...
 
-There are 237 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 148 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

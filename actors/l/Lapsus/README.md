@@ -1,16 +1,16 @@
 # Lapsus - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Lapsus](https://vuldb.com/?actor.lapsus). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Lapsus](https://vuldb.com/actor/lapsus). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.lapsus](https://vuldb.com/?actor.lapsus)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/lapsus](https://vuldb.com/actor/lapsus)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Lapsus:
 
-* [US](https://vuldb.com/?country.us)
-* [GB](https://vuldb.com/?country.gb)
-* [RU](https://vuldb.com/?country.ru)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [RU](https://vuldb.com/country/ru)
 * ...
 
 There are 21 more country items available. Please use our online service to access the data.
@@ -21,9 +21,9 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [45.132.227.213](https://vuldb.com/?ip.45.132.227.213) | - | - | High
-2 | [62.182.98.170](https://vuldb.com/?ip.62.182.98.170) | - | - | High
-3 | [67.43.235.122](https://vuldb.com/?ip.67.43.235.122) | mail.pnoc.com.ph | - | High
+1 | [45.132.227.213](https://vuldb.com/ip/45.132.227.213) | - | - | High
+2 | [62.182.98.170](https://vuldb.com/ip/62.182.98.170) | - | - | High
+3 | [67.43.235.122](https://vuldb.com/ip/67.43.235.122) | mail.pnoc.com.ph | - | High
 4 | ... | ... | ... | ...
 
 There are 10 more IOC items available. Please use our online service to access the data.
@@ -111,22 +111,22 @@ ID | Type | Indicator | Confidence
 60 | File | `/contact/store` | High
 61 | File | `/context/%2e/WEB-INF/web.xml` | High
 62 | File | `/Controller/Ajaxfileupload.ashx` | High
-63 | File | `/Default/Bd` | Medium
-64 | File | `/E-mobile/App/System/File/downfile.php` | High
-65 | File | `/ecommerce/admin/category/controller.php` | High
-66 | File | `/ecshop/admin/template.php` | High
-67 | File | `/event/admin/?page=user/list` | High
-68 | File | `/ffos/admin/menus/view_menu.php` | High
-69 | File | `/forum/away.php` | High
-70 | File | `/fos/admin/ajax.php?action=login` | High
-71 | File | `/getImage` | Medium
-72 | File | `/goform/formTcpipSetup` | High
-73 | File | `/group1/uploa` | High
-74 | File | `/horde/util/go.php` | High
-75 | File | `/hrm/controller/employee.php` | High
+63 | File | `/Customers/settings.php` | High
+64 | File | `/Default/Bd` | Medium
+65 | File | `/E-mobile/App/System/File/downfile.php` | High
+66 | File | `/ecommerce/admin/category/controller.php` | High
+67 | File | `/ecshop/admin/template.php` | High
+68 | File | `/edit_curr.php` | High
+69 | File | `/event/admin/?page=user/list` | High
+70 | File | `/ffos/admin/menus/view_menu.php` | High
+71 | File | `/forum/away.php` | High
+72 | File | `/fos/admin/ajax.php?action=login` | High
+73 | File | `/getImage` | Medium
+74 | File | `/goform/formTcpipSetup` | High
+75 | File | `/goform/setSysAdm` | High
 76 | ... | ... | ...
 
-There are 670 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 673 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -139,9 +139,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

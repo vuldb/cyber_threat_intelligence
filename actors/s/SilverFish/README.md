@@ -1,8 +1,8 @@
 # SilverFish - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [SilverFish](https://vuldb.com/?actor.silverfish). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [SilverFish](https://vuldb.com/actor/silverfish). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.silverfish](https://vuldb.com/?actor.silverfish)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/silverfish](https://vuldb.com/actor/silverfish)
 
 ## Campaigns
 
@@ -14,12 +14,12 @@ The following _campaigns_ are known and can be associated with SilverFish:
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with SilverFish:
 
-* [GB](https://vuldb.com/?country.gb)
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
+* [GB](https://vuldb.com/country/gb)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
 * ...
 
-There are 18 more country items available. Please use our online service to access the data.
+There are 20 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -27,15 +27,15 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.61.57.152](https://vuldb.com/?ip.5.61.57.152) | - | SolarWinds | High
-2 | [23.106.61.74](https://vuldb.com/?ip.23.106.61.74) | - | SolarWinds | High
-3 | [37.48.84.156](https://vuldb.com/?ip.37.48.84.156) | - | - | High
-4 | [38.135.104.189](https://vuldb.com/?ip.38.135.104.189) | h189-us104.fcsrv.net | - | High
-5 | [74.72.74.142](https://vuldb.com/?ip.74.72.74.142) | cpe-74-72-74-142.nyc.res.rr.com | SolarWinds | High
-6 | [79.110.52.138](https://vuldb.com/?ip.79.110.52.138) | - | - | High
-7 | [79.110.52.139](https://vuldb.com/?ip.79.110.52.139) | - | - | High
-8 | [79.110.52.140](https://vuldb.com/?ip.79.110.52.140) | - | - | High
-9 | [81.4.122.101](https://vuldb.com/?ip.81.4.122.101) | comet.v1sor.com | - | High
+1 | [5.61.57.152](https://vuldb.com/ip/5.61.57.152) | - | SolarWinds | High
+2 | [23.106.61.74](https://vuldb.com/ip/23.106.61.74) | - | SolarWinds | High
+3 | [37.48.84.156](https://vuldb.com/ip/37.48.84.156) | - | - | High
+4 | [38.135.104.189](https://vuldb.com/ip/38.135.104.189) | h189-us104.fcsrv.net | - | High
+5 | [74.72.74.142](https://vuldb.com/ip/74.72.74.142) | cpe-74-72-74-142.nyc.res.rr.com | SolarWinds | High
+6 | [79.110.52.138](https://vuldb.com/ip/79.110.52.138) | - | - | High
+7 | [79.110.52.139](https://vuldb.com/ip/79.110.52.139) | - | - | High
+8 | [79.110.52.140](https://vuldb.com/ip/79.110.52.140) | - | - | High
+9 | [81.4.122.101](https://vuldb.com/ip/81.4.122.101) | comet.v1sor.com | - | High
 10 | ... | ... | ... | ...
 
 There are 35 more IOC items available. Please use our online service to access the data.
@@ -74,40 +74,39 @@ ID | Type | Indicator | Confidence
 11 | File | `/cgi-bin/cstecgi.cgi` | High
 12 | File | `/cgi-bin/kerbynet` | High
 13 | File | `/cgi-bin/wlogin.cgi` | High
-14 | File | `/collection/all` | High
-15 | File | `/conf/` | Low
-16 | File | `/config/pw_changeusers.html` | High
-17 | File | `/cupseasylive/statemodify.php` | High
-18 | File | `/dashboard/add-service.php` | High
-19 | File | `/dev/snd/seq` | Medium
-20 | File | `/endpoint/add-leads.php` | High
-21 | File | `/etc/passwd` | Medium
-22 | File | `/etc/shadow.sample` | High
-23 | File | `/goform/saveParentControlInfo` | High
-24 | File | `/goform/SetFirewallCfg` | High
-25 | File | `/goform/setMacFilterList` | High
-26 | File | `/goform/SysToolChangePwd` | High
-27 | File | `/index.php?action=profile;u=2;area=showalerts;do=read` | High
-28 | File | `/index.php?action=profile;u=2;area=showalerts;do=remove` | High
-29 | File | `/movie.php` | Medium
-30 | File | `/nidp/app/login` | High
-31 | File | `/php/ping.php` | High
-32 | File | `/pictory/php/getFileList.php` | High
-33 | File | `/pms/admin/crimes/manage_crime.php` | High
-34 | File | `/proc` | Low
-35 | File | `/release-x64/otfccdump` | High
-36 | File | `/roomtype-details.php` | High
-37 | File | `/sbin/conf.d/SuSEconfig.javarunt` | High
-38 | File | `/scripts/unlock_tasks.php` | High
-39 | File | `/see_more_details.php` | High
-40 | File | `/show_news.php` | High
-41 | File | `/sitecore/shell/Invoke.aspx` | High
-42 | File | `/spip.php` | Medium
-43 | File | `/src/dede/member_type.php` | High
-44 | File | `/subpage.php` | Medium
-45 | File | `/SysInfo1.htm` | High
-46 | File | `/sysinfo_json.cgi` | High
-47 | ... | ... | ...
+14 | File | `/clientdetails/admin/index.php` | High
+15 | File | `/collection/all` | High
+16 | File | `/conf/` | Low
+17 | File | `/config/pw_changeusers.html` | High
+18 | File | `/cupseasylive/statemodify.php` | High
+19 | File | `/dashboard/add-service.php` | High
+20 | File | `/dev/snd/seq` | Medium
+21 | File | `/dm/dispatch/user/add` | High
+22 | File | `/endpoint/add-leads.php` | High
+23 | File | `/etc/passwd` | Medium
+24 | File | `/etc/shadow.sample` | High
+25 | File | `/goform/saveParentControlInfo` | High
+26 | File | `/goform/SetFirewallCfg` | High
+27 | File | `/goform/setMacFilterList` | High
+28 | File | `/goform/SysToolChangePwd` | High
+29 | File | `/index.php?action=profile;u=2;area=showalerts;do=read` | High
+30 | File | `/index.php?action=profile;u=2;area=showalerts;do=remove` | High
+31 | File | `/movie.php` | Medium
+32 | File | `/nidp/app/login` | High
+33 | File | `/php/ping.php` | High
+34 | File | `/pictory/php/getFileList.php` | High
+35 | File | `/pms/admin/crimes/manage_crime.php` | High
+36 | File | `/release-x64/otfccdump` | High
+37 | File | `/roomtype-details.php` | High
+38 | File | `/sbin/conf.d/SuSEconfig.javarunt` | High
+39 | File | `/scripts/unlock_tasks.php` | High
+40 | File | `/see_more_details.php` | High
+41 | File | `/show_news.php` | High
+42 | File | `/sitecore/shell/Invoke.aspx` | High
+43 | File | `/spip.php` | Medium
+44 | File | `/src/dede/member_type.php` | High
+45 | File | `/subpage.php` | Medium
+46 | ... | ... | ...
 
 There are 403 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
@@ -122,9 +121,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

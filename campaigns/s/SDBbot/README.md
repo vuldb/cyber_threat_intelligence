@@ -131,7 +131,7 @@ ID | Type | Indicator | Confidence
 71 | File | `/dosen/data` | Medium
 72 | ... | ... | ...
 
-There are 628 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 630 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

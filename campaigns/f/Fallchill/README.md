@@ -51,13 +51,15 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-23, CWE-24, CWE-36 | Path Traversal | High
-2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
-4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-5 | ... | ... | ... | ...
+1 | T1006 | CWE-22, CWE-23, CWE-35 | Path Traversal | High
+2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
+3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+4 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
+5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+6 | T1068 | CWE-250, CWE-264, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
+7 | ... | ... | ... | ...
 
-There are 18 more TTP items available. Please use our online service to access the data.
+There are 22 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -65,115 +67,63 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/add-computer.php` | High
-2 | File | `/add-customer.php` | High
-3 | File | `/addcompany.php` | High
-4 | File | `/addfriend.php` | High
-5 | File | `/addproduct.php` | High
-6 | File | `/admin-api/bpm/model/deploy` | High
-7 | File | `/admin-profile.php` | High
-8 | File | `/admin.php` | Medium
-9 | File | `/admin/?page=inventory/view_inventory&id=2` | High
-10 | File | `/admin/about_edit.php?action=modify` | High
-11 | File | `/admin/actions/check-attendance.php` | High
-12 | File | `/admin/actions/remove-announcement.php` | High
-13 | File | `/admin/add-services.php` | High
-14 | File | `/admin/add_account.php` | High
-15 | File | `/admin/add_candidate_modal.php.` | High
-16 | File | `/admin/add_sundaysch.php` | High
-17 | File | `/admin/admin-profile.php` | High
-18 | File | `/admin/admin/save` | High
-19 | File | `/admin/adminHome.php` | High
-20 | File | `/admin/admin_feature.php` | High
-21 | File | `/admin/admin_index.php` | High
-22 | File | `/admin/ajax.php?action=login2` | High
-23 | File | `/admin/approve.php` | High
-24 | File | `/admin/category.php` | High
-25 | File | `/admin/category_save.php` | High
-26 | File | `/admin/check_availability.php` | High
-27 | File | `/admin/class.php` | High
-28 | File | `/admin/class.php?dowhat=modifyclass` | High
-29 | File | `/admin/config/list.html` | High
-30 | File | `/admin/deleteitem.php` | High
-31 | File | `/admin/delete_account.php` | High
-32 | File | `/admin/delete_activity.php` | High
-33 | File | `/admin/department/add` | High
-34 | File | `/admin/doctors.php` | High
-35 | File | `/admin/edit-art-medium-detail.php` | High
-36 | File | `/admin/edit-art-product-detail.php?editid=2` | High
-37 | File | `/admin/edit-category.php` | High
-38 | File | `/admin/edit-pass-detail.php` | High
-39 | File | `/admin/edit-subcategory.php` | High
-40 | File | `/admin/edit-user-profile.php` | High
-41 | File | `/admin/edit.php` | High
-42 | File | `/admin/edit_admin.php` | High
-43 | File | `/admin/edit_room.php` | High
-44 | File | `/admin/employee/index.php?view=edit` | High
-45 | File | `/admin/extend/list.html` | High
-46 | File | `/admin/fields/manage_field.php` | High
-47 | File | `/admin/freelist_main.php` | High
-48 | File | `/admin/general-setting` | High
-49 | File | `/admin/group/list/` | High
-50 | File | `/admin/index.php` | High
-51 | File | `/admin/inquiries/view_inquiry.php` | High
-52 | File | `/admin/login.php` | High
-53 | File | `/admin/manage-users.php` | High
-54 | File | `/admin/manage_theater.php` | High
-55 | File | `/admin/Member/index.html` | High
-56 | File | `/admin/options-theme.php` | High
-57 | File | `/admin/orders/update_status.php` | High
-58 | File | `/admin/save_student.php` | High
-59 | File | `/admin/search-appointment.php` | High
-60 | File | `/admin/search-booking-request.php` | High
-61 | File | `/admin/search-maid.php` | High
-62 | File | `/admin/subcategory.php` | High
-63 | File | `/admin/update-image1.php` | High
-64 | File | `/admin/update_s3.php` | High
-65 | File | `/admin/update_student.php` | High
-66 | File | `/admin/update_user.php` | High
-67 | File | `/admin/user.php` | High
-68 | File | `/administrator/addcategory.php` | High
-69 | File | `/admin_class.php` | High
-70 | File | `/admin_system/api.php` | High
-71 | File | `/agent/act` | Medium
-72 | File | `/ajax.php?action=delete_loan` | High
-73 | File | `/ajax.php?action=delete_sales` | High
-74 | File | `/ajax.php?action=delete_trainer` | High
-75 | File | `/ajax.php?action=save_customer` | High
-76 | File | `/ajax.php?action=save_plan` | High
-77 | File | `/ajax.php?action=save_student` | High
-78 | File | `/ajax/action.php` | High
-79 | File | `/ajax/loadShopInfo.php` | High
-80 | File | `/aloneReport/index.do/../../aloneReport/download.do;othersusrlogout.do` | High
-81 | File | `/api/config/list` | High
-82 | File | `/app/sms.php` | Medium
-83 | File | `/App/Tpl/Admin/Default/Channel/index.html.Attackers` | High
-84 | File | `/application/index/controller/Pay.php` | High
-85 | File | `/apps/system/router/upload.go` | High
-86 | File | `/assets/uploadNotes.php` | High
-87 | File | `/assets/uploadSllyabus.php` | High
-88 | File | `/att_add.php` | Medium
-89 | File | `/Auth.php` | Medium
-90 | File | `/b2c/package-information` | High
-91 | File | `/billaction.php` | High
-92 | File | `/bin/httpd` | Medium
-93 | File | `/boafrm/formDosCfg` | High
-94 | File | `/boafrm/formPortFw` | High
-95 | File | `/brand/queryAll` | High
-96 | File | `/bwdates-reports-details.php` | High
-97 | File | `/C6/JHSoft.Web.AcceptAip/AcceptShow.aspx/` | High
-98 | File | `/calculate` | Medium
-99 | File | `/categorywise-products.php` | High
-100 | File | `/CDGServer3/workflowE/useractivate/updateorg.jsp` | High
-101 | File | `/cgi-bin/cstecgi.cgi` | High
-102 | File | `/cgi-bin/cstecgi.cgi?action=save&setting` | High
-103 | File | `/cgi-bin/firewall.cgi` | High
-104 | File | `/cgi-bin/JSONAPI` | High
-105 | File | `/cgi-bin/login.cgi` | High
-106 | File | `/cgi-bin/mbox-config?method=SET&section=ping_config` | High
-107 | ... | ... | ...
+1 | File | `/?explorer/upload/serverDownload` | High
+2 | File | `/admin` | Low
+3 | File | `/admin.php` | Medium
+4 | File | `/admin.php?controller=admin_commonuser` | High
+5 | File | `/admin/admin-profile.php` | High
+6 | File | `/admin/ajax.php?action=get_cart_items` | High
+7 | File | `/admin/config/express` | High
+8 | File | `/admin/manage-art-medium.php` | High
+9 | File | `/admin/pages/list` | High
+10 | File | `/admin/print.php` | High
+11 | File | `/admin/templets_one_edit.php` | High
+12 | File | `/admin_class.php` | High
+13 | File | `/alarms//` | Medium
+14 | File | `/api/ai/approvals` | High
+15 | File | `/api/ce/submit` | High
+16 | File | `/api/chat/completions` | High
+17 | File | `/api/debug/pprof/*` | High
+18 | File | `/api/extract` | Medium
+19 | File | `/api/language` | High
+20 | File | `/api/otp_enroll` | High
+21 | File | `/api/social_post_attachments` | High
+22 | File | `/api/system/upload-logo` | High
+23 | File | `/api/users` | Medium
+24 | File | `/api/v1/enrichment/lookup` | High
+25 | File | `/Api/V8/module` | High
+26 | File | `/app/admin/controller/file/File.php` | High
+27 | File | `/App/Tpl/Member/Default/Order/index.html.Attackers` | High
+28 | File | `/Articulos/Create` | High
+29 | File | `/auth/saml/callback` | High
+30 | File | `/azcall/adm/gestao_loja/sis.php?t=consultar` | High
+31 | File | `/bin/ioos` | Medium
+32 | File | `/boafrm/formDosCfg` | High
+33 | File | `/business/qnaire/upload.jsp` | High
+34 | File | `/bwdates-reports.php` | High
+35 | File | `/C6/JHSoft.Web.HrmAttendance/attendance_out_approve.aspx` | High
+36 | File | `/centrosnet/ultralogin.php` | High
+37 | File | `/cgi-bin/admin/testserver.cgi` | High
+38 | File | `/cgi-bin/app_mgr.cgi` | High
+39 | File | `/cgi-bin/cstecgi.cgi` | High
+40 | File | `/cgi-bin/logs_smtp.cgi` | High
+41 | File | `/cloudstore/ecode/setup/ecology_dev.zip` | High
+42 | File | `/config/getuser` | High
+43 | File | `/details.php` | Medium
+44 | File | `/dev/random` | Medium
+45 | File | `/download/.metube/cookies.txt` | High
+46 | File | `/endpoint/update-tracker.php` | High
+47 | File | `/etc/frr` | Medium
+48 | File | `/files/` | Low
+49 | File | `/formLoginAuth.htm` | High
+50 | File | `/fos/admin/ajax.php?action=confirm_order` | High
+51 | File | `/fs2/bin/iscm` | High
+52 | File | `/git-hooks/pre-commit` | High
+53 | File | `/goform/change_password_process` | High
+54 | File | `/goform/formPPTPSetup` | High
+55 | ... | ... | ...
 
-There are 946 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 475 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

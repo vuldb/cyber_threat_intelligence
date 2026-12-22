@@ -10,10 +10,10 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [US](https://vuldb.com/country/us)
 * [CN](https://vuldb.com/country/cn)
-* [GB](https://vuldb.com/country/gb)
+* [HK](https://vuldb.com/country/hk)
 * ...
 
-There are 16 more country items available. Please use our online service to access the data.
+There are 1 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -21,23 +21,44 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.8.18.46](https://vuldb.com/ip/5.8.18.46) | vm19313.hyper.hosting | - | High
-2 | [5.8.19.43](https://vuldb.com/ip/5.8.19.43) | vm19315.hyper.hosting | - | High
-3 | [5.101.85.24](https://vuldb.com/ip/5.101.85.24) | vm19311.hyper.hosting | - | High
-4 | [18.194.67.137](https://vuldb.com/ip/18.194.67.137) | ec2-18-194-67-137.eu-central-1.compute.amazonaws.com | - | Medium
-5 | [23.105.182.6](https://vuldb.com/ip/23.105.182.6) | - | - | High
-6 | [38.240.55.52](https://vuldb.com/ip/38.240.55.52) | - | - | High
-7 | [43.153.201.105](https://vuldb.com/ip/43.153.201.105) | - | - | High
-8 | [43.156.137.45](https://vuldb.com/ip/43.156.137.45) | - | - | High
-9 | [45.74.10.38](https://vuldb.com/ip/45.74.10.38) | - | - | High
-10 | [45.76.53.253](https://vuldb.com/ip/45.76.53.253) | 45.76.53.253.vultrusercontent.com | - | Medium
-11 | [45.144.212.54](https://vuldb.com/ip/45.144.212.54) | - | - | High
-12 | [45.153.34.90](https://vuldb.com/ip/45.153.34.90) | - | - | High
-13 | [45.156.87.17](https://vuldb.com/ip/45.156.87.17) | - | - | High
-14 | [45.221.99.101](https://vuldb.com/ip/45.221.99.101) | spk.laws.ms | - | High
-15 | ... | ... | ... | ...
+1 | [2.27.160.29](https://vuldb.com/ip/2.27.160.29) | - | - | High
+2 | [2.59.133.148](https://vuldb.com/ip/2.59.133.148) | mainterial.biz | - | High
+3 | [2.59.163.105](https://vuldb.com/ip/2.59.163.105) | 193476.ip-ptr.tech | - | High
+4 | [2.59.217.58](https://vuldb.com/ip/2.59.217.58) | - | - | High
+5 | [5.8.18.46](https://vuldb.com/ip/5.8.18.46) | vm19313.hyper.hosting | - | High
+6 | [5.8.19.43](https://vuldb.com/ip/5.8.19.43) | vm19315.hyper.hosting | - | High
+7 | [5.101.85.24](https://vuldb.com/ip/5.101.85.24) | vm19311.hyper.hosting | - | High
+8 | [8.136.138.165](https://vuldb.com/ip/8.136.138.165) | - | - | High
+9 | [18.194.67.137](https://vuldb.com/ip/18.194.67.137) | ec2-18-194-67-137.eu-central-1.compute.amazonaws.com | - | Medium
+10 | [23.94.145.243](https://vuldb.com/ip/23.94.145.243) | 23-94-145-243-host.colocrossing.com | - | High
+11 | [23.95.103.215](https://vuldb.com/ip/23.95.103.215) | 23-95-103-215-host.colocrossing.com | - | High
+12 | [23.95.103.222](https://vuldb.com/ip/23.95.103.222) | 23-95-103-222-host.colocrossing.com | - | High
+13 | [23.95.147.80](https://vuldb.com/ip/23.95.147.80) | ip-23-95-147-80.host.datawagon.net | - | High
+14 | [23.105.182.6](https://vuldb.com/ip/23.105.182.6) | - | - | High
+15 | [23.132.164.15](https://vuldb.com/ip/23.132.164.15) | - | - | High
+16 | [31.57.219.56](https://vuldb.com/ip/31.57.219.56) | - | - | High
+17 | [38.180.221.132](https://vuldb.com/ip/38.180.221.132) | - | - | High
+18 | [38.240.55.52](https://vuldb.com/ip/38.240.55.52) | - | - | High
+19 | [43.153.201.105](https://vuldb.com/ip/43.153.201.105) | - | - | High
+20 | [43.156.137.45](https://vuldb.com/ip/43.156.137.45) | - | - | High
+21 | [45.39.84.142](https://vuldb.com/ip/45.39.84.142) | - | - | High
+22 | [45.74.10.38](https://vuldb.com/ip/45.74.10.38) | - | - | High
+23 | [45.76.53.253](https://vuldb.com/ip/45.76.53.253) | 45.76.53.253.vultrusercontent.com | - | Medium
+24 | [45.94.47.126](https://vuldb.com/ip/45.94.47.126) | 1001.example.com | - | High
+25 | [45.135.194.189](https://vuldb.com/ip/45.135.194.189) | de-cnes4i.pfcloud.io | - | High
+26 | [45.137.201.81](https://vuldb.com/ip/45.137.201.81) | lain.45.137.201.81.aluy.net | - | High
+27 | [45.141.21.100](https://vuldb.com/ip/45.141.21.100) | - | - | High
+28 | [45.141.119.82](https://vuldb.com/ip/45.141.119.82) | lain.45.141.119.82.aluy.net | - | High
+29 | [45.144.212.54](https://vuldb.com/ip/45.144.212.54) | - | - | High
+30 | [45.153.34.90](https://vuldb.com/ip/45.153.34.90) | - | - | High
+31 | [45.156.87.17](https://vuldb.com/ip/45.156.87.17) | - | - | High
+32 | [45.221.99.101](https://vuldb.com/ip/45.221.99.101) | spk.laws.ms | - | High
+33 | [46.62.175.51](https://vuldb.com/ip/46.62.175.51) | yandexcontext.live | - | High
+34 | [46.183.221.121](https://vuldb.com/ip/46.183.221.121) | ip-221-121.dataclub.info | - | High
+35 | [46.183.223.13](https://vuldb.com/ip/46.183.223.13) | ip-223-13.dataclub.info | - | High
+36 | ... | ... | ... | ...
 
-There are 56 more IOC items available. Please use our online service to access the data.
+There are 142 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -46,13 +67,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-21, CWE-22 | Path Traversal | High
-2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
-3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-4 | T1059 | CWE-88, CWE-94 | Argument Injection | High
-5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-6 | ... | ... | ... | ...
+2 | T1059 | CWE-88, CWE-94 | Argument Injection | High
+3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+4 | ... | ... | ... | ...
 
-There are 20 more TTP items available. Please use our online service to access the data.
+There are 7 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -61,65 +80,23 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/admin-api/system/tenant/get-by-website` | High
-2 | File | `/admin-cp/file-manager/upload` | High
-3 | File | `/admin/` | Low
-4 | File | `/admin/?action=home&do=shop:index&keyword=&kind=all` | High
-5 | File | `/admin/admin-area.php` | High
-6 | File | `/admin/blog/comment/create` | High
-7 | File | `/admin/bwdates-reports-details.php` | High
-8 | File | `/admin/category/controller.php` | High
-9 | File | `/admin/create_product.php` | High
-10 | File | `/admin/delete_pending.php` | High
-11 | File | `/admin/general.cgi` | High
-12 | File | `/admin/login-back.php` | High
-13 | File | `/admin/login.php` | High
-14 | File | `/admin/member_save.php` | High
-15 | File | `/admin/quesadd.php` | High
-16 | File | `/admin/reminders/manage_reminder.php` | High
-17 | File | `/admin/return_add.php` | High
-18 | File | `/admin/suppliers/view_details.php` | High
-19 | File | `/admin/twitter.php` | High
-20 | File | `/admin/view-enquiry.php` | High
-21 | File | `/admin/view-progress-report.php` | High
-22 | File | `/admin_area/index.php` | High
-23 | File | `/ajax/getBasicInfo.php` | High
-24 | File | `/ajax/php/leaf_search.php` | High
-25 | File | `/API/info` | Medium
-26 | File | `/apply/index.php` | High
-27 | File | `/att_add.php` | Medium
-28 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-29 | File | `/backend/admin/his_admin_register_patient.php` | High
-30 | File | `/be/erpc.php` | Medium
-31 | File | `/be/rpc.php` | Medium
-32 | File | `/Bloodgroop_process.php` | High
-33 | File | `/borrow.php` | Medium
-34 | File | `/cancelbookingpatient.php` | High
-35 | File | `/CCMAdmin/serverlist.asp` | High
-36 | File | `/cgi-bin/cstecgi.cgi` | High
-37 | File | `/cgi-bin/jumpto.php?class=user&page=config_save&isphp=1` | High
-38 | File | `/cgi-bin/luci/admin/network/wireless/config/` | High
-39 | File | `/cgi-bin/nas_sharing.cgi` | High
-40 | File | `/cgi-bin/system_mgr.cgi` | High
-41 | File | `/cgi/get_param.cgi` | High
-42 | File | `/classes/Master.php?f=delete_record` | High
-43 | File | `/clearance/clearance.php` | High
-44 | File | `/complainer_page.php` | High
-45 | File | `/csms/admin/inquiries/view_details.php` | High
-46 | File | `/cstecgi.cgi` | Medium
-47 | File | `/database?action=GetDatabaseAccess` | High
-48 | File | `/Digital-Infrastructure-9.6.7/y9-digitalbase-webapp/y9-module-filemanager/risenet-y9boot-webapp-filemanager/src/main/java/net/risesoft/y9public/controller/Y9FileController.java` | High
-49 | File | `/download.php` | High
-50 | File | `/ecommerce/admin/login.php` | High
-51 | File | `/ecommerce/popup_Item.php` | High
-52 | File | `/ecommerce/support_ticket` | High
-53 | File | `/emap/devicePoint_addImgIco?hasSubsystem=true` | High
-54 | File | `/forum/away.php` | High
-55 | File | `/function/login.php` | High
-56 | File | `/goform/AdvSetWrlsafeset` | High
-57 | File | `/goform/execCommand` | High
-58 | ... | ... | ...
+2 | File | `/admin/bwdates-reports-details.php` | High
+3 | File | `/admin/category/controller.php` | High
+4 | File | `/admin/create_product.php` | High
+5 | File | `/API/info` | Medium
+6 | File | `/att_add.php` | Medium
+7 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+8 | File | `/Bloodgroop_process.php` | High
+9 | File | `/cancelbookingpatient.php` | High
+10 | File | `/cgi-bin/cstecgi.cgi` | High
+11 | File | `/cgi-bin/jumpto.php?class=user&page=config_save&isphp=1` | High
+12 | File | `/cgi-bin/nas_sharing.cgi` | High
+13 | File | `/Digital-Infrastructure-9.6.7/y9-digitalbase-webapp/y9-module-filemanager/risenet-y9boot-webapp-filemanager/src/main/java/net/risesoft/y9public/controller/Y9FileController.java` | High
+14 | File | `/ecommerce/support_ticket` | High
+15 | File | `/forum/away.php` | High
+16 | ... | ... | ...
 
-There are 505 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 124 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -195,6 +172,113 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://urlhaus.abuse.ch/url/3850504/
 * https://urlhaus.abuse.ch/url/3854909/
 * https://urlhaus.abuse.ch/url/3861696/
+* https://urlhaus.abuse.ch/url/3864114/
+* https://urlhaus.abuse.ch/url/3874421/
+* https://urlhaus.abuse.ch/url/3877564/
+* https://urlhaus.abuse.ch/url/3885757/
+* https://urlhaus.abuse.ch/url/3885976/
+* https://urlhaus.abuse.ch/url/3886246/
+* https://urlhaus.abuse.ch/url/3886253/
+* https://urlhaus.abuse.ch/url/3886448/
+* https://urlhaus.abuse.ch/url/3886449/
+* https://urlhaus.abuse.ch/url/3886636/
+* https://urlhaus.abuse.ch/url/3887197/
+* https://urlhaus.abuse.ch/url/3890039/
+* https://urlhaus.abuse.ch/url/3890841/
+* https://urlhaus.abuse.ch/url/3891430/
+* https://urlhaus.abuse.ch/url/3892083/
+* https://urlhaus.abuse.ch/url/3896466/
+* https://urlhaus.abuse.ch/url/3896681/
+* https://urlhaus.abuse.ch/url/3896704/
+* https://urlhaus.abuse.ch/url/3896751/
+* https://urlhaus.abuse.ch/url/3896849/
+* https://urlhaus.abuse.ch/url/3897265/
+* https://urlhaus.abuse.ch/url/3898124/
+* https://urlhaus.abuse.ch/url/3899760/
+* https://urlhaus.abuse.ch/url/3900298/
+* https://urlhaus.abuse.ch/url/3901911/
+* https://urlhaus.abuse.ch/url/3902682/
+* https://urlhaus.abuse.ch/url/3904189/
+* https://urlhaus.abuse.ch/url/3905894/
+* https://urlhaus.abuse.ch/url/3906126/
+* https://urlhaus.abuse.ch/url/3906939/
+* https://urlhaus.abuse.ch/url/3907753/
+* https://urlhaus.abuse.ch/url/3908078/
+* https://urlhaus.abuse.ch/url/3910293/
+* https://urlhaus.abuse.ch/url/3910588/
+* https://urlhaus.abuse.ch/url/3910858/
+* https://urlhaus.abuse.ch/url/3911799/
+* https://urlhaus.abuse.ch/url/3914544/
+* https://urlhaus.abuse.ch/url/3917209/
+* https://urlhaus.abuse.ch/url/3918018/
+* https://urlhaus.abuse.ch/url/3918203/
+* https://urlhaus.abuse.ch/url/3920904/
+* https://urlhaus.abuse.ch/url/3921023/
+* https://urlhaus.abuse.ch/url/3921451/
+* https://urlhaus.abuse.ch/url/3921915/
+* https://urlhaus.abuse.ch/url/3922737/
+* https://urlhaus.abuse.ch/url/3925035/
+* https://urlhaus.abuse.ch/url/3926377/
+* https://urlhaus.abuse.ch/url/3926403/
+* https://urlhaus.abuse.ch/url/3929070/
+* https://urlhaus.abuse.ch/url/3929071/
+* https://urlhaus.abuse.ch/url/3944320/
+* https://urlhaus.abuse.ch/url/3944356/
+* https://urlhaus.abuse.ch/url/3946161/
+* https://urlhaus.abuse.ch/url/3951260/
+* https://urlhaus.abuse.ch/url/3953167/
+* https://urlhaus.abuse.ch/url/3953436/
+* https://urlhaus.abuse.ch/url/3953481/
+* https://urlhaus.abuse.ch/url/4035570/
+* https://urlhaus.abuse.ch/url/4050672/
+* https://urlhaus.abuse.ch/url/4057666/
+* https://urlhaus.abuse.ch/url/4059936/
+* https://urlhaus.abuse.ch/url/4063772/
+* https://urlhaus.abuse.ch/url/4063783/
+* https://urlhaus.abuse.ch/url/4065039/
+* https://urlhaus.abuse.ch/url/4065546/
+* https://urlhaus.abuse.ch/url/4065567/
+* https://urlhaus.abuse.ch/url/4066817/
+* https://urlhaus.abuse.ch/url/4067404/
+* https://urlhaus.abuse.ch/url/4067823/
+* https://urlhaus.abuse.ch/url/4067824/
+* https://urlhaus.abuse.ch/url/4067825/
+* https://urlhaus.abuse.ch/url/4069007/
+* https://urlhaus.abuse.ch/url/4070496/
+* https://urlhaus.abuse.ch/url/4070500/
+* https://urlhaus.abuse.ch/url/4070503/
+* https://urlhaus.abuse.ch/url/4070507/
+* https://urlhaus.abuse.ch/url/4070512/
+* https://urlhaus.abuse.ch/url/4070515/
+* https://urlhaus.abuse.ch/url/4070517/
+* https://urlhaus.abuse.ch/url/4070519/
+* https://urlhaus.abuse.ch/url/4070844/
+* https://urlhaus.abuse.ch/url/4071496/
+* https://urlhaus.abuse.ch/url/4075182/
+* https://urlhaus.abuse.ch/url/4075252/
+* https://urlhaus.abuse.ch/url/4075256/
+* https://urlhaus.abuse.ch/url/4075271/
+* https://urlhaus.abuse.ch/url/4075273/
+* https://urlhaus.abuse.ch/url/4075279/
+* https://urlhaus.abuse.ch/url/4075281/
+* https://urlhaus.abuse.ch/url/4075286/
+* https://urlhaus.abuse.ch/url/4075363/
+* https://urlhaus.abuse.ch/url/4075482/
+* https://urlhaus.abuse.ch/url/4075540/
+* https://urlhaus.abuse.ch/url/4075874/
+* https://urlhaus.abuse.ch/url/4075989/
+* https://urlhaus.abuse.ch/url/4075990/
+* https://urlhaus.abuse.ch/url/4076018/
+* https://urlhaus.abuse.ch/url/4076088/
+* https://urlhaus.abuse.ch/url/4076799/
+* https://urlhaus.abuse.ch/url/4086609/
+* https://urlhaus.abuse.ch/url/4088550/
+* https://urlhaus.abuse.ch/url/4093411/
+* https://urlhaus.abuse.ch/url/4093413/
+* https://urlhaus.abuse.ch/url/4093415/
+* https://urlhaus.abuse.ch/url/4093417/
+* https://urlhaus.abuse.ch/url/4156611/
+* https://urlhaus.abuse.ch/url/4232099/
 
 ## Literature
 

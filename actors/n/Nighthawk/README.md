@@ -1,16 +1,16 @@
 # Nighthawk - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Nighthawk](https://vuldb.com/?actor.nighthawk). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Nighthawk](https://vuldb.com/actor/nighthawk). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.nighthawk](https://vuldb.com/?actor.nighthawk)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/nighthawk](https://vuldb.com/actor/nighthawk)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Nighthawk:
 
-* [PT](https://vuldb.com/?country.pt)
-* [SV](https://vuldb.com/?country.sv)
-* [PL](https://vuldb.com/?country.pl)
+* [PT](https://vuldb.com/country/pt)
+* [SV](https://vuldb.com/country/sv)
+* [PL](https://vuldb.com/country/pl)
 * ...
 
 There are 7 more country items available. Please use our online service to access the data.
@@ -21,12 +21,12 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [3.8.125.204](https://vuldb.com/?ip.3.8.125.204) | ec2-3-8-125-204.eu-west-2.compute.amazonaws.com | - | Medium
-2 | [3.15.28.114](https://vuldb.com/?ip.3.15.28.114) | ec2-3-15-28-114.us-east-2.compute.amazonaws.com | - | Medium
-3 | [3.20.31.238](https://vuldb.com/?ip.3.20.31.238) | ec2-3-20-31-238.us-east-2.compute.amazonaws.com | - | Medium
-4 | [3.80.28.25](https://vuldb.com/?ip.3.80.28.25) | ec2-3-80-28-25.compute-1.amazonaws.com | - | Medium
-5 | [3.131.91.138](https://vuldb.com/?ip.3.131.91.138) | ec2-3-131-91-138.us-east-2.compute.amazonaws.com | - | Medium
-6 | [3.139.95.199](https://vuldb.com/?ip.3.139.95.199) | ec2-3-139-95-199.us-east-2.compute.amazonaws.com | - | Medium
+1 | [3.8.125.204](https://vuldb.com/ip/3.8.125.204) | ec2-3-8-125-204.eu-west-2.compute.amazonaws.com | - | Medium
+2 | [3.15.28.114](https://vuldb.com/ip/3.15.28.114) | ec2-3-15-28-114.us-east-2.compute.amazonaws.com | - | Medium
+3 | [3.20.31.238](https://vuldb.com/ip/3.20.31.238) | ec2-3-20-31-238.us-east-2.compute.amazonaws.com | - | Medium
+4 | [3.80.28.25](https://vuldb.com/ip/3.80.28.25) | ec2-3-80-28-25.compute-1.amazonaws.com | - | Medium
+5 | [3.131.91.138](https://vuldb.com/ip/3.131.91.138) | ec2-3-131-91-138.us-east-2.compute.amazonaws.com | - | Medium
+6 | [3.139.95.199](https://vuldb.com/ip/3.139.95.199) | ec2-3-139-95-199.us-east-2.compute.amazonaws.com | - | Medium
 7 | ... | ... | ... | ...
 
 There are 25 more IOC items available. Please use our online service to access the data.
@@ -42,7 +42,7 @@ ID | Technique | Weakness | Description | Confidence
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 4 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
 5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-6 | T1068 | CWE-250, CWE-264, CWE-269, CWE-271, CWE-284 | Execution with Unnecessary Privileges | High
+6 | T1068 | CWE-250, CWE-264, CWE-266, CWE-269, CWE-271, CWE-284 | Execution with Unnecessary Privileges | High
 7 | ... | ... | ... | ...
 
 There are 23 more TTP items available. Please use our online service to access the data.
@@ -130,10 +130,9 @@ ID | Type | Indicator | Confidence
 75 | File | `/gasmark/assets/myimages/oneWord.php` | High
 76 | File | `/goform/aspForm` | High
 77 | File | `/goForm/aspForm` | High
-78 | File | `/goform/execCommand` | High
-79 | ... | ... | ...
+78 | ... | ... | ...
 
-There are 692 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 690 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -162,9 +161,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

@@ -43,11 +43,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-21, CWE-22 | Path Traversal | High
-2 | T1059 | CWE-94 | Argument Injection | High
-3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+3 | T1059 | CWE-94 | Argument Injection | High
 4 | ... | ... | ... | ...
 
-There are 7 more TTP items available. Please use our online service to access the data.
+There are 8 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -57,15 +57,15 @@ ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/admin.php/Plugins/update.html` | High
 2 | File | `/admin/index.php` | High
-3 | File | `/api/blade-log/api/list` | High
-4 | File | `/api /v3/auth` | High
-5 | File | `/category.php` | High
-6 | File | `/data/remove` | Medium
-7 | File | `/dede/file_manage_control.php` | High
-8 | File | `/getcfg.php` | Medium
+3 | File | `/api/backend/ext/import-data/import-channel` | High
+4 | File | `/api/blade-log/api/list` | High
+5 | File | `/api /v3/auth` | High
+6 | File | `/category.php` | High
+7 | File | `/data/remove` | Medium
+8 | File | `/dede/file_manage_control.php` | High
 9 | ... | ... | ...
 
-There are 64 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 66 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

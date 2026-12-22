@@ -59,40 +59,41 @@ ID | Type | Indicator | Confidence
 1 | File | `.htaccess` | Medium
 2 | File | `/AcceptZip.ashx` | High
 3 | File | `/admin.php` | Medium
-4 | File | `/advanced-tools/nova/bin/netwatch` | High
-5 | File | `/api/environments/` | High
-6 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-7 | File | `/BalloonSave.ashx` | High
-8 | File | `/cgi-bin/logo_extra_upload.cgi` | High
-9 | File | `/cgi-bin/mesh.cgi?page=upgrade` | High
-10 | File | `/cgi-bin/touchlist_sync.cgi` | High
-11 | File | `/classes/master.php?f=delete_order` | High
-12 | File | `/controller/api/Room.php` | High
-13 | File | `/dayrui/Fcms/Init.php` | High
-14 | File | `/dev-api/common/upload` | High
-15 | File | `/Device/Device/GetDeviceInfoList?deviceCode=&searchField=&deviceState=` | High
-16 | File | `/downloadFile.php` | High
-17 | File | `/etc/gsissh/sshd_config` | High
-18 | File | `/etc/passwd` | Medium
-19 | File | `/file/downloadShowFile.action` | High
-20 | File | `/forms/nslookupHandler` | High
-21 | File | `/goform/wirelessAdvancedHidden` | High
-22 | File | `/h/autoSaveDraft` | High
-23 | File | `/includes/article_detail.php` | High
-24 | File | `/index.php` | Medium
-25 | File | `/index.php/stock/item_select` | High
-26 | File | `/interlib/order/BatchOrder?cmdACT=admin_order&xsl=adminOrder_OrderList.xsl` | High
-27 | File | `/jdcapi` | Low
-28 | File | `/je/postil/postil/loadPostil` | High
-29 | File | `/librarian/bookdetails.php` | High
-30 | File | `/model/update_grade.php` | High
-31 | File | `/module/word_model/view/index.php` | High
-32 | File | `/modules/profile/index.php` | High
-33 | File | `/news.dtl.php` | High
-34 | File | `/opt/zimbra/jetty/webapps/zimbra/public` | High
-35 | ... | ... | ...
+4 | File | `/admin/role` | Medium
+5 | File | `/advanced-tools/nova/bin/netwatch` | High
+6 | File | `/api/environments/` | High
+7 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+8 | File | `/BalloonSave.ashx` | High
+9 | File | `/cgi-bin/cstecgi.cgi` | High
+10 | File | `/cgi-bin/logo_extra_upload.cgi` | High
+11 | File | `/cgi-bin/mesh.cgi?page=upgrade` | High
+12 | File | `/cgi-bin/touchlist_sync.cgi` | High
+13 | File | `/classes/master.php?f=delete_order` | High
+14 | File | `/controller/api/Room.php` | High
+15 | File | `/dayrui/Fcms/Init.php` | High
+16 | File | `/dev-api/common/upload` | High
+17 | File | `/Device/Device/GetDeviceInfoList?deviceCode=&searchField=&deviceState=` | High
+18 | File | `/downloadFile.php` | High
+19 | File | `/etc/gsissh/sshd_config` | High
+20 | File | `/etc/passwd` | Medium
+21 | File | `/file/downloadShowFile.action` | High
+22 | File | `/forms/nslookupHandler` | High
+23 | File | `/goform/wirelessAdvancedHidden` | High
+24 | File | `/h/autoSaveDraft` | High
+25 | File | `/includes/article_detail.php` | High
+26 | File | `/index.php` | Medium
+27 | File | `/index.php/stock/item_select` | High
+28 | File | `/interlib/order/BatchOrder?cmdACT=admin_order&xsl=adminOrder_OrderList.xsl` | High
+29 | File | `/jdcapi` | Low
+30 | File | `/je/postil/postil/loadPostil` | High
+31 | File | `/librarian/bookdetails.php` | High
+32 | File | `/model/update_grade.php` | High
+33 | File | `/module/word_model/view/index.php` | High
+34 | File | `/modules/profile/index.php` | High
+35 | File | `/news.dtl.php` | High
+36 | ... | ... | ...
 
-There are 300 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 309 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

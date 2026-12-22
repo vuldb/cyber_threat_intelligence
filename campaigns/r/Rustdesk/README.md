@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [AR](https://vuldb.com/country/ar)
 * ...
 
-There are 11 more country items available. Please use our online service to access the data.
+There are 12 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -57,14 +57,14 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/admin/maintenance/view_designation.php` | High
-2 | File | `/ecommerce/admin/products/controller.php` | High
-3 | File | `/forum/away.php` | High
-4 | File | `/goform/formSetMuti` | High
-5 | File | `/iissamples/sdk/asp/interaction/Form_JScript.asp` | High
-6 | File | `/pdf` | Low
+2 | File | `/common/upload` | High
+3 | File | `/ecommerce/admin/products/controller.php` | High
+4 | File | `/forum/away.php` | High
+5 | File | `/goform/formSetMuti` | High
+6 | File | `/iissamples/sdk/asp/interaction/Form_JScript.asp` | High
 7 | ... | ... | ...
 
-There are 47 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 48 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

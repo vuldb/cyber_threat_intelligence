@@ -22,9 +22,6 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [US](https://vuldb.com/country/us)
 * [CN](https://vuldb.com/country/cn)
 * [RU](https://vuldb.com/country/ru)
-* ...
-
-There are 1 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -71,11 +68,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-21, CWE-22 | Path Traversal | High
-2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
+2 | T1059 | CWE-88, CWE-94 | Argument Injection | High
+3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 4 | ... | ... | ... | ...
 
-There are 13 more TTP items available. Please use our online service to access the data.
+There are 9 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -87,34 +84,22 @@ ID | Type | Indicator | Confidence
 2 | File | `/admin/category/controller.php` | High
 3 | File | `/admin/create_product.php` | High
 4 | File | `/admin/general.cgi` | High
-5 | File | `/admin/reminders/manage_reminder.php` | High
-6 | File | `/API/info` | Medium
-7 | File | `/att_add.php` | Medium
-8 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-9 | File | `/Bloodgroop_process.php` | High
-10 | File | `/cancelbookingpatient.php` | High
-11 | File | `/CCMAdmin/serverlist.asp` | High
-12 | File | `/cgi-bin/cstecgi.cgi` | High
-13 | File | `/cgi-bin/jumpto.php?class=user&page=config_save&isphp=1` | High
-14 | File | `/cgi-bin/nas_sharing.cgi` | High
-15 | File | `/cgi/get_param.cgi` | High
-16 | File | `/csms/admin/inquiries/view_details.php` | High
-17 | File | `/cstecgi.cgi` | Medium
-18 | File | `/Digital-Infrastructure-9.6.7/y9-digitalbase-webapp/y9-module-filemanager/risenet-y9boot-webapp-filemanager/src/main/java/net/risesoft/y9public/controller/Y9FileController.java` | High
-19 | File | `/ecommerce/support_ticket` | High
-20 | File | `/forum/away.php` | High
-21 | File | `/goform/SetVirtualServerCfg` | High
-22 | File | `/goform/verifyFacebookLike` | High
-23 | File | `/home/search` | Medium
-24 | File | `/include/chart_generator.php` | High
-25 | File | `/licenses` | Medium
-26 | File | `/mhds/clinic/view_details.php` | High
-27 | File | `/out.php` | Medium
-28 | File | `/owa/auth/logon.aspx` | High
-29 | File | `/paySuccess` | Medium
-30 | ... | ... | ...
+5 | File | `/API/info` | Medium
+6 | File | `/att_add.php` | Medium
+7 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+8 | File | `/Bloodgroop_process.php` | High
+9 | File | `/cancelbookingpatient.php` | High
+10 | File | `/cgi-bin/cstecgi.cgi` | High
+11 | File | `/cgi-bin/jumpto.php?class=user&page=config_save&isphp=1` | High
+12 | File | `/cgi-bin/nas_sharing.cgi` | High
+13 | File | `/Digital-Infrastructure-9.6.7/y9-digitalbase-webapp/y9-module-filemanager/risenet-y9boot-webapp-filemanager/src/main/java/net/risesoft/y9public/controller/Y9FileController.java` | High
+14 | File | `/ecommerce/support_ticket` | High
+15 | File | `/forum/away.php` | High
+16 | File | `/goform/SetVirtualServerCfg` | High
+17 | File | `/goform/verifyFacebookLike` | High
+18 | ... | ... | ...
 
-There are 259 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 144 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [RU](https://vuldb.com/country/ru)
 * ...
 
-There are 22 more country items available. Please use our online service to access the data.
+There are 23 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -50,7 +50,7 @@ ID | IP address | Hostname | Actor | Confidence
 17 | [62.76.147.106](https://vuldb.com/ip/62.76.147.106) | - | [Akira](https://vuldb.com/actor/akira) | High
 18 | ... | ... | ... | ...
 
-There are 68 more IOC items available. Please use our online service to access the data.
+There are 69 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -65,7 +65,7 @@ ID | Technique | Weakness | Description | Confidence
 5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 6 | ... | ... | ... | ...
 
-There are 19 more TTP items available. Please use our online service to access the data.
+There are 20 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -95,56 +95,58 @@ ID | Type | Indicator | Confidence
 20 | File | `/admin/edit.php` | High
 21 | File | `/admin/edit_supplier.php` | High
 22 | File | `/admin/emp-profile-avatar.php` | High
-23 | File | `/admin/index2.html` | High
-24 | File | `/admin/inventory/manage_stock.php` | High
-25 | File | `/admin/ipAddPost.php` | High
-26 | File | `/admin/kami_list` | High
-27 | File | `/admin/login.php` | High
-28 | File | `/admin/orders/update_status.php` | High
-29 | File | `/admin/positions_add.php` | High
-30 | File | `/admin/process_category_edit.php` | High
-31 | File | `/Admin/resultdetails.php` | High
-32 | File | `/admin/SysModule/upload/ajaxmodel/upload/uploadfilepath/sysmodule_1` | High
-33 | File | `/admin/voters_delete.php` | High
-34 | File | `/adminapi/system/crud` | High
-35 | File | `/administrator/bidlist.php` | High
-36 | File | `/admin_notify.php` | High
-37 | File | `/ajax.php?action=delete_member` | High
-38 | File | `/ajax.php?action=delete_tenant` | High
-39 | File | `/ajax.php?action=save_deductions` | High
-40 | File | `/animalsadd.php` | High
-41 | File | `/api/authentication/login` | High
-42 | File | `/api/wizard/getDualbandSync` | High
-43 | File | `/apiadmin/upload/attach` | High
-44 | File | `/application/pay/controller/Index.php` | High
-45 | File | `/appy.cgi` | Medium
-46 | File | `/artist-display.php` | High
-47 | File | `/assets/editNotes.php` | High
-48 | File | `/backend/admin/his_admin_register_patient.php` | High
-49 | File | `/billing/test_accesscodelogin.php` | High
-50 | File | `/boafrm/formParentControl` | High
-51 | File | `/boafrm/formReflashClientTbl` | High
-52 | File | `/boafrm/formTracerouteDiagnosticRun` | High
-53 | File | `/boafrm/formWlanMultipleAP` | High
-54 | File | `/boat/login.php` | High
-55 | File | `/cancelar-enturmacao-em-lote/` | High
-56 | File | `/cas/logout` | Medium
-57 | File | `/catalog/admin/categories.php?cPath=&action=new_product` | High
-58 | File | `/cgi-bin/hd_config.cgi` | High
-59 | File | `/cgi-bin/nas_sharing.cgi` | High
-60 | File | `/cgi-bin/p1_ftpserver.php` | High
-61 | File | `/cgi-bin/tosei_kikai.php` | High
-62 | File | `/cgi-bin/wlogin.cgi` | High
-63 | File | `/classes/Master.php` | High
-64 | File | `/classes/Master.php?f=delete_category` | High
-65 | File | `/classes/profile.class.php` | High
-66 | File | `/classes/SystemSettings.php?f=update_settings` | High
-67 | File | `/com/esafenet/servlet/policy/EncryptPolicyService.java` | High
-68 | File | `/com/ruoyi/common/utils/sql/SqlUtil.java` | High
-69 | File | `/conf/app.conf` | High
-70 | ... | ... | ...
+23 | File | `/admin/freelist_main.php` | High
+24 | File | `/admin/index2.html` | High
+25 | File | `/admin/inventory/manage_stock.php` | High
+26 | File | `/admin/ipAddPost.php` | High
+27 | File | `/admin/kami_list` | High
+28 | File | `/admin/login.php` | High
+29 | File | `/admin/orders/update_status.php` | High
+30 | File | `/admin/positions_add.php` | High
+31 | File | `/admin/process_category_edit.php` | High
+32 | File | `/Admin/resultdetails.php` | High
+33 | File | `/admin/SysModule/upload/ajaxmodel/upload/uploadfilepath/sysmodule_1` | High
+34 | File | `/admin/voters_delete.php` | High
+35 | File | `/adminapi/system/crud` | High
+36 | File | `/administrator/bidlist.php` | High
+37 | File | `/admin_notify.php` | High
+38 | File | `/AFLplusplus/tsMuxer_prev/tsMuxer/hevc.cpp` | High
+39 | File | `/ajax.php?action=delete_member` | High
+40 | File | `/ajax.php?action=delete_tenant` | High
+41 | File | `/ajax.php?action=delete_user` | High
+42 | File | `/ajax.php?action=save_deductions` | High
+43 | File | `/ample/app/action/edit_product.php` | High
+44 | File | `/animalsadd.php` | High
+45 | File | `/api/authentication/login` | High
+46 | File | `/api/wizard/getDualbandSync` | High
+47 | File | `/apiadmin/upload/attach` | High
+48 | File | `/application/pay/controller/Index.php` | High
+49 | File | `/appy.cgi` | Medium
+50 | File | `/artist-display.php` | High
+51 | File | `/assets/editNotes.php` | High
+52 | File | `/auth/keycloak/authorize` | High
+53 | File | `/backend/admin/his_admin_register_patient.php` | High
+54 | File | `/billing/test_accesscodelogin.php` | High
+55 | File | `/boafrm/formParentControl` | High
+56 | File | `/boafrm/formReflashClientTbl` | High
+57 | File | `/boafrm/formTracerouteDiagnosticRun` | High
+58 | File | `/boafrm/formWlanMultipleAP` | High
+59 | File | `/boat/login.php` | High
+60 | File | `/cancelar-enturmacao-em-lote/` | High
+61 | File | `/cas/logout` | Medium
+62 | File | `/catalog/admin/categories.php?cPath=&action=new_product` | High
+63 | File | `/ccm/calendar/view_event` | High
+64 | File | `/cgi-bin/hd_config.cgi` | High
+65 | File | `/cgi-bin/nas_sharing.cgi` | High
+66 | File | `/cgi-bin/p1_ftpserver.php` | High
+67 | File | `/cgi-bin/tosei_kikai.php` | High
+68 | File | `/cgi-bin/wlogin.cgi` | High
+69 | File | `/classes/Login.php` | High
+70 | File | `/classes/Master.php` | High
+71 | File | `/classes/Master.php?f=delete_category` | High
+72 | ... | ... | ...
 
-There are 617 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 636 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -156,6 +158,7 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://de.darktrace.com/blog/akira-ransomware-how-darktrace-foiled-another-novel-ransomware-attack
 * https://github.com/sophoslabs/IoCs/blob/master/2023-12%20Akira%20followup.csv
 * https://thedfirreport.com/2025/08/05/from-bing-search-to-ransomware-bumblebee-and-adaptixc2-deliver-akira/
+* https://urlhaus.abuse.ch/url/3914178/
 * https://www.darktrace.com/blog/inside-akiras-sonicwall-campaign-darktraces-detection-and-response
 * https://www.esentire.com/security-advisories/undisclosed-sonicwall-zero-day-leading-to-akira-ransomware
 

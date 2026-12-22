@@ -1,19 +1,19 @@
 # Paperbug - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the campaign known as _Paperbug_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the campaign known as _Paperbug_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor](https://vuldb.com/?actor)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Paperbug:
 
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* [TR](https://vuldb.com/?country.tr)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [TR](https://vuldb.com/country/tr)
 * ...
 
-There are 12 more country items available. Please use our online service to access the data.
+There are 13 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -21,7 +21,7 @@ These _actors_ are associated with Paperbug or other actors linked to the campai
 
 ID | Actor | Confidence
 -- | ----- | ----------
-1 | [Nomadic Octopus](https://vuldb.com/?actor.nomadic_octopus) | High
+1 | [Nomadic Octopus](https://vuldb.com/actor/nomadic_octopus) | High
 
 ## IOC - Indicator of Compromise
 
@@ -29,9 +29,9 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [44.227.65.245](https://vuldb.com/?ip.44.227.65.245) | ec2-44-227-65-245.us-west-2.compute.amazonaws.com | [Nomadic Octopus](https://vuldb.com/?actor.nomadic_octopus) | Medium
-2 | [44.227.76.166](https://vuldb.com/?ip.44.227.76.166) | ec2-44-227-76-166.us-west-2.compute.amazonaws.com | [Nomadic Octopus](https://vuldb.com/?actor.nomadic_octopus) | Medium
-3 | [54.36.185.101](https://vuldb.com/?ip.54.36.185.101) | ip101.ip-54-36-185.eu | [Nomadic Octopus](https://vuldb.com/?actor.nomadic_octopus) | High
+1 | [44.227.65.245](https://vuldb.com/ip/44.227.65.245) | ec2-44-227-65-245.us-west-2.compute.amazonaws.com | [Nomadic Octopus](https://vuldb.com/actor/nomadic_octopus) | Medium
+2 | [44.227.76.166](https://vuldb.com/ip/44.227.76.166) | ec2-44-227-76-166.us-west-2.compute.amazonaws.com | [Nomadic Octopus](https://vuldb.com/actor/nomadic_octopus) | Medium
+3 | [54.36.185.101](https://vuldb.com/ip/54.36.185.101) | ip101.ip-54-36-185.eu | [Nomadic Octopus](https://vuldb.com/actor/nomadic_octopus) | High
 4 | ... | ... | ... | ...
 
 There are 8 more IOC items available. Please use our online service to access the data.
@@ -67,26 +67,27 @@ ID | Type | Indicator | Confidence
 8 | File | `/config/pw_changeusers.html` | High
 9 | File | `/dev/shm` | Medium
 10 | File | `/dl/dl_print.php` | High
-11 | File | `/forum/away.php` | High
-12 | File | `/getcfg.php` | Medium
-13 | File | `/Maintenance/configfile.cfg` | High
-14 | File | `/mkshop/Men/profile.php` | High
-15 | File | `/ofcms/company-c-47` | High
-16 | File | `/php/ping.php` | High
-17 | File | `/pms/update_user.php?user_id=1` | High
-18 | File | `/proc/kcore/` | Medium
-19 | File | `/rapi/read_url` | High
-20 | File | `/rest/ip/address/print` | High
-21 | File | `/scripts/unlock_tasks.php` | High
-22 | File | `/search.php` | Medium
-23 | File | `/SysInfo1.htm` | High
-24 | File | `/sysinfo_json.cgi` | High
-25 | File | `/system/dictData/loadDictItem` | High
-26 | File | `/system/user/modules/mod_users/controller.php` | High
-27 | File | `/uncpath/` | Medium
-28 | ... | ... | ...
+11 | File | `/dm/dispatch/user/add` | High
+12 | File | `/forum/away.php` | High
+13 | File | `/getcfg.php` | Medium
+14 | File | `/goform/NatStaticSetting` | High
+15 | File | `/Maintenance/configfile.cfg` | High
+16 | File | `/mkshop/Men/profile.php` | High
+17 | File | `/ofcms/company-c-47` | High
+18 | File | `/php/ping.php` | High
+19 | File | `/pms/update_user.php?user_id=1` | High
+20 | File | `/proc/kcore/` | Medium
+21 | File | `/rapi/read_url` | High
+22 | File | `/rest/ip/address/print` | High
+23 | File | `/scripts/unlock_tasks.php` | High
+24 | File | `/search.php` | Medium
+25 | File | `/SysInfo1.htm` | High
+26 | File | `/sysinfo_json.cgi` | High
+27 | File | `/system/dictData/loadDictItem` | High
+28 | File | `/system/user/modules/mod_users/controller.php` | High
+29 | ... | ... | ...
 
-There are 239 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 243 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -98,9 +99,9 @@ The following list contains _external sources_ which discuss the campaign and th
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

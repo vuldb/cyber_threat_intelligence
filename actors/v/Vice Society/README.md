@@ -128,9 +128,10 @@ ID | Type | Indicator | Confidence
 70 | File | `/check.php` | Medium
 71 | File | `/classes/Master.php?f=delete_category` | High
 72 | File | `/classes/SystemSettings.php?f=update_settings` | High
-73 | ... | ... | ...
+73 | File | `/classes/Users.php?f=save` | High
+74 | ... | ... | ...
 
-There are 642 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 647 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

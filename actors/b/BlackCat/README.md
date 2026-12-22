@@ -43,7 +43,8 @@ ID | Technique | Weakness | Description | Confidence
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 4 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
 5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-6 | ... | ... | ... | ...
+6 | T1068 | CWE-264, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
+7 | ... | ... | ... | ...
 
 There are 22 more TTP items available. Please use our online service to access the data.
 
@@ -83,11 +84,11 @@ ID | Type | Indicator | Confidence
 28 | File | `/ample/app/ajax/member_data.php` | High
 29 | File | `/app/index/controller/Common.php` | High
 30 | File | `/apply.cgi` | Medium
-31 | File | `/article/DelectArticleById/` | High
-32 | File | `/auth/auth.php?user=1` | High
-33 | File | `/b2b-supermarket/shopping-cart` | High
-34 | File | `/blog` | Low
-35 | File | `/category.php` | High
+31 | File | `/apps/api/views/deploy_api.py` | High
+32 | File | `/article/DelectArticleById/` | High
+33 | File | `/auth/auth.php?user=1` | High
+34 | File | `/b2b-supermarket/shopping-cart` | High
+35 | File | `/blog` | Low
 36 | File | `/cgi-bin/cstecgi.cgi` | High
 37 | File | `/cgi-bin/cstecgi.cgi?action=login` | High
 38 | File | `/cgi-bin/cstecgi.cgi?action=login&flag=ie8` | High
@@ -117,13 +118,14 @@ ID | Type | Indicator | Confidence
 62 | File | `/listplace/user/coverPhotoUpdate` | High
 63 | File | `/login.php` | Medium
 64 | File | `/login/index.php` | High
-65 | File | `/menu.html` | Medium
-66 | File | `/multiarch/memmove-vec-unaligned-erms.S` | High
-67 | File | `/my_photo_gallery/image.php` | High
-68 | File | `/news-portal-script/information.php` | High
-69 | ... | ... | ...
+65 | File | `/multiarch/memmove-vec-unaligned-erms.S` | High
+66 | File | `/my_photo_gallery/image.php` | High
+67 | File | `/news-portal-script/information.php` | High
+68 | File | `/patient/doctors.php` | High
+69 | File | `/phpinventory/editcategory.php` | High
+70 | ... | ... | ...
 
-There are 604 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 611 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

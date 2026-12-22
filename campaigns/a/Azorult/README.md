@@ -138,13 +138,13 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22 | Path Traversal | High
+1 | T1006 | CWE-22, CWE-35 | Path Traversal | High
 2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
 3 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
 4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 5 | ... | ... | ... | ...
 
-There are 14 more TTP items available. Please use our online service to access the data.
+There are 15 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -154,57 +154,57 @@ ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/.well-known/oauth-authorization-server` | High
 2 | File | `/?page=user` | Medium
-3 | File | `/action.php` | Medium
-4 | File | `/add-new-officer.php` | High
-5 | File | `/add-office.php` | High
-6 | File | `/addCandidate.php` | High
-7 | File | `/addmem.php` | Medium
-8 | File | `/addProduct.php` | High
-9 | File | `/addrecord.php` | High
-10 | File | `/add_librarian.php` | High
-11 | File | `/add_member.php` | High
-12 | File | `/add_query_reserve.php` | High
-13 | File | `/add_to_cart` | Medium
-14 | File | `/admin.php` | Medium
-15 | File | `/admin.php?id=inbox` | High
-16 | File | `/admin/` | Low
-17 | File | `/admin/?page=city` | High
-18 | File | `/admin/?page=establishment` | High
-19 | File | `/admin/?page=people` | High
-20 | File | `/admin/?page=state` | High
-21 | File | `/admin/?page=system_info` | High
-22 | File | `/admin/?page=user` | High
-23 | File | `/admin/?page=zone` | High
-24 | File | `/admin/activity.php` | High
-25 | File | `/admin/add-module.php` | High
-26 | File | `/admin/add-subadmins.php` | High
-27 | File | `/Admin/additems.php` | High
-28 | File | `/admin/add_account.php` | High
-29 | File | `/admin/add_admin.php` | High
-30 | File | `/admin/add_area.php` | High
-31 | File | `/admin/add_category.php` | High
-32 | File | `/admin/add_distributor.php` | High
-33 | File | `/admin/add_payroll.php` | High
-34 | File | `/admin/add_product.php` | High
-35 | File | `/admin/add_retailer.php` | High
-36 | File | `/admin/add_unit.php` | High
-37 | File | `/admin/admin_feature.php` | High
-38 | File | `/admin/admin_football.php` | High
-39 | File | `/admin/admin_index.php` | High
-40 | File | `/admin/admin_product.ph` | High
-41 | File | `/admin/admin_running.php` | High
-42 | File | `/admin/app/login_crud.php` | High
-43 | File | `/admin/archives_add.php` | High
-44 | File | `/admin/articles/add` | High
-45 | File | `/admin/blog/comment/create` | High
-46 | File | `/admin/bwdates-reports-details.php` | High
-47 | File | `/Admin/changepassword.php` | High
-48 | File | `/admin/checklogin.php` | High
-49 | File | `/admin/cms/category/addtitle` | High
-50 | File | `/admin/cms/material/add` | High
-51 | File | `/Admin/Controller/CustomController.class.php` | High
-52 | File | `/admin/customer-list.php` | High
-53 | File | `/Admin/delete-fee.php` | High
+3 | File | `/acls` | Low
+4 | File | `/action.php` | Medium
+5 | File | `/add-new-officer.php` | High
+6 | File | `/add-office.php` | High
+7 | File | `/addCandidate.php` | High
+8 | File | `/addmem.php` | Medium
+9 | File | `/addProduct.php` | High
+10 | File | `/addrecord.php` | High
+11 | File | `/add_librarian.php` | High
+12 | File | `/add_member.php` | High
+13 | File | `/add_query_reserve.php` | High
+14 | File | `/add_to_cart` | Medium
+15 | File | `/admin.php` | Medium
+16 | File | `/admin.php?id=inbox` | High
+17 | File | `/admin/` | Low
+18 | File | `/admin/?page=city` | High
+19 | File | `/admin/?page=establishment` | High
+20 | File | `/admin/?page=people` | High
+21 | File | `/admin/?page=state` | High
+22 | File | `/admin/?page=system_info` | High
+23 | File | `/admin/?page=user` | High
+24 | File | `/admin/?page=zone` | High
+25 | File | `/admin/activity.php` | High
+26 | File | `/admin/add-module.php` | High
+27 | File | `/admin/add-subadmins.php` | High
+28 | File | `/Admin/additems.php` | High
+29 | File | `/admin/add_account.php` | High
+30 | File | `/admin/add_admin.php` | High
+31 | File | `/admin/add_area.php` | High
+32 | File | `/admin/add_category.php` | High
+33 | File | `/admin/add_distributor.php` | High
+34 | File | `/admin/add_payroll.php` | High
+35 | File | `/admin/add_product.php` | High
+36 | File | `/admin/add_retailer.php` | High
+37 | File | `/admin/add_unit.php` | High
+38 | File | `/admin/admin_feature.php` | High
+39 | File | `/admin/admin_football.php` | High
+40 | File | `/admin/admin_index.php` | High
+41 | File | `/admin/admin_product.ph` | High
+42 | File | `/admin/admin_running.php` | High
+43 | File | `/admin/app/login_crud.php` | High
+44 | File | `/admin/archives_add.php` | High
+45 | File | `/admin/articles/add` | High
+46 | File | `/admin/blog/comment/create` | High
+47 | File | `/admin/bwdates-reports-details.php` | High
+48 | File | `/Admin/changepassword.php` | High
+49 | File | `/admin/checklogin.php` | High
+50 | File | `/admin/cms/category/addtitle` | High
+51 | File | `/admin/cms/material/add` | High
+52 | File | `/Admin/Controller/CustomController.class.php` | High
+53 | File | `/admin/customer-list.php` | High
 54 | File | `/admin/deletemanager.php` | High
 55 | File | `/admin/deletemanagerclinic.php` | High
 56 | File | `/admin/delete_activity.php` | High
@@ -259,9 +259,10 @@ ID | Type | Indicator | Confidence
 105 | File | `/admin/view-member-report.php` | High
 106 | File | `/admin/view-progress-report.php` | High
 107 | File | `/admin/view_products.php` | High
-108 | ... | ... | ...
+108 | File | `/admin/view_unit.php` | High
+109 | ... | ... | ...
 
-There are 958 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 970 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

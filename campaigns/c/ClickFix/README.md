@@ -8,12 +8,12 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with ClickFix:
 
-* [DE](https://vuldb.com/country/de)
 * [US](https://vuldb.com/country/us)
+* [DE](https://vuldb.com/country/de)
 * [NL](https://vuldb.com/country/nl)
 * ...
 
-There are 12 more country items available. Please use our online service to access the data.
+There are 9 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -103,32 +103,38 @@ ID | IP address | Hostname | Actor | Confidence
 65 | [18.233.234.27](https://vuldb.com/ip/18.233.234.27) | ec2-18-233-234-27.compute-1.amazonaws.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
 66 | [20.92.160.27](https://vuldb.com/ip/20.92.160.27) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
 67 | [23.23.49.179](https://vuldb.com/ip/23.23.49.179) | ec2-23-23-49-179.compute-1.amazonaws.com | [NetSupport](https://vuldb.com/actor/netsupport) | Medium
-68 | [23.160.168.165](https://vuldb.com/ip/23.160.168.165) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
-69 | [23.227.203.162](https://vuldb.com/ip/23.227.203.162) | 23-227-203-162.static.hvvc.us | [ClickFix](https://vuldb.com/actor/clickfix) | High
-70 | [23.254.144.106](https://vuldb.com/ip/23.254.144.106) | andrixdesign.com | [ClickFix](https://vuldb.com/actor/clickfix) | High
-71 | [31.57.135.163](https://vuldb.com/ip/31.57.135.163) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
-72 | [31.97.186.206](https://vuldb.com/ip/31.97.186.206) | srv1133832.hstgr.cloud | [ClickFix](https://vuldb.com/actor/clickfix) | High
-73 | [31.147.204.35](https://vuldb.com/ip/31.147.204.35) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
-74 | [31.214.157.49](https://vuldb.com/ip/31.214.157.49) | expand.wolfleet.com | [TA571](https://vuldb.com/actor/ta571) | High
-75 | [34.23.45.74](https://vuldb.com/ip/34.23.45.74) | 74.45.23.34.bc.googleusercontent.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
-76 | [34.102.40.229](https://vuldb.com/ip/34.102.40.229) | 229.40.102.34.bc.googleusercontent.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
-77 | [37.27.187.213](https://vuldb.com/ip/37.27.187.213) | static.213.187.27.37.clients.your-server.de | [ClickFix](https://vuldb.com/actor/clickfix) | High
-78 | [38.91.107.72](https://vuldb.com/ip/38.91.107.72) | 72-107-91-38.clients.gthost.com | [ClickFix](https://vuldb.com/actor/clickfix) | High
-79 | [38.134.148.74](https://vuldb.com/ip/38.134.148.74) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
-80 | [38.180.157.197](https://vuldb.com/ip/38.180.157.197) | - | [Kimsuky](https://vuldb.com/actor/kimsuky) | High
-81 | [44.200.11.23](https://vuldb.com/ip/44.200.11.23) | ec2-44-200-11-23.compute-1.amazonaws.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
-82 | [44.203.141.243](https://vuldb.com/ip/44.203.141.243) | ec2-44-203-141-243.compute-1.amazonaws.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
-83 | [44.221.166.160](https://vuldb.com/ip/44.221.166.160) | ec2-44-221-166-160.compute-1.amazonaws.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
-84 | [45.8.93.168](https://vuldb.com/ip/45.8.93.168) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
-85 | [45.76.63.6](https://vuldb.com/ip/45.76.63.6) | 45.76.63.6.vultrusercontent.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
-86 | [45.77.154.115](https://vuldb.com/ip/45.77.154.115) | 45.77.154.115.vultrusercontent.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
-87 | [45.79.216.201](https://vuldb.com/ip/45.79.216.201) | 45-79-216-201.ip.linodeusercontent.com | [ClickFix](https://vuldb.com/actor/clickfix) | High
-88 | [45.94.47.164](https://vuldb.com/ip/45.94.47.164) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
-89 | [45.118.248.29](https://vuldb.com/ip/45.118.248.29) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
-90 | [45.135.232.33](https://vuldb.com/ip/45.135.232.33) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
-91 | ... | ... | ... | ...
+68 | [23.94.145.229](https://vuldb.com/ip/23.94.145.229) | 23-94-145-229-host.colocrossing.com | [ClickFix](https://vuldb.com/actor/clickfix) | High
+69 | [23.94.252.153](https://vuldb.com/ip/23.94.252.153) | 23-94-252-153-host.colocrossing.com | [ClickFix](https://vuldb.com/actor/clickfix) | High
+70 | [23.160.168.165](https://vuldb.com/ip/23.160.168.165) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
+71 | [23.227.203.162](https://vuldb.com/ip/23.227.203.162) | 23-227-203-162.static.hvvc.us | [ClickFix](https://vuldb.com/actor/clickfix) | High
+72 | [23.254.144.106](https://vuldb.com/ip/23.254.144.106) | andrixdesign.com | [ClickFix](https://vuldb.com/actor/clickfix) | High
+73 | [31.57.135.163](https://vuldb.com/ip/31.57.135.163) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
+74 | [31.77.170.107](https://vuldb.com/ip/31.77.170.107) | kvm-10596.hosted-by.qwins.co | [ClickFix](https://vuldb.com/actor/clickfix) | High
+75 | [31.97.186.206](https://vuldb.com/ip/31.97.186.206) | srv1133832.hstgr.cloud | [ClickFix](https://vuldb.com/actor/clickfix) | High
+76 | [31.147.204.35](https://vuldb.com/ip/31.147.204.35) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
+77 | [31.214.157.49](https://vuldb.com/ip/31.214.157.49) | expand.wolfleet.com | [TA571](https://vuldb.com/actor/ta571) | High
+78 | [34.23.45.74](https://vuldb.com/ip/34.23.45.74) | 74.45.23.34.bc.googleusercontent.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
+79 | [34.102.40.229](https://vuldb.com/ip/34.102.40.229) | 229.40.102.34.bc.googleusercontent.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
+80 | [37.27.187.213](https://vuldb.com/ip/37.27.187.213) | static.213.187.27.37.clients.your-server.de | [ClickFix](https://vuldb.com/actor/clickfix) | High
+81 | [38.91.107.72](https://vuldb.com/ip/38.91.107.72) | 72-107-91-38.clients.gthost.com | [ClickFix](https://vuldb.com/actor/clickfix) | High
+82 | [38.134.148.74](https://vuldb.com/ip/38.134.148.74) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
+83 | [38.180.157.197](https://vuldb.com/ip/38.180.157.197) | - | [Kimsuky](https://vuldb.com/actor/kimsuky) | High
+84 | [44.200.11.23](https://vuldb.com/ip/44.200.11.23) | ec2-44-200-11-23.compute-1.amazonaws.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
+85 | [44.203.141.243](https://vuldb.com/ip/44.203.141.243) | ec2-44-203-141-243.compute-1.amazonaws.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
+86 | [44.221.166.160](https://vuldb.com/ip/44.221.166.160) | ec2-44-221-166-160.compute-1.amazonaws.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
+87 | [45.8.93.168](https://vuldb.com/ip/45.8.93.168) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
+88 | [45.39.84.142](https://vuldb.com/ip/45.39.84.142) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
+89 | [45.76.63.6](https://vuldb.com/ip/45.76.63.6) | 45.76.63.6.vultrusercontent.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
+90 | [45.77.154.115](https://vuldb.com/ip/45.77.154.115) | 45.77.154.115.vultrusercontent.com | [ClickFix](https://vuldb.com/actor/clickfix) | Medium
+91 | [45.79.216.201](https://vuldb.com/ip/45.79.216.201) | 45-79-216-201.ip.linodeusercontent.com | [ClickFix](https://vuldb.com/actor/clickfix) | High
+92 | [45.94.47.126](https://vuldb.com/ip/45.94.47.126) | 1001.example.com | [ClickFix](https://vuldb.com/actor/clickfix) | High
+93 | [45.94.47.164](https://vuldb.com/ip/45.94.47.164) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
+94 | [45.118.248.29](https://vuldb.com/ip/45.118.248.29) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
+95 | [45.135.232.33](https://vuldb.com/ip/45.135.232.33) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
+96 | [45.141.86.82](https://vuldb.com/ip/45.141.86.82) | - | [ClickFix](https://vuldb.com/actor/clickfix) | High
+97 | ... | ... | ... | ...
 
-There are 360 more IOC items available. Please use our online service to access the data.
+There are 382 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -137,12 +143,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-22 | Path Traversal | High
-2 | T1059 | CWE-94 | Argument Injection | High
-3 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-4 | T1068 | CWE-266, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
-5 | ... | ... | ... | ...
+2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+3 | T1059 | CWE-94 | Argument Injection | High
+4 | ... | ... | ... | ...
 
-There are 14 more TTP items available. Please use our online service to access the data.
+There are 13 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -151,30 +156,23 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/activation.php` | High
-2 | File | `/add_librarian.php` | High
-3 | File | `/admin.php/addon/index` | High
-4 | File | `/admin/` | Low
-5 | File | `/admin/?page=system_info/contact_info` | High
-6 | File | `/admin/add-artist.php` | High
-7 | File | `/admin/add-category.php` | High
-8 | File | `/admin/add_title.php` | High
-9 | File | `/admin/admin-profile.php` | High
-10 | File | `/admin/ajax.php?action=save_application` | High
-11 | File | `/admin/ajax.php?action=save_recruitment_status` | High
-12 | File | `/admin/candidates_add.php` | High
-13 | File | `/admin/complaint-search.php` | High
-14 | File | `/admin/edit-guard-detail.php` | High
-15 | File | `/admin/edit_class.php` | High
-16 | File | `/admin/edit_department.php` | High
-17 | File | `/admin/forget-password.php` | High
-18 | File | `/admin/group/edit.do` | High
-19 | File | `/admin/index.php` | High
-20 | File | `/admin/login.php` | High
-21 | File | `/admin/overtime_add.php` | High
-22 | File | `/adminlogin.php` | High
-23 | ... | ... | ...
+2 | File | `/admin/?page=system_info/contact_info` | High
+3 | File | `/admin/add-artist.php` | High
+4 | File | `/admin/ajax.php?action=save_recruitment_status` | High
+5 | File | `/admin/edit_class.php` | High
+6 | File | `/admin/edit_department.php` | High
+7 | File | `/admin/group/edit.do` | High
+8 | File | `/admin/login.php` | High
+9 | File | `/admin/overtime_add.php` | High
+10 | File | `/adminlogin.php` | High
+11 | File | `/aim/storage/query.py` | High
+12 | File | `/ajax.php?action=delete_user` | High
+13 | File | `/animalsupdate.php` | High
+14 | File | `/api/articles` | High
+15 | File | `/api/events/in` | High
+16 | ... | ... | ...
 
-There are 188 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 128 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -187,6 +185,7 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://businessinsights.bitdefender.com/how-clickfix-cyberattack-technique-works
 * https://isc.sans.edu/diary/32474
 * https://isc.sans.edu/diary/32566
+* https://isc.sans.edu/forums/diary/Macfinger+ClickFix+campaign/33360/
 * https://labs.jumpsec.com/malware-as-a-smart-contract-part-1-weaponising-bsc-to-target-windows-users-via-wordpress/
 * https://r0ttenbeef.github.io/ClickFix-Malware-Campaign-Analysis/
 * https://rewterz.com/threat-advisory/interlock-ransomware-exploits-clickfix-active-iocs
@@ -414,6 +413,32 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://urlhaus.abuse.ch/url/3888553/
 * https://urlhaus.abuse.ch/url/3888558/
 * https://urlhaus.abuse.ch/url/3888800/
+* https://urlhaus.abuse.ch/url/3890040/
+* https://urlhaus.abuse.ch/url/3891434/
+* https://urlhaus.abuse.ch/url/3893085/
+* https://urlhaus.abuse.ch/url/3898734/
+* https://urlhaus.abuse.ch/url/3906380/
+* https://urlhaus.abuse.ch/url/3913211/
+* https://urlhaus.abuse.ch/url/3918203/
+* https://urlhaus.abuse.ch/url/3923571/
+* https://urlhaus.abuse.ch/url/3924811/
+* https://urlhaus.abuse.ch/url/3926895/
+* https://urlhaus.abuse.ch/url/3928558/
+* https://urlhaus.abuse.ch/url/3928559/
+* https://urlhaus.abuse.ch/url/3949139/
+* https://urlhaus.abuse.ch/url/3949917/
+* https://urlhaus.abuse.ch/url/4041976/
+* https://urlhaus.abuse.ch/url/4046950/
+* https://urlhaus.abuse.ch/url/4047737/
+* https://urlhaus.abuse.ch/url/4050230/
+* https://urlhaus.abuse.ch/url/4058582/
+* https://urlhaus.abuse.ch/url/4059936/
+* https://urlhaus.abuse.ch/url/4064251/
+* https://urlhaus.abuse.ch/url/4065546/
+* https://urlhaus.abuse.ch/url/4067403/
+* https://urlhaus.abuse.ch/url/4067840/
+* https://urlhaus.abuse.ch/url/4069119/
+* https://urlhaus.abuse.ch/url/4070114/
 * https://www.cybereason.com/blog/net-support-rat-wordpress-clickfix
 * https://www.darktrace.com/blog/unpacking-clickfix-darktraces-detection-of-a-prolific-social-engineering-tactic
 * https://www.derp.ca/research/hellsuchecker-clickfix-etherhiding/

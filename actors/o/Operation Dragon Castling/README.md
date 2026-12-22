@@ -1,16 +1,16 @@
 # Operation Dragon Castling - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Operation Dragon Castling](https://vuldb.com/?actor.operation_dragon_castling). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Operation Dragon Castling](https://vuldb.com/actor/operation_dragon_castling). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.operation_dragon_castling](https://vuldb.com/?actor.operation_dragon_castling)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/operation_dragon_castling](https://vuldb.com/actor/operation_dragon_castling)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Operation Dragon Castling:
 
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* [GB](https://vuldb.com/?country.gb)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [GB](https://vuldb.com/country/gb)
 * ...
 
 There are 1 more country items available. Please use our online service to access the data.
@@ -21,9 +21,9 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [23.106.123.196](https://vuldb.com/?ip.23.106.123.196) | - | - | High
-2 | [103.140.187.16](https://vuldb.com/?ip.103.140.187.16) | - | - | High
-3 | [207.148.125.97](https://vuldb.com/?ip.207.148.125.97) | 207.148.125.97.vultrusercontent.com | - | Medium
+1 | [23.106.123.196](https://vuldb.com/ip/23.106.123.196) | - | - | High
+2 | [103.140.187.16](https://vuldb.com/ip/103.140.187.16) | - | - | High
+3 | [207.148.125.97](https://vuldb.com/ip/207.148.125.97) | 207.148.125.97.vultrusercontent.com | - | Medium
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -63,9 +63,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

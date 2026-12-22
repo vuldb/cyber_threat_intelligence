@@ -8,12 +8,12 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Hancitor:
 
-* [US](https://vuldb.com/country/us)
-* [CN](https://vuldb.com/country/cn)
 * [CA](https://vuldb.com/country/ca)
+* [CN](https://vuldb.com/country/cn)
+* [US](https://vuldb.com/country/us)
 * ...
 
-There are 4 more country items available. Please use our online service to access the data.
+There are 2 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -106,8 +106,8 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-22 | Path Traversal | High
-2 | T1059 | CWE-94 | Argument Injection | High
-3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+2 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+3 | T1068 | CWE-269 | Execution with Unnecessary Privileges | High
 4 | ... | ... | ... | ...
 
 There are 9 more TTP items available. Please use our online service to access the data.
@@ -118,19 +118,15 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/admin/bwdates-reports-details.php` | High
-2 | File | `/att_add.php` | Medium
-3 | File | `/cancelbookingpatient.php` | High
-4 | File | `/cgi-bin/cstecgi.cgi` | High
-5 | File | `/cgi-bin/mainfunction.cgi/apmcfgupload` | High
-6 | File | `/cgi-bin/nas_sharing.cgi` | High
-7 | File | `/Digital-Infrastructure-9.6.7/y9-digitalbase-webapp/y9-module-filemanager/risenet-y9boot-webapp-filemanager/src/main/java/net/risesoft/y9public/controller/Y9FileController.java` | High
-8 | File | `/forum/away.php` | High
-9 | File | `/goform/setSysAdm` | High
-10 | File | `/goform/SetVirtualServerCfg` | High
-11 | ... | ... | ...
+1 | File | `/admin/admin-profile.php` | High
+2 | File | `/admin/bwdates-reports-details.php` | High
+3 | File | `/att_add.php` | Medium
+4 | File | `/goform/setSysAdm` | High
+5 | File | `/goform/SetVirtualServerCfg` | High
+6 | File | `/lists/admin/` | High
+7 | ... | ... | ...
 
-There are 80 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 45 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

@@ -9,6 +9,7 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with BiBi-Linux:
 
 * [BG](https://vuldb.com/country/bg)
+* [DE](https://vuldb.com/country/de)
 
 ## IOC - Indicator of Compromise
 
@@ -25,7 +26,8 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-2 | T1592 | CWE-200 | Invocation of Process Using Visible Sensitive Information | High
+2 | T1202 | CWE-77 | Command Shell in Externally Accessible Directory | High
+3 | T1592 | CWE-200 | Invocation of Process Using Visible Sensitive Information | High
 
 ## IOA - Indicator of Attack
 

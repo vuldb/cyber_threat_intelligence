@@ -1,16 +1,16 @@
 # Fox Kitten - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Fox Kitten](https://vuldb.com/?actor.fox_kitten). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Fox Kitten](https://vuldb.com/actor/fox_kitten). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.fox_kitten](https://vuldb.com/?actor.fox_kitten)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/fox_kitten](https://vuldb.com/actor/fox_kitten)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Fox Kitten:
 
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* [ES](https://vuldb.com/?country.es)
+* [US](https://vuldb.com/country/us)
+* [RU](https://vuldb.com/country/ru)
+* [ES](https://vuldb.com/country/es)
 * ...
 
 There are 20 more country items available. Please use our online service to access the data.
@@ -21,10 +21,10 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [13.53.124.246](https://vuldb.com/?ip.13.53.124.246) | ec2-13-53-124-246.eu-north-1.compute.amazonaws.com | - | Medium
-2 | [18.134.0.66](https://vuldb.com/?ip.18.134.0.66) | ec2-18-134-0-66.eu-west-2.compute.amazonaws.com | - | Medium
-3 | [18.221.150.202](https://vuldb.com/?ip.18.221.150.202) | ec2-18-221-150-202.us-east-2.compute.amazonaws.com | - | Medium
-4 | [45.76.65.42](https://vuldb.com/?ip.45.76.65.42) | 45.76.65.42.vultrusercontent.com | - | Medium
+1 | [13.53.124.246](https://vuldb.com/ip/13.53.124.246) | ec2-13-53-124-246.eu-north-1.compute.amazonaws.com | - | Medium
+2 | [18.134.0.66](https://vuldb.com/ip/18.134.0.66) | ec2-18-134-0-66.eu-west-2.compute.amazonaws.com | - | Medium
+3 | [18.221.150.202](https://vuldb.com/ip/18.221.150.202) | ec2-18-221-150-202.us-east-2.compute.amazonaws.com | - | Medium
+4 | [45.76.65.42](https://vuldb.com/ip/45.76.65.42) | 45.76.65.42.vultrusercontent.com | - | Medium
 5 | ... | ... | ... | ...
 
 There are 17 more IOC items available. Please use our online service to access the data.
@@ -78,13 +78,14 @@ ID | Type | Indicator | Confidence
 27 | File | `attachment.do` | High
 28 | File | `auth2-gss.c` | Medium
 29 | File | `backupmgt/getAlias.php` | High
-30 | File | `bitrix/modules/main/tools.php` | High
-31 | File | `board.php` | Medium
-32 | File | `books.php` | Medium
-33 | File | `buy.php` | Low
-34 | ... | ... | ...
+30 | File | `bfd/elf64-x86-64.c` | High
+31 | File | `bitrix/modules/main/tools.php` | High
+32 | File | `board.php` | Medium
+33 | File | `books.php` | Medium
+34 | File | `buy.php` | Low
+35 | ... | ... | ...
 
-There are 295 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 303 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -97,9 +98,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

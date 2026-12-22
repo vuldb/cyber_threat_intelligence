@@ -12,21 +12,27 @@ ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
 1 | [45.93.20.55](https://vuldb.com/ip/45.93.20.55) | - | - | High
 2 | [45.93.20.151](https://vuldb.com/ip/45.93.20.151) | - | - | High
-3 | [196.251.107.130](https://vuldb.com/ip/196.251.107.130) | - | - | High
+3 | [62.60.226.232](https://vuldb.com/ip/62.60.226.232) | - | - | High
+4 | ... | ... | ... | ...
+
+There are 5 more IOC items available. Please use our online service to access the data.
 
 ## References
 
 The following list contains _external sources_ which discuss the actor and the associated activities:
 
+* https://bazaar.abuse.ch/sample/33de9369b22112432f68aa7268ca06328aa0ce7425dc9fafc3bb90429058dc2d/
+* https://bazaar.abuse.ch/sample/87d2052c1a961cf20137e158b32965ace9f1d85c3bd9744624ec0bd9346aed1b/
 * https://bazaar.abuse.ch/sample/a10e2a453eaf617ffed2ec5a5f33248a56bf81426a04a199fa468083ab5f5e34/
 * https://bazaar.abuse.ch/sample/f690fc36d2e6c795b0310cb9af23c0283a8c1ab39322ea8bb6e4f69290c2f14a/
+* https://threatfox.abuse.ch
 * https://urlhaus.abuse.ch/url/3765316/
 
 ## Literature
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License

@@ -41,11 +41,11 @@ ID | Type | Indicator | Confidence
 1 | File | `/about.php` | Medium
 2 | File | `/admin/bookList?page=1&limit=10` | High
 3 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=1` | High
-4 | File | `/cgi-bin/cstecgi.cgi` | High
-5 | File | `/goform/formSetLog` | High
+4 | File | `/application/controllers/Marks.php` | High
+5 | File | `/cgi-bin/cstecgi.cgi` | High
 6 | ... | ... | ...
 
-There are 36 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 43 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

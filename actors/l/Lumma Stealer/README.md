@@ -1,25 +1,26 @@
 # Lumma Stealer - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Lumma Stealer](https://vuldb.com/?actor.lumma_stealer). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Lumma Stealer](https://vuldb.com/actor/lumma_stealer). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.lumma_stealer](https://vuldb.com/?actor.lumma_stealer)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/lumma_stealer](https://vuldb.com/actor/lumma_stealer)
 
 ## Campaigns
 
 The following _campaigns_ are known and can be associated with Lumma Stealer:
 
 * Fake Telegram Premium
+* SectopRAT
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Lumma Stealer:
 
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* [CN](https://vuldb.com/?country.cn)
+* [US](https://vuldb.com/country/us)
+* [RU](https://vuldb.com/country/ru)
+* [NL](https://vuldb.com/country/nl)
 * ...
 
-There are 12 more country items available. Please use our online service to access the data.
+There are 10 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -27,44 +28,48 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.42.92.179](https://vuldb.com/?ip.5.42.92.179) | hosted-by.yeezyhost.net | - | High
-2 | [5.75.212.196](https://vuldb.com/?ip.5.75.212.196) | downtowninbusiness.com | - | High
-3 | [5.161.155.121](https://vuldb.com/?ip.5.161.155.121) | static.121.155.161.5.clients.your-server.de | - | High
-4 | [5.187.7.144](https://vuldb.com/?ip.5.187.7.144) | 239476.fornex.cloud | - | High
-5 | [5.252.118.50](https://vuldb.com/?ip.5.252.118.50) | cageyhouses.aeza.network | - | High
-6 | [5.253.59.210](https://vuldb.com/?ip.5.253.59.210) | 47149.ip-ptr.tech | - | High
-7 | [23.254.225.133](https://vuldb.com/?ip.23.254.225.133) | hwsrv-1067631.hostwindsdns.com | - | High
-8 | [31.41.244.9](https://vuldb.com/?ip.31.41.244.9) | - | - | High
-9 | [31.41.244.10](https://vuldb.com/?ip.31.41.244.10) | - | - | High
-10 | [31.41.244.11](https://vuldb.com/?ip.31.41.244.11) | - | - | High
-11 | [31.41.244.12](https://vuldb.com/?ip.31.41.244.12) | - | - | High
-12 | [31.220.109.219](https://vuldb.com/?ip.31.220.109.219) | srv637656.hstgr.cloud | - | High
-13 | [34.229.166.50](https://vuldb.com/?ip.34.229.166.50) | ec2-34-229-166-50.compute-1.amazonaws.com | - | Medium
-14 | [37.143.15.50](https://vuldb.com/?ip.37.143.15.50) | hosted-by.ihc.ru | - | High
-15 | [38.180.147.18](https://vuldb.com/?ip.38.180.147.18) | - | - | High
-16 | [40.91.108.115](https://vuldb.com/?ip.40.91.108.115) | - | - | High
-17 | [45.8.146.130](https://vuldb.com/?ip.45.8.146.130) | vm1266137.stark-industries.solutions | - | High
-18 | [45.8.146.213](https://vuldb.com/?ip.45.8.146.213) | vm1266137.stark-industries.solutions | - | High
-19 | [45.8.146.227](https://vuldb.com/?ip.45.8.146.227) | vm1266137.stark-industries.solutions | - | High
-20 | [45.15.25.190](https://vuldb.com/?ip.45.15.25.190) | - | - | High
-21 | [45.61.157.226](https://vuldb.com/?ip.45.61.157.226) | 226.157.61.45.static.cloudzy.com | - | High
-22 | [45.134.26.149](https://vuldb.com/?ip.45.134.26.149) | - | - | High
-23 | [45.159.189.41](https://vuldb.com/?ip.45.159.189.41) | edgewayfunds.com | - | High
-24 | [46.30.213.102](https://vuldb.com/?ip.46.30.213.102) | webcluster2.webpod13-cph3.one.com | - | High
-25 | [46.202.155.128](https://vuldb.com/?ip.46.202.155.128) | srv663770.hstgr.cloud | - | High
-26 | [47.236.31.67](https://vuldb.com/?ip.47.236.31.67) | - | - | High
-27 | [47.250.189.199](https://vuldb.com/?ip.47.250.189.199) | - | - | High
-28 | [64.227.2.250](https://vuldb.com/?ip.64.227.2.250) | routemate.us | - | High
-29 | [65.38.120.31](https://vuldb.com/?ip.65.38.120.31) | - | - | High
-30 | [75.15.140.9](https://vuldb.com/?ip.75.15.140.9) | 75-15-140-9.lightspeed.rcsntx.sbcglobal.net | - | High
-31 | [76.76.21.164](https://vuldb.com/?ip.76.76.21.164) | - | - | High
-32 | [77.73.134.68](https://vuldb.com/?ip.77.73.134.68) | - | - | High
-33 | [77.91.124.14](https://vuldb.com/?ip.77.91.124.14) | - | - | High
-34 | [78.46.190.160](https://vuldb.com/?ip.78.46.190.160) | static.160.190.46.78.clients.your-server.de | - | High
-35 | [79.133.46.59](https://vuldb.com/?ip.79.133.46.59) | - | - | High
-36 | ... | ... | ... | ...
+1 | [5.42.92.179](https://vuldb.com/ip/5.42.92.179) | hosted-by.yeezyhost.net | - | High
+2 | [5.75.212.196](https://vuldb.com/ip/5.75.212.196) | downtowninbusiness.com | - | High
+3 | [5.161.155.121](https://vuldb.com/ip/5.161.155.121) | static.121.155.161.5.clients.your-server.de | - | High
+4 | [5.181.181.26](https://vuldb.com/ip/5.181.181.26) | - | - | High
+5 | [5.187.7.144](https://vuldb.com/ip/5.187.7.144) | 239476.fornex.cloud | - | High
+6 | [5.252.118.50](https://vuldb.com/ip/5.252.118.50) | cageyhouses.aeza.network | - | High
+7 | [5.253.59.210](https://vuldb.com/ip/5.253.59.210) | 47149.ip-ptr.tech | - | High
+8 | [23.254.225.133](https://vuldb.com/ip/23.254.225.133) | hwsrv-1067631.hostwindsdns.com | - | High
+9 | [31.41.244.9](https://vuldb.com/ip/31.41.244.9) | - | - | High
+10 | [31.41.244.10](https://vuldb.com/ip/31.41.244.10) | - | - | High
+11 | [31.41.244.11](https://vuldb.com/ip/31.41.244.11) | - | - | High
+12 | [31.41.244.12](https://vuldb.com/ip/31.41.244.12) | - | - | High
+13 | [31.220.109.219](https://vuldb.com/ip/31.220.109.219) | srv637656.hstgr.cloud | - | High
+14 | [34.229.166.50](https://vuldb.com/ip/34.229.166.50) | ec2-34-229-166-50.compute-1.amazonaws.com | - | Medium
+15 | [37.143.15.50](https://vuldb.com/ip/37.143.15.50) | hosted-by.ihc.ru | - | High
+16 | [38.180.147.18](https://vuldb.com/ip/38.180.147.18) | - | - | High
+17 | [40.91.108.115](https://vuldb.com/ip/40.91.108.115) | - | - | High
+18 | [45.8.146.130](https://vuldb.com/ip/45.8.146.130) | vm1266137.stark-industries.solutions | - | High
+19 | [45.8.146.213](https://vuldb.com/ip/45.8.146.213) | vm1266137.stark-industries.solutions | - | High
+20 | [45.8.146.227](https://vuldb.com/ip/45.8.146.227) | vm1266137.stark-industries.solutions | - | High
+21 | [45.15.25.190](https://vuldb.com/ip/45.15.25.190) | - | - | High
+22 | [45.61.157.226](https://vuldb.com/ip/45.61.157.226) | 226.157.61.45.static.cloudzy.com | - | High
+23 | [45.134.26.149](https://vuldb.com/ip/45.134.26.149) | - | - | High
+24 | [45.159.189.41](https://vuldb.com/ip/45.159.189.41) | edgewayfunds.com | - | High
+25 | [46.30.213.102](https://vuldb.com/ip/46.30.213.102) | webcluster2.webpod13-cph3.one.com | - | High
+26 | [46.202.155.128](https://vuldb.com/ip/46.202.155.128) | srv663770.hstgr.cloud | - | High
+27 | [47.236.31.67](https://vuldb.com/ip/47.236.31.67) | - | - | High
+28 | [47.250.189.199](https://vuldb.com/ip/47.250.189.199) | - | - | High
+29 | [64.227.2.250](https://vuldb.com/ip/64.227.2.250) | routemate.us | - | High
+30 | [65.38.120.31](https://vuldb.com/ip/65.38.120.31) | - | - | High
+31 | [75.15.140.9](https://vuldb.com/ip/75.15.140.9) | 75-15-140-9.lightspeed.rcsntx.sbcglobal.net | - | High
+32 | [76.76.21.164](https://vuldb.com/ip/76.76.21.164) | - | - | High
+33 | [77.73.134.68](https://vuldb.com/ip/77.73.134.68) | - | - | High
+34 | [77.91.124.14](https://vuldb.com/ip/77.91.124.14) | - | - | High
+35 | [78.46.190.160](https://vuldb.com/ip/78.46.190.160) | static.160.190.46.78.clients.your-server.de | - | High
+36 | [79.124.59.142](https://vuldb.com/ip/79.124.59.142) | wor142.email.worldntech.com | - | High
+37 | [79.133.46.59](https://vuldb.com/ip/79.133.46.59) | - | - | High
+38 | [79.137.203.190](https://vuldb.com/ip/79.137.203.190) | astonishing-bike.aeza.network | - | High
+39 | [80.64.18.161](https://vuldb.com/ip/80.64.18.161) | - | - | High
+40 | ... | ... | ... | ...
 
-There are 142 more IOC items available. Please use our online service to access the data.
+There are 154 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -72,13 +77,13 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-37 | Path Traversal | High
+1 | T1006 | CWE-22 | Path Traversal | High
 2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 4 | T1059 | CWE-94 | Argument Injection | High
 5 | ... | ... | ... | ...
 
-There are 18 more TTP items available. Please use our online service to access the data.
+There are 15 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -97,25 +102,9 @@ ID | Type | Indicator | Confidence
 9 | File | `/admin/voters_delete.php` | High
 10 | File | `/ajax.php?action=delete_member` | High
 11 | File | `/ajax.php?action=save_deductions` | High
-12 | File | `/api/wizard/getDualbandSync` | High
-13 | File | `/boafrm/formReflashClientTbl` | High
-14 | File | `/boafrm/formTracerouteDiagnosticRun` | High
-15 | File | `/cancelar-enturmacao-em-lote/` | High
-16 | File | `/cgi-bin/cstecgi.cgi` | High
-17 | File | `/cgi-bin/hd_config.cgi` | High
-18 | File | `/cgi-bin/nas_sharing.cgi` | High
-19 | File | `/config/pw_changeusers.html` | High
-20 | File | `/diario-de-observacoes/` | High
-21 | File | `/dm/dispatch/user/add` | High
-22 | File | `/edit-computer-detail.php` | High
-23 | File | `/edit_student.php` | High
-24 | File | `/expedit.php` | Medium
-25 | File | `/export` | Low
-26 | File | `/film-rating.php` | High
-27 | File | `/goform/RP_setBasicAuto` | High
-28 | ... | ... | ...
+12 | ... | ... | ...
 
-There are 238 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 90 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -136,8 +125,14 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://app.any.run/tasks/b80c5c12-9c12-414d-be8e-818ffdab1e74
 * https://app.any.run/tasks/c3ffd5b5-9460-4f49-a252-948394f7ae39
 * https://bazaar.abuse.ch/sample/22ee40c14dcd7013d54483f24ac213921b6b7c36536c26c1115a364e10007635/
+* https://bazaar.abuse.ch/sample/45ccb6f0b57114939322e4f0a7d9ccbb800f8715f217e64011483ccc9d44b90a/
+* https://bazaar.abuse.ch/sample/315e1aa6b6aae26f189bddc5ba32baab8509c9d204d282c3f1b49d284b225aa7/
 * https://bazaar.abuse.ch/sample/526edfcea1fbe7f32cd32fb4821d11fcbc5ff07ed80156bbea4791b6b33d3a65/
+* https://bazaar.abuse.ch/sample/4719eede5ebc81fd2e3d4b7376501e688e48b286111fa0705de1819eaeaf551c/
 * https://bazaar.abuse.ch/sample/df0442cb22d02ff079e06ffaf287eebe2fbefe5744ebe428e4436589facca3fe/
+* https://circleid.com/posts/dns-deep-dive-lummastealer-castleloader-larger-threat
+* https://hunt.io/blog/russian-malicious-infrastructure-c2-servers-mapped
+* https://isc.sans.edu/forums/diary/Lumma+Stealer+infection+with+Sectop+RAT+ArechClient2/32904/
 * https://search.censys.io/hosts/5.42.92.179
 * https://search.censys.io/hosts/5.252.118.50
 * https://search.censys.io/hosts/84.32.185.206
@@ -153,6 +148,7 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://search.censys.io/hosts/195.82.146.191
 * https://search.censys.io/hosts/195.82.147.187
 * https://search.censys.io/hosts/195.211.97.9
+* https://thehackernews.com/2026/03/investigating-new-click-fix-variant.html
 * https://threatfox.abuse.ch
 * https://tip.neiki.dev/file/d68fc909007ff005a9c41863f65641f288c3792fe2c3ba039299495911fd781e
 * https://tracker.viriback.com/index.php?q=45.8.146.130
@@ -163,6 +159,7 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://tracker.viriback.com/index.php?q=94.142.138.26
 * https://tracker.viriback.com/index.php?q=185.99.133.246
 * https://tria.ge/250910-txsvpa1wg1
+* https://tria.ge/260429-lgwyead16q/behavioral1
 * https://twitter.com/Ishusoka/status/1649716132822089728
 * https://twitter.com/sekoia_io/status/1572889505497223169
 * https://urlhaus.abuse.ch/url/3318251/
@@ -184,9 +181,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

@@ -1,8 +1,8 @@
 # TeamTNT - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [TeamTNT](https://vuldb.com/?actor.teamtnt). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [TeamTNT](https://vuldb.com/actor/teamtnt). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.teamtnt](https://vuldb.com/?actor.teamtnt)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/teamtnt](https://vuldb.com/actor/teamtnt)
 
 ## Campaigns
 
@@ -19,12 +19,12 @@ There are 1 more campaign items available. Please use our online service to acce
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with TeamTNT:
 
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* [PT](https://vuldb.com/?country.pt)
+* [US](https://vuldb.com/country/us)
+* [RU](https://vuldb.com/country/ru)
+* [PT](https://vuldb.com/country/pt)
 * ...
 
-There are 14 more country items available. Please use our online service to access the data.
+There are 17 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -32,16 +32,16 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [3.125.10.23](https://vuldb.com/?ip.3.125.10.23) | ec2-3-125-10-23.eu-central-1.compute.amazonaws.com | Amazon Web Services | Medium
-2 | [13.245.9.147](https://vuldb.com/?ip.13.245.9.147) | ec2-13-245-9-147.af-south-1.compute.amazonaws.com | Hildegard | Medium
-3 | [15.236.100.141](https://vuldb.com/?ip.15.236.100.141) | ec2-15-236-100-141.eu-west-3.compute.amazonaws.com | Amazon Web Services | Medium
-4 | [39.100.33.209](https://vuldb.com/?ip.39.100.33.209) | - | - | High
-5 | [45.9.148.35](https://vuldb.com/?ip.45.9.148.35) | - | - | High
-6 | [45.9.148.37](https://vuldb.com/?ip.45.9.148.37) | - | - | High
-7 | [45.9.148.108](https://vuldb.com/?ip.45.9.148.108) | mx1.dendrite.network | Hildegard | High
-8 | [45.9.148.182](https://vuldb.com/?ip.45.9.148.182) | - | Cryptomining | High
-9 | [45.9.148.193](https://vuldb.com/?ip.45.9.148.193) | - | - | High
-10 | [45.9.148.202](https://vuldb.com/?ip.45.9.148.202) | - | - | High
+1 | [3.125.10.23](https://vuldb.com/ip/3.125.10.23) | ec2-3-125-10-23.eu-central-1.compute.amazonaws.com | Amazon Web Services | Medium
+2 | [13.245.9.147](https://vuldb.com/ip/13.245.9.147) | ec2-13-245-9-147.af-south-1.compute.amazonaws.com | Hildegard | Medium
+3 | [15.236.100.141](https://vuldb.com/ip/15.236.100.141) | ec2-15-236-100-141.eu-west-3.compute.amazonaws.com | Amazon Web Services | Medium
+4 | [39.100.33.209](https://vuldb.com/ip/39.100.33.209) | - | - | High
+5 | [45.9.148.35](https://vuldb.com/ip/45.9.148.35) | - | - | High
+6 | [45.9.148.37](https://vuldb.com/ip/45.9.148.37) | - | - | High
+7 | [45.9.148.108](https://vuldb.com/ip/45.9.148.108) | mx1.dendrite.network | Hildegard | High
+8 | [45.9.148.182](https://vuldb.com/ip/45.9.148.182) | - | Cryptomining | High
+9 | [45.9.148.193](https://vuldb.com/ip/45.9.148.193) | - | - | High
+10 | [45.9.148.202](https://vuldb.com/ip/45.9.148.202) | - | - | High
 11 | ... | ... | ... | ...
 
 There are 40 more IOC items available. Please use our online service to access the data.
@@ -98,23 +98,24 @@ ID | Type | Indicator | Confidence
 29 | File | `/app/sys1.php` | High
 30 | File | `/backend/admin/his_admin_register_patient.php` | High
 31 | File | `/bin/ate` | Medium
-32 | File | `/boafrm/formWdsEncrypt` | High
-33 | File | `/branch.php` | Medium
-34 | File | `/building/backmgr/urlpage/mobileurl/configfile/jx2_config.ini` | High
-35 | File | `/cas/logout` | Medium
-36 | File | `/catalog/all-products` | High
-37 | File | `/cgi-bin/adm.cgi` | High
-38 | File | `/cgi-bin/mesh.cgi?page=upgrade` | High
-39 | File | `/cgi-bin/nas_sharing.cgi` | High
-40 | File | `/cgi-bin/nightled.cgi` | High
-41 | File | `/cgi-bin/touchlist_sync.cgi` | High
-42 | File | `/cgi-bin/vitogate.cgi` | High
-43 | File | `/change_password_process` | High
-44 | File | `/churchcrm/v2/family/not-found` | High
-45 | File | `/classes/Login.php` | High
-46 | ... | ... | ...
+32 | File | `/bin/main` | Medium
+33 | File | `/boafrm/formWdsEncrypt` | High
+34 | File | `/branch.php` | Medium
+35 | File | `/building/backmgr/urlpage/mobileurl/configfile/jx2_config.ini` | High
+36 | File | `/cas/logout` | Medium
+37 | File | `/catalog/all-products` | High
+38 | File | `/cgi-bin/adm.cgi` | High
+39 | File | `/cgi-bin/mesh.cgi?page=upgrade` | High
+40 | File | `/cgi-bin/nas_sharing.cgi` | High
+41 | File | `/cgi-bin/nightled.cgi` | High
+42 | File | `/cgi-bin/touchlist_sync.cgi` | High
+43 | File | `/cgi-bin/vitogate.cgi` | High
+44 | File | `/change_password_process` | High
+45 | File | `/churchcrm/v2/family/not-found` | High
+46 | File | `/classes/Login.php` | High
+47 | ... | ... | ...
 
-There are 401 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 410 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -132,9 +133,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

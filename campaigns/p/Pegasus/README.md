@@ -131,7 +131,7 @@ ID | Type | Indicator | Confidence
 62 | File | `/boafrm/formFilter` | High
 63 | ... | ... | ...
 
-There are 551 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 552 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

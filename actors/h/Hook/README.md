@@ -1,19 +1,15 @@
 # Hook - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Hook](https://vuldb.com/?actor.hook). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Hook](https://vuldb.com/actor/hook). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.hook](https://vuldb.com/?actor.hook)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/hook](https://vuldb.com/actor/hook)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Hook:
 
-* [VN](https://vuldb.com/?country.vn)
-* [DE](https://vuldb.com/?country.de)
-* [US](https://vuldb.com/?country.us)
-* ...
-
-There are 5 more country items available. Please use our online service to access the data.
+* [SH](https://vuldb.com/country/sh)
+* [AL](https://vuldb.com/country/al)
 
 ## IOC - Indicator of Compromise
 
@@ -21,373 +17,378 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [2.57.149.227](https://vuldb.com/?ip.2.57.149.227) | - | - | High
-2 | [2.58.56.13](https://vuldb.com/?ip.2.58.56.13) | 2.58.56.13.powered.by.rdp.sh | - | High
-3 | [2.58.56.77](https://vuldb.com/?ip.2.58.56.77) | 2.58.56.77.powered.by.rdp.sh | - | High
-4 | [2.58.56.99](https://vuldb.com/?ip.2.58.56.99) | 2.58.56.99.powered.by.rdp.sh | - | High
-5 | [2.58.56.150](https://vuldb.com/?ip.2.58.56.150) | 2.58.56.150.powered.by.rdp.sh | - | High
-6 | [2.58.56.217](https://vuldb.com/?ip.2.58.56.217) | 2.58.56.217.powered.by.rdp.sh | - | High
-7 | [2.58.56.246](https://vuldb.com/?ip.2.58.56.246) | 2.58.56.246.powered.by.rdp.sh | - | High
-8 | [2.59.117.173](https://vuldb.com/?ip.2.59.117.173) | louh.slavier.com | - | High
-9 | [2.59.119.102](https://vuldb.com/?ip.2.59.119.102) | asp.keyshape.net | - | High
-10 | [3.0.27.202](https://vuldb.com/?ip.3.0.27.202) | ec2-3-0-27-202.ap-southeast-1.compute.amazonaws.com | - | Medium
-11 | [3.0.125.83](https://vuldb.com/?ip.3.0.125.83) | ec2-3-0-125-83.ap-southeast-1.compute.amazonaws.com | - | Medium
-12 | [3.1.206.216](https://vuldb.com/?ip.3.1.206.216) | ec2-3-1-206-216.ap-southeast-1.compute.amazonaws.com | - | Medium
-13 | [3.1.228.240](https://vuldb.com/?ip.3.1.228.240) | ec2-3-1-228-240.ap-southeast-1.compute.amazonaws.com | - | Medium
-14 | [3.15.150.119](https://vuldb.com/?ip.3.15.150.119) | ec2-3-15-150-119.us-east-2.compute.amazonaws.com | - | Medium
-15 | [3.72.85.14](https://vuldb.com/?ip.3.72.85.14) | ec2-3-72-85-14.eu-central-1.compute.amazonaws.com | - | Medium
-16 | [3.76.253.201](https://vuldb.com/?ip.3.76.253.201) | ec2-3-76-253-201.eu-central-1.compute.amazonaws.com | - | Medium
-17 | [3.79.194.172](https://vuldb.com/?ip.3.79.194.172) | ec2-3-79-194-172.eu-central-1.compute.amazonaws.com | - | Medium
-18 | [3.80.41.78](https://vuldb.com/?ip.3.80.41.78) | ec2-3-80-41-78.compute-1.amazonaws.com | - | Medium
-19 | [3.91.190.163](https://vuldb.com/?ip.3.91.190.163) | ec2-3-91-190-163.compute-1.amazonaws.com | - | Medium
-20 | [3.94.113.223](https://vuldb.com/?ip.3.94.113.223) | ec2-3-94-113-223.compute-1.amazonaws.com | - | Medium
-21 | [3.144.2.162](https://vuldb.com/?ip.3.144.2.162) | ec2-3-144-2-162.us-east-2.compute.amazonaws.com | - | Medium
-22 | [4.196.180.3](https://vuldb.com/?ip.4.196.180.3) | - | - | High
-23 | [4.197.75.190](https://vuldb.com/?ip.4.197.75.190) | - | - | High
-24 | [4.210.154.233](https://vuldb.com/?ip.4.210.154.233) | - | - | High
-25 | [4.231.236.138](https://vuldb.com/?ip.4.231.236.138) | - | - | High
-26 | [4.233.147.41](https://vuldb.com/?ip.4.233.147.41) | - | - | High
-27 | [4.233.217.146](https://vuldb.com/?ip.4.233.217.146) | - | - | High
-28 | [4.234.97.238](https://vuldb.com/?ip.4.234.97.238) | - | - | High
-29 | [4.236.181.235](https://vuldb.com/?ip.4.236.181.235) | - | - | High
-30 | [5.8.19.5](https://vuldb.com/?ip.5.8.19.5) | vm14135.hyper.hosting | - | High
-31 | [5.8.41.35](https://vuldb.com/?ip.5.8.41.35) | floresbastian010.example.com | - | High
-32 | [5.35.99.214](https://vuldb.com/?ip.5.35.99.214) | vasvasniks1.fvds.ru | - | High
-33 | [5.42.67.88](https://vuldb.com/?ip.5.42.67.88) | - | - | High
-34 | [5.42.67.89](https://vuldb.com/?ip.5.42.67.89) | - | - | High
-35 | [5.42.92.29](https://vuldb.com/?ip.5.42.92.29) | - | - | High
-36 | [5.42.92.85](https://vuldb.com/?ip.5.42.92.85) | hosted-by.yeezyhost.net | - | High
-37 | [5.42.92.156](https://vuldb.com/?ip.5.42.92.156) | hosted.by.yeezyhost.net | - | High
-38 | [5.42.92.164](https://vuldb.com/?ip.5.42.92.164) | benderrdp.ru | - | High
-39 | [5.42.92.177](https://vuldb.com/?ip.5.42.92.177) | hosted-by.yeezyhost.net | - | High
-40 | [5.42.92.214](https://vuldb.com/?ip.5.42.92.214) | hosted-by.yeezyhost.net | - | High
-41 | [5.42.199.22](https://vuldb.com/?ip.5.42.199.22) | - | - | High
-42 | [5.45.67.18](https://vuldb.com/?ip.5.45.67.18) | - | - | High
-43 | [5.83.152.9](https://vuldb.com/?ip.5.83.152.9) | 5-83-152-9.rltx.net | - | High
-44 | [5.83.218.191](https://vuldb.com/?ip.5.83.218.191) | - | - | High
-45 | [5.101.84.108](https://vuldb.com/?ip.5.101.84.108) | vm20365.hyper.hosting | - | High
-46 | [5.129.251.54](https://vuldb.com/?ip.5.129.251.54) | - | - | High
-47 | [5.178.111.176](https://vuldb.com/?ip.5.178.111.176) | bursa-network.dehost.com.tr | - | High
-48 | [5.180.81.66](https://vuldb.com/?ip.5.180.81.66) | ytbulten.web.tr | - | High
-49 | [5.180.151.9](https://vuldb.com/?ip.5.180.151.9) | vmi2695271.contaboserver.net | - | High
-50 | [5.182.86.34](https://vuldb.com/?ip.5.182.86.34) | ubiquitous-mine.aeza.network | - | High
-51 | [5.182.86.93](https://vuldb.com/?ip.5.182.86.93) | urbane-doll.aeza.network | - | High
-52 | [5.182.86.157](https://vuldb.com/?ip.5.182.86.157) | harmonious-care.aeza.network | - | High
-53 | [5.189.132.250](https://vuldb.com/?ip.5.189.132.250) | vmi1583697.contaboserver.net | - | High
-54 | [5.199.166.68](https://vuldb.com/?ip.5.199.166.68) | - | - | High
-55 | [5.230.155.117](https://vuldb.com/?ip.5.230.155.117) | vps6873c28b06f00329895158.noezserver.de | - | High
-56 | [5.252.153.32](https://vuldb.com/?ip.5.252.153.32) | hosted-by.benderrdp.ru | - | High
-57 | [5.252.153.139](https://vuldb.com/?ip.5.252.153.139) | hosted-by.yeezyhost.net | - | High
-58 | [5.252.155.84](https://vuldb.com/?ip.5.252.155.84) | - | - | High
-59 | [8.215.19.219](https://vuldb.com/?ip.8.215.19.219) | - | - | High
-60 | [8.222.253.218](https://vuldb.com/?ip.8.222.253.218) | - | - | High
-61 | [11.254.76.144](https://vuldb.com/?ip.11.254.76.144) | - | - | High
-62 | [13.40.48.138](https://vuldb.com/?ip.13.40.48.138) | ec2-13-40-48-138.eu-west-2.compute.amazonaws.com | - | Medium
-63 | [13.53.125.231](https://vuldb.com/?ip.13.53.125.231) | ec2-13-53-125-231.eu-north-1.compute.amazonaws.com | - | Medium
-64 | [13.60.67.41](https://vuldb.com/?ip.13.60.67.41) | ec2-13-60-67-41.eu-north-1.compute.amazonaws.com | - | Medium
-65 | [13.60.214.163](https://vuldb.com/?ip.13.60.214.163) | ec2-13-60-214-163.eu-north-1.compute.amazonaws.com | - | Medium
-66 | [13.71.109.202](https://vuldb.com/?ip.13.71.109.202) | - | - | High
-67 | [13.71.115.243](https://vuldb.com/?ip.13.71.115.243) | - | - | High
-68 | [13.79.34.148](https://vuldb.com/?ip.13.79.34.148) | - | - | High
-69 | [13.91.109.227](https://vuldb.com/?ip.13.91.109.227) | - | - | High
-70 | [13.212.79.65](https://vuldb.com/?ip.13.212.79.65) | ec2-13-212-79-65.ap-southeast-1.compute.amazonaws.com | - | Medium
-71 | [13.213.38.230](https://vuldb.com/?ip.13.213.38.230) | ec2-13-213-38-230.ap-southeast-1.compute.amazonaws.com | - | Medium
-72 | [13.213.149.14](https://vuldb.com/?ip.13.213.149.14) | ec2-13-213-149-14.ap-southeast-1.compute.amazonaws.com | - | Medium
-73 | [13.213.182.135](https://vuldb.com/?ip.13.213.182.135) | ec2-13-213-182-135.ap-southeast-1.compute.amazonaws.com | - | Medium
-74 | [13.215.161.69](https://vuldb.com/?ip.13.215.161.69) | ec2-13-215-161-69.ap-southeast-1.compute.amazonaws.com | - | Medium
-75 | [13.229.27.66](https://vuldb.com/?ip.13.229.27.66) | ec2-13-229-27-66.ap-southeast-1.compute.amazonaws.com | - | Medium
-76 | [13.236.179.186](https://vuldb.com/?ip.13.236.179.186) | ec2-13-236-179-186.ap-southeast-2.compute.amazonaws.com | - | Medium
-77 | [13.250.199.140](https://vuldb.com/?ip.13.250.199.140) | ec2-13-250-199-140.ap-southeast-1.compute.amazonaws.com | - | Medium
-78 | [13.251.67.48](https://vuldb.com/?ip.13.251.67.48) | ec2-13-251-67-48.ap-southeast-1.compute.amazonaws.com | - | Medium
-79 | [13.251.180.166](https://vuldb.com/?ip.13.251.180.166) | ec2-13-251-180-166.ap-southeast-1.compute.amazonaws.com | - | Medium
-80 | [13.251.254.197](https://vuldb.com/?ip.13.251.254.197) | ec2-13-251-254-197.ap-southeast-1.compute.amazonaws.com | - | Medium
-81 | [14.239.3.253](https://vuldb.com/?ip.14.239.3.253) | static.vnpt.vn | - | High
-82 | [15.235.140.12](https://vuldb.com/?ip.15.235.140.12) | vps-a40c3ee2.vps.ovh.ca | - | High
-83 | [16.16.193.34](https://vuldb.com/?ip.16.16.193.34) | ec2-16-16-193-34.eu-north-1.compute.amazonaws.com | - | Medium
-84 | [18.134.206.231](https://vuldb.com/?ip.18.134.206.231) | ec2-18-134-206-231.eu-west-2.compute.amazonaws.com | - | Medium
-85 | [18.136.39.188](https://vuldb.com/?ip.18.136.39.188) | ec2-18-136-39-188.ap-southeast-1.compute.amazonaws.com | - | Medium
-86 | [18.136.73.1](https://vuldb.com/?ip.18.136.73.1) | ec2-18-136-73-1.ap-southeast-1.compute.amazonaws.com | - | Medium
-87 | [18.136.180.254](https://vuldb.com/?ip.18.136.180.254) | ec2-18-136-180-254.ap-southeast-1.compute.amazonaws.com | - | Medium
-88 | [18.138.195.208](https://vuldb.com/?ip.18.138.195.208) | ec2-18-138-195-208.ap-southeast-1.compute.amazonaws.com | - | Medium
-89 | [18.139.236.62](https://vuldb.com/?ip.18.139.236.62) | ec2-18-139-236-62.ap-southeast-1.compute.amazonaws.com | - | Medium
-90 | [18.141.3.52](https://vuldb.com/?ip.18.141.3.52) | ec2-18-141-3-52.ap-southeast-1.compute.amazonaws.com | - | Medium
-91 | [18.141.22.174](https://vuldb.com/?ip.18.141.22.174) | ec2-18-141-22-174.ap-southeast-1.compute.amazonaws.com | - | Medium
-92 | [18.141.202.110](https://vuldb.com/?ip.18.141.202.110) | ec2-18-141-202-110.ap-southeast-1.compute.amazonaws.com | - | Medium
-93 | [18.141.244.123](https://vuldb.com/?ip.18.141.244.123) | ec2-18-141-244-123.ap-southeast-1.compute.amazonaws.com | - | Medium
-94 | [18.142.44.78](https://vuldb.com/?ip.18.142.44.78) | ec2-18-142-44-78.ap-southeast-1.compute.amazonaws.com | - | Medium
-95 | [18.142.232.246](https://vuldb.com/?ip.18.142.232.246) | ec2-18-142-232-246.ap-southeast-1.compute.amazonaws.com | - | Medium
-96 | [18.143.214.68](https://vuldb.com/?ip.18.143.214.68) | ec2-18-143-214-68.ap-southeast-1.compute.amazonaws.com | - | Medium
-97 | [18.170.59.177](https://vuldb.com/?ip.18.170.59.177) | ec2-18-170-59-177.eu-west-2.compute.amazonaws.com | - | Medium
-98 | [20.0.100.134](https://vuldb.com/?ip.20.0.100.134) | - | - | High
-99 | [20.3.243.37](https://vuldb.com/?ip.20.3.243.37) | - | - | High
-100 | [20.6.81.237](https://vuldb.com/?ip.20.6.81.237) | - | - | High
-101 | [20.11.200.213](https://vuldb.com/?ip.20.11.200.213) | - | - | High
-102 | [20.39.184.218](https://vuldb.com/?ip.20.39.184.218) | - | - | High
-103 | [20.55.63.136](https://vuldb.com/?ip.20.55.63.136) | - | - | High
-104 | [20.55.110.193](https://vuldb.com/?ip.20.55.110.193) | - | - | High
-105 | [20.55.233.193](https://vuldb.com/?ip.20.55.233.193) | - | - | High
-106 | [20.67.233.144](https://vuldb.com/?ip.20.67.233.144) | - | - | High
-107 | [20.75.90.103](https://vuldb.com/?ip.20.75.90.103) | - | - | High
-108 | [20.77.15.101](https://vuldb.com/?ip.20.77.15.101) | - | - | High
-109 | [20.84.147.169](https://vuldb.com/?ip.20.84.147.169) | - | - | High
-110 | [20.90.160.195](https://vuldb.com/?ip.20.90.160.195) | - | - | High
-111 | [20.102.111.125](https://vuldb.com/?ip.20.102.111.125) | - | - | High
-112 | [20.106.172.90](https://vuldb.com/?ip.20.106.172.90) | - | - | High
-113 | [20.121.44.156](https://vuldb.com/?ip.20.121.44.156) | - | - | High
-114 | [20.121.46.232](https://vuldb.com/?ip.20.121.46.232) | - | - | High
-115 | [20.162.226.228](https://vuldb.com/?ip.20.162.226.228) | - | - | High
-116 | [20.163.24.200](https://vuldb.com/?ip.20.163.24.200) | - | - | High
-117 | [20.163.83.232](https://vuldb.com/?ip.20.163.83.232) | - | - | High
-118 | [20.169.230.2](https://vuldb.com/?ip.20.169.230.2) | - | - | High
-119 | [20.173.98.99](https://vuldb.com/?ip.20.173.98.99) | - | - | High
-120 | [20.173.104.216](https://vuldb.com/?ip.20.173.104.216) | - | - | High
-121 | [20.189.72.75](https://vuldb.com/?ip.20.189.72.75) | - | - | High
-122 | [20.191.194.222](https://vuldb.com/?ip.20.191.194.222) | - | - | High
-123 | [20.195.201.245](https://vuldb.com/?ip.20.195.201.245) | - | - | High
-124 | [20.197.42.180](https://vuldb.com/?ip.20.197.42.180) | - | - | High
-125 | [20.197.227.88](https://vuldb.com/?ip.20.197.227.88) | - | - | High
-126 | [20.198.249.208](https://vuldb.com/?ip.20.198.249.208) | - | - | High
-127 | [20.198.251.69](https://vuldb.com/?ip.20.198.251.69) | - | - | High
-128 | [20.199.42.249](https://vuldb.com/?ip.20.199.42.249) | - | - | High
-129 | [20.229.186.157](https://vuldb.com/?ip.20.229.186.157) | - | - | High
-130 | [20.235.246.169](https://vuldb.com/?ip.20.235.246.169) | - | - | High
-131 | [20.236.74.148](https://vuldb.com/?ip.20.236.74.148) | - | - | High
-132 | [20.244.0.31](https://vuldb.com/?ip.20.244.0.31) | - | - | High
-133 | [20.244.82.63](https://vuldb.com/?ip.20.244.82.63) | - | - | High
-134 | [20.244.98.155](https://vuldb.com/?ip.20.244.98.155) | - | - | High
-135 | [23.27.120.116](https://vuldb.com/?ip.23.27.120.116) | - | - | High
-136 | [23.92.65.142](https://vuldb.com/?ip.23.92.65.142) | 23-92-65-142.static.hvvc.us | - | High
-137 | [23.94.153.130](https://vuldb.com/?ip.23.94.153.130) | 23-94-153-130-host.colocrossing.com | - | High
-138 | [23.94.255.183](https://vuldb.com/?ip.23.94.255.183) | 23-94-255-183-host.colocrossing.com | - | High
-139 | [23.96.242.60](https://vuldb.com/?ip.23.96.242.60) | - | - | High
-140 | [23.101.206.34](https://vuldb.com/?ip.23.101.206.34) | - | - | High
-141 | [23.132.164.76](https://vuldb.com/?ip.23.132.164.76) | - | - | High
-142 | [23.224.102.158](https://vuldb.com/?ip.23.224.102.158) | - | - | High
-143 | [23.251.33.21](https://vuldb.com/?ip.23.251.33.21) | - | - | High
-144 | [23.251.33.77](https://vuldb.com/?ip.23.251.33.77) | - | - | High
-145 | [24.133.200.15](https://vuldb.com/?ip.24.133.200.15) | - | - | High
-146 | [24.144.89.120](https://vuldb.com/?ip.24.144.89.120) | - | - | High
-147 | [24.144.93.215](https://vuldb.com/?ip.24.144.93.215) | - | - | High
-148 | [27.124.4.217](https://vuldb.com/?ip.27.124.4.217) | - | - | High
-149 | [27.124.4.223](https://vuldb.com/?ip.27.124.4.223) | - | - | High
-150 | [27.124.4.224](https://vuldb.com/?ip.27.124.4.224) | - | - | High
-151 | [31.13.224.82](https://vuldb.com/?ip.31.13.224.82) | - | - | High
-152 | [31.13.224.233](https://vuldb.com/?ip.31.13.224.233) | - | - | High
-153 | [31.42.190.137](https://vuldb.com/?ip.31.42.190.137) | zdczmmu4y2nl.vantagem.we.bs | - | High
-154 | [31.44.2.39](https://vuldb.com/?ip.31.44.2.39) | - | - | High
-155 | [31.57.216.126](https://vuldb.com/?ip.31.57.216.126) | - | - | High
-156 | [31.57.228.145](https://vuldb.com/?ip.31.57.228.145) | - | - | High
-157 | [31.59.114.219](https://vuldb.com/?ip.31.59.114.219) | - | - | High
-158 | [31.59.131.10](https://vuldb.com/?ip.31.59.131.10) | - | - | High
-159 | [31.59.184.185](https://vuldb.com/?ip.31.59.184.185) | - | - | High
-160 | [31.177.108.45](https://vuldb.com/?ip.31.177.108.45) | - | - | High
-161 | [31.177.108.119](https://vuldb.com/?ip.31.177.108.119) | - | - | High
-162 | [31.177.109.72](https://vuldb.com/?ip.31.177.109.72) | - | - | High
-163 | [31.177.109.154](https://vuldb.com/?ip.31.177.109.154) | - | - | High
-164 | [31.177.110.65](https://vuldb.com/?ip.31.177.110.65) | - | - | High
-165 | [31.177.110.138](https://vuldb.com/?ip.31.177.110.138) | - | - | High
-166 | [31.210.50.162](https://vuldb.com/?ip.31.210.50.162) | - | - | High
-167 | [31.220.17.227](https://vuldb.com/?ip.31.220.17.227) | srv507548.hstgr.cloud | - | High
-168 | [31.220.49.60](https://vuldb.com/?ip.31.220.49.60) | srv622755.hstgr.cloud | - | High
-169 | [34.42.132.228](https://vuldb.com/?ip.34.42.132.228) | 228.132.42.34.bc.googleusercontent.com | - | Medium
-170 | [34.44.55.114](https://vuldb.com/?ip.34.44.55.114) | 114.55.44.34.bc.googleusercontent.com | - | Medium
-171 | [34.107.114.24](https://vuldb.com/?ip.34.107.114.24) | 24.114.107.34.bc.googleusercontent.com | - | Medium
-172 | [34.125.32.157](https://vuldb.com/?ip.34.125.32.157) | 157.32.125.34.bc.googleusercontent.com | - | Medium
-173 | [34.141.15.123](https://vuldb.com/?ip.34.141.15.123) | 123.15.141.34.bc.googleusercontent.com | - | Medium
-174 | [34.203.226.105](https://vuldb.com/?ip.34.203.226.105) | ec2-34-203-226-105.compute-1.amazonaws.com | - | Medium
-175 | [35.226.17.12](https://vuldb.com/?ip.35.226.17.12) | 12.17.226.35.bc.googleusercontent.com | - | Medium
-176 | [35.246.175.130](https://vuldb.com/?ip.35.246.175.130) | 130.175.246.35.bc.googleusercontent.com | - | Medium
-177 | [35.246.183.49](https://vuldb.com/?ip.35.246.183.49) | 49.183.246.35.bc.googleusercontent.com | - | Medium
-178 | [37.27.248.226](https://vuldb.com/?ip.37.27.248.226) | static.226.248.27.37.clients.your-server.de | - | High
-179 | [37.46.130.210](https://vuldb.com/?ip.37.46.130.210) | evgenytchurakin5.fvds.ru | - | High
-180 | [37.46.132.116](https://vuldb.com/?ip.37.46.132.116) | grinevitchnicolas6.fvds.ru | - | High
-181 | [37.49.228.68](https://vuldb.com/?ip.37.49.228.68) | server289.mukhost.uk | - | High
-182 | [37.49.230.236](https://vuldb.com/?ip.37.49.230.236) | - | - | High
-183 | [37.60.238.252](https://vuldb.com/?ip.37.60.238.252) | vmi1633964.contaboserver.net | - | High
-184 | [37.60.242.221](https://vuldb.com/?ip.37.60.242.221) | vmi2988497.contaboserver.net | - | High
-185 | [37.60.251.9](https://vuldb.com/?ip.37.60.251.9) | vmi1982837.contaboserver.net | - | High
-186 | [37.114.50.155](https://vuldb.com/?ip.37.114.50.155) | 155.50.114.37.in-addr.arpa | - | High
-187 | [37.140.242.244](https://vuldb.com/?ip.37.140.242.244) | - | - | High
-188 | [37.220.31.58](https://vuldb.com/?ip.37.220.31.58) | h37-220-31-58.host.redstation.co.uk | - | High
-189 | [37.230.62.69](https://vuldb.com/?ip.37.230.62.69) | - | - | High
-190 | [37.230.112.206](https://vuldb.com/?ip.37.230.112.206) | reksiaeksinov4.fvds.ru | - | High
-191 | [37.247.108.171](https://vuldb.com/?ip.37.247.108.171) | - | - | High
-192 | [37.247.108.194](https://vuldb.com/?ip.37.247.108.194) | - | - | High
-193 | [38.6.187.146](https://vuldb.com/?ip.38.6.187.146) | - | - | High
-194 | [38.54.94.129](https://vuldb.com/?ip.38.54.94.129) | - | - | High
-195 | [38.54.96.204](https://vuldb.com/?ip.38.54.96.204) | - | - | High
-196 | [38.54.104.51](https://vuldb.com/?ip.38.54.104.51) | - | - | High
-197 | [38.60.205.80](https://vuldb.com/?ip.38.60.205.80) | - | - | High
-198 | [38.60.250.199](https://vuldb.com/?ip.38.60.250.199) | - | - | High
-199 | [38.150.2.6](https://vuldb.com/?ip.38.150.2.6) | - | - | High
-200 | [38.180.132.32](https://vuldb.com/?ip.38.180.132.32) | - | - | High
-201 | [38.180.149.179](https://vuldb.com/?ip.38.180.149.179) | - | - | High
-202 | [38.180.242.206](https://vuldb.com/?ip.38.180.242.206) | - | - | High
-203 | [38.207.178.212](https://vuldb.com/?ip.38.207.178.212) | - | - | High
-204 | [38.242.145.226](https://vuldb.com/?ip.38.242.145.226) | vmi1517115.contaboserver.net | - | High
-205 | [38.242.150.72](https://vuldb.com/?ip.38.242.150.72) | vmi1543279.contaboserver.net | - | High
-206 | [38.246.253.146](https://vuldb.com/?ip.38.246.253.146) | - | - | High
-207 | [39.109.117.207](https://vuldb.com/?ip.39.109.117.207) | - | - | High
-208 | [40.67.240.145](https://vuldb.com/?ip.40.67.240.145) | - | - | High
-209 | [40.76.124.5](https://vuldb.com/?ip.40.76.124.5) | - | - | High
-210 | [40.85.148.217](https://vuldb.com/?ip.40.85.148.217) | - | - | High
-211 | [41.216.183.215](https://vuldb.com/?ip.41.216.183.215) | - | - | High
-212 | [41.216.188.84](https://vuldb.com/?ip.41.216.188.84) | - | - | High
-213 | [41.216.188.85](https://vuldb.com/?ip.41.216.188.85) | - | - | High
-214 | [42.51.42.243](https://vuldb.com/?ip.42.51.42.243) | - | - | High
-215 | [42.96.3.123](https://vuldb.com/?ip.42.96.3.123) | - | - | High
-216 | [42.96.11.30](https://vuldb.com/?ip.42.96.11.30) | - | - | High
-217 | [43.130.252.32](https://vuldb.com/?ip.43.130.252.32) | - | - | High
-218 | [43.153.117.231](https://vuldb.com/?ip.43.153.117.231) | - | - | High
-219 | [43.160.253.145](https://vuldb.com/?ip.43.160.253.145) | - | - | High
-220 | [43.207.241.87](https://vuldb.com/?ip.43.207.241.87) | ec2-43-207-241-87.ap-northeast-1.compute.amazonaws.com | - | Medium
-221 | [43.224.227.246](https://vuldb.com/?ip.43.224.227.246) | - | - | High
-222 | [43.225.58.100](https://vuldb.com/?ip.43.225.58.100) | - | - | High
-223 | [43.243.73.167](https://vuldb.com/?ip.43.243.73.167) | - | - | High
-224 | [44.211.217.70](https://vuldb.com/?ip.44.211.217.70) | ec2-44-211-217-70.compute-1.amazonaws.com | - | Medium
-225 | [44.219.227.178](https://vuldb.com/?ip.44.219.227.178) | ec2-44-219-227-178.compute-1.amazonaws.com | - | Medium
-226 | [45.8.145.113](https://vuldb.com/?ip.45.8.145.113) | vm4265040.stark-industries.solutions | - | High
-227 | [45.11.181.30](https://vuldb.com/?ip.45.11.181.30) | - | - | High
-228 | [45.11.181.156](https://vuldb.com/?ip.45.11.181.156) | - | - | High
-229 | [45.12.2.233](https://vuldb.com/?ip.45.12.2.233) | HB832huo.KetoLogy.com | - | High
-230 | [45.14.247.89](https://vuldb.com/?ip.45.14.247.89) | vm2121607.stark-industries.solutions | - | High
-231 | [45.32.136.109](https://vuldb.com/?ip.45.32.136.109) | 45.32.136.109.vultrusercontent.com | - | Medium
-232 | [45.33.122.33](https://vuldb.com/?ip.45.33.122.33) | 45-33-122-33.ip.linodeusercontent.com | - | High
-233 | [45.38.42.190](https://vuldb.com/?ip.45.38.42.190) | - | - | High
-234 | [45.45.217.148](https://vuldb.com/?ip.45.45.217.148) | - | - | High
-235 | [45.45.218.216](https://vuldb.com/?ip.45.45.218.216) | aonecarpetandfloor.com | - | High
-236 | [45.55.70.10](https://vuldb.com/?ip.45.55.70.10) | - | - | High
-237 | [45.55.203.19](https://vuldb.com/?ip.45.55.203.19) | - | - | High
-238 | [45.58.184.140](https://vuldb.com/?ip.45.58.184.140) | customer.sharktech.net | - | High
-239 | [45.59.112.9](https://vuldb.com/?ip.45.59.112.9) | - | - | High
-240 | [45.61.166.149](https://vuldb.com/?ip.45.61.166.149) | - | - | High
-241 | [45.66.228.169](https://vuldb.com/?ip.45.66.228.169) | - | - | High
-242 | [45.66.230.72](https://vuldb.com/?ip.45.66.230.72) | - | - | High
-243 | [45.66.231.11](https://vuldb.com/?ip.45.66.231.11) | - | - | High
-244 | [45.67.229.93](https://vuldb.com/?ip.45.67.229.93) | vm2547366.stark-industries.solutions | - | High
-245 | [45.74.10.14](https://vuldb.com/?ip.45.74.10.14) | - | - | High
-246 | [45.74.10.160](https://vuldb.com/?ip.45.74.10.160) | - | - | High
-247 | [45.74.16.118](https://vuldb.com/?ip.45.74.16.118) | - | - | High
-248 | [45.74.16.138](https://vuldb.com/?ip.45.74.16.138) | - | - | High
-249 | [45.74.16.152](https://vuldb.com/?ip.45.74.16.152) | - | - | High
-250 | [45.74.16.202](https://vuldb.com/?ip.45.74.16.202) | - | - | High
-251 | [45.76.61.214](https://vuldb.com/?ip.45.76.61.214) | 45.76.61.214.vultrusercontent.com | - | Medium
-252 | [45.76.87.78](https://vuldb.com/?ip.45.76.87.78) | 45.76.87.78.vultrusercontent.com | - | Medium
-253 | [45.76.188.227](https://vuldb.com/?ip.45.76.188.227) | 45.76.188.227.vultrusercontent.com | - | Medium
-254 | [45.77.140.9](https://vuldb.com/?ip.45.77.140.9) | 45.77.140.9.vultrusercontent.com | - | Medium
-255 | [45.77.146.136](https://vuldb.com/?ip.45.77.146.136) | 45.77.146.136.vultrusercontent.com | - | Medium
-256 | [45.77.170.174](https://vuldb.com/?ip.45.77.170.174) | 45.77.170.174.vultrusercontent.com | - | Medium
-257 | [45.77.254.142](https://vuldb.com/?ip.45.77.254.142) | 45.77.254.142.vultrusercontent.com | - | Medium
-258 | [45.79.191.168](https://vuldb.com/?ip.45.79.191.168) | 45-79-191-168.ip.linodeusercontent.com | - | High
-259 | [45.79.214.249](https://vuldb.com/?ip.45.79.214.249) | 45-79-214-249.ip.linodeusercontent.com | - | High
-260 | [45.80.158.118](https://vuldb.com/?ip.45.80.158.118) | 45.80.158.118.powered.by.rdp.sh | - | High
-261 | [45.80.158.238](https://vuldb.com/?ip.45.80.158.238) | 45.80.158.238.powered.by.rdp.sh | - | High
-262 | [45.81.39.149](https://vuldb.com/?ip.45.81.39.149) | - | - | High
-263 | [45.81.115.141](https://vuldb.com/?ip.45.81.115.141) | ip.count6.labas-group.net | - | High
-264 | [45.81.224.129](https://vuldb.com/?ip.45.81.224.129) | vm4792021.52ssd.had.wf | - | High
-265 | [45.82.70.104](https://vuldb.com/?ip.45.82.70.104) | vm4785181.1nvme.had.wf | - | High
-266 | [45.83.31.74](https://vuldb.com/?ip.45.83.31.74) | - | - | High
-267 | [45.83.31.204](https://vuldb.com/?ip.45.83.31.204) | - | - | High
-268 | [45.83.143.163](https://vuldb.com/?ip.45.83.143.163) | vm3969263.stark-industries.solutions | - | High
-269 | [45.87.80.164](https://vuldb.com/?ip.45.87.80.164) | - | - | High
-270 | [45.87.153.107](https://vuldb.com/?ip.45.87.153.107) | cyberbadger.site | - | High
-271 | [45.88.76.89](https://vuldb.com/?ip.45.88.76.89) | 45-88-76-89.netherlands-2.vps.ac | - | High
-272 | [45.88.79.168](https://vuldb.com/?ip.45.88.79.168) | vm4857351.1nvme.had.wf | - | High
-273 | [45.88.88.58](https://vuldb.com/?ip.45.88.88.58) | - | - | High
-274 | [45.88.88.78](https://vuldb.com/?ip.45.88.88.78) | - | - | High
-275 | [45.88.91.120](https://vuldb.com/?ip.45.88.91.120) | - | - | High
-276 | [45.88.105.148](https://vuldb.com/?ip.45.88.105.148) | 45-88-105-148.netherlands-2.vps.ac | - | High
-277 | [45.88.186.66](https://vuldb.com/?ip.45.88.186.66) | - | - | High
-278 | [45.88.186.129](https://vuldb.com/?ip.45.88.186.129) | - | - | High
-279 | [45.89.247.153](https://vuldb.com/?ip.45.89.247.153) | - | - | High
-280 | [45.91.200.43](https://vuldb.com/?ip.45.91.200.43) | 45-91-200-43.netherlands-2.vps.ac | - | High
-281 | [45.91.201.250](https://vuldb.com/?ip.45.91.201.250) | 45-91-201-250.netherlands-2.vps.ac | - | High
-282 | [45.92.1.37](https://vuldb.com/?ip.45.92.1.37) | - | - | High
-283 | [45.93.201.92](https://vuldb.com/?ip.45.93.201.92) | - | - | High
-284 | [45.94.31.48](https://vuldb.com/?ip.45.94.31.48) | - | - | High
-285 | [45.94.31.85](https://vuldb.com/?ip.45.94.31.85) | - | - | High
-286 | [45.94.31.89](https://vuldb.com/?ip.45.94.31.89) | - | - | High
-287 | [45.94.31.93](https://vuldb.com/?ip.45.94.31.93) | - | - | High
-288 | [45.94.31.179](https://vuldb.com/?ip.45.94.31.179) | - | - | High
-289 | [45.94.31.191](https://vuldb.com/?ip.45.94.31.191) | - | - | High
-290 | [45.95.42.238](https://vuldb.com/?ip.45.95.42.238) | - | - | High
-291 | [45.125.66.45](https://vuldb.com/?ip.45.125.66.45) | srv-45-125-66-45.minehost.eu | - | High
-292 | [45.126.125.227](https://vuldb.com/?ip.45.126.125.227) | - | - | High
-293 | [45.128.96.116](https://vuldb.com/?ip.45.128.96.116) | - | - | High
-294 | [45.128.233.99](https://vuldb.com/?ip.45.128.233.99) | - | - | High
-295 | [45.130.145.30](https://vuldb.com/?ip.45.130.145.30) | - | - | High
-296 | [45.130.229.139](https://vuldb.com/?ip.45.130.229.139) | srv870177.hstgr.cloud | - | High
-297 | [45.131.2.163](https://vuldb.com/?ip.45.131.2.163) | host-45.131.2.163.dehost.com.tr | - | High
-298 | [45.131.2.192](https://vuldb.com/?ip.45.131.2.192) | host-45.131.2.192.dehost.com.tr | - | High
-299 | [45.132.181.170](https://vuldb.com/?ip.45.132.181.170) | vdsturkiye.com | - | High
-300 | [45.133.36.153](https://vuldb.com/?ip.45.133.36.153) | dgn.keyubu.com | - | High
-301 | [45.133.251.1](https://vuldb.com/?ip.45.133.251.1) | - | - | High
-302 | [45.134.13.237](https://vuldb.com/?ip.45.134.13.237) | - | - | High
-303 | [45.134.26.33](https://vuldb.com/?ip.45.134.26.33) | - | - | High
-304 | [45.134.39.5](https://vuldb.com/?ip.45.134.39.5) | 5.39.134.45.in-addr.arpa | - | High
-305 | [45.136.6.100](https://vuldb.com/?ip.45.136.6.100) | - | - | High
-306 | [45.137.68.29](https://vuldb.com/?ip.45.137.68.29) | - | - | High
-307 | [45.138.16.58](https://vuldb.com/?ip.45.138.16.58) | 45.138.16.58.powered.by.rdp.sh | - | High
-308 | [45.138.16.161](https://vuldb.com/?ip.45.138.16.161) | - | - | High
-309 | [45.138.16.225](https://vuldb.com/?ip.45.138.16.225) | 45.138.16.225.powered.by.rdp.sh | - | High
-310 | [45.138.16.249](https://vuldb.com/?ip.45.138.16.249) | tor-exit-node.powered.by.rdp.sh | - | High
-311 | [45.139.199.175](https://vuldb.com/?ip.45.139.199.175) | host-45-139-199-175.olfedns.com | - | High
-312 | [45.141.85.181](https://vuldb.com/?ip.45.141.85.181) | - | - | High
-313 | [45.141.85.216](https://vuldb.com/?ip.45.141.85.216) | - | - | High
-314 | [45.141.149.186](https://vuldb.com/?ip.45.141.149.186) | kaves.net | - | High
-315 | [45.141.233.43](https://vuldb.com/?ip.45.141.233.43) | - | - | High
-316 | [45.141.233.47](https://vuldb.com/?ip.45.141.233.47) | - | - | High
-317 | [45.141.233.64](https://vuldb.com/?ip.45.141.233.64) | - | - | High
-318 | [45.141.233.103](https://vuldb.com/?ip.45.141.233.103) | - | - | High
-319 | [45.141.233.171](https://vuldb.com/?ip.45.141.233.171) | - | - | High
-320 | [45.141.233.172](https://vuldb.com/?ip.45.141.233.172) | - | - | High
-321 | [45.143.4.73](https://vuldb.com/?ip.45.143.4.73) | 45-143-4-73.dehost.com.tr | - | High
-322 | [45.144.52.189](https://vuldb.com/?ip.45.144.52.189) | 113704.h2.nexus | - | High
-323 | [45.144.53.255](https://vuldb.com/?ip.45.144.53.255) | - | - | High
-324 | [45.145.42.229](https://vuldb.com/?ip.45.145.42.229) | - | - | High
-325 | [45.146.166.58](https://vuldb.com/?ip.45.146.166.58) | - | - | High
-326 | [45.146.253.150](https://vuldb.com/?ip.45.146.253.150) | - | - | High
-327 | [45.147.248.240](https://vuldb.com/?ip.45.147.248.240) | - | - | High
-328 | [45.148.28.83](https://vuldb.com/?ip.45.148.28.83) | - | - | High
-329 | [45.149.241.15](https://vuldb.com/?ip.45.149.241.15) | - | - | High
-330 | [45.149.241.43](https://vuldb.com/?ip.45.149.241.43) | - | - | High
-331 | [45.149.241.78](https://vuldb.com/?ip.45.149.241.78) | - | - | High
-332 | [45.149.241.113](https://vuldb.com/?ip.45.149.241.113) | - | - | High
-333 | [45.149.241.241](https://vuldb.com/?ip.45.149.241.241) | - | - | High
-334 | [45.150.33.77](https://vuldb.com/?ip.45.150.33.77) | obsceneworm.aeza.network | - | High
-335 | [45.150.34.112](https://vuldb.com/?ip.45.150.34.112) | - | - | High
-336 | [45.150.34.120](https://vuldb.com/?ip.45.150.34.120) | - | - | High
-337 | [45.150.34.163](https://vuldb.com/?ip.45.150.34.163) | - | - | High
-338 | [45.150.34.182](https://vuldb.com/?ip.45.150.34.182) | - | - | High
-339 | [45.150.34.183](https://vuldb.com/?ip.45.150.34.183) | - | - | High
-340 | [45.150.34.198](https://vuldb.com/?ip.45.150.34.198) | - | - | High
-341 | [45.150.65.142](https://vuldb.com/?ip.45.150.65.142) | vm1859016.stark-industries.solutions | - | High
-342 | [45.151.62.158](https://vuldb.com/?ip.45.151.62.158) | 47829.ip-ptr.tech | - | High
-343 | [45.154.98.11](https://vuldb.com/?ip.45.154.98.11) | 45.154.98.11.powered.by.rdp.sh | - | High
-344 | [45.154.98.29](https://vuldb.com/?ip.45.154.98.29) | - | - | High
-345 | [45.154.98.70](https://vuldb.com/?ip.45.154.98.70) | 45.154.98.70.powered.by.rdp.sh | - | High
-346 | [45.156.25.186](https://vuldb.com/?ip.45.156.25.186) | - | - | High
-347 | [45.156.87.7](https://vuldb.com/?ip.45.156.87.7) | hosted-by.vmheaven.io | - | High
-348 | [45.158.14.11](https://vuldb.com/?ip.45.158.14.11) | 45-158-14-11.hostlab.net.tr | - | High
-349 | [45.159.220.54](https://vuldb.com/?ip.45.159.220.54) | vmi2065598.contaboserver.net | - | High
-350 | [45.200.148.13](https://vuldb.com/?ip.45.200.148.13) | - | - | High
-351 | [45.200.148.209](https://vuldb.com/?ip.45.200.148.209) | - | - | High
-352 | [45.200.149.122](https://vuldb.com/?ip.45.200.149.122) | - | - | High
-353 | [45.200.149.141](https://vuldb.com/?ip.45.200.149.141) | - | - | High
-354 | [45.202.32.96](https://vuldb.com/?ip.45.202.32.96) | - | - | High
-355 | [45.202.35.104](https://vuldb.com/?ip.45.202.35.104) | - | - | High
-356 | [45.204.193.80](https://vuldb.com/?ip.45.204.193.80) | - | - | High
-357 | [45.204.218.173](https://vuldb.com/?ip.45.204.218.173) | - | - | High
-358 | [45.207.194.33](https://vuldb.com/?ip.45.207.194.33) | - | - | High
-359 | [45.207.197.14](https://vuldb.com/?ip.45.207.197.14) | - | - | High
-360 | [45.207.212.9](https://vuldb.com/?ip.45.207.212.9) | - | - | High
-361 | [45.207.212.81](https://vuldb.com/?ip.45.207.212.81) | - | - | High
-362 | [45.207.212.160](https://vuldb.com/?ip.45.207.212.160) | - | - | High
-363 | [45.221.64.110](https://vuldb.com/?ip.45.221.64.110) | - | - | High
-364 | [46.28.44.28](https://vuldb.com/?ip.46.28.44.28) | - | - | High
-365 | ... | ... | ... | ...
+1 | [2.57.149.227](https://vuldb.com/ip/2.57.149.227) | - | - | High
+2 | [2.58.56.13](https://vuldb.com/ip/2.58.56.13) | 2.58.56.13.powered.by.rdp.sh | - | High
+3 | [2.58.56.77](https://vuldb.com/ip/2.58.56.77) | 2.58.56.77.powered.by.rdp.sh | - | High
+4 | [2.58.56.99](https://vuldb.com/ip/2.58.56.99) | 2.58.56.99.powered.by.rdp.sh | - | High
+5 | [2.58.56.150](https://vuldb.com/ip/2.58.56.150) | 2.58.56.150.powered.by.rdp.sh | - | High
+6 | [2.58.56.217](https://vuldb.com/ip/2.58.56.217) | 2.58.56.217.powered.by.rdp.sh | - | High
+7 | [2.58.56.246](https://vuldb.com/ip/2.58.56.246) | 2.58.56.246.powered.by.rdp.sh | - | High
+8 | [2.59.117.173](https://vuldb.com/ip/2.59.117.173) | louh.slavier.com | - | High
+9 | [2.59.119.102](https://vuldb.com/ip/2.59.119.102) | asp.keyshape.net | - | High
+10 | [3.0.27.202](https://vuldb.com/ip/3.0.27.202) | ec2-3-0-27-202.ap-southeast-1.compute.amazonaws.com | - | Medium
+11 | [3.0.125.83](https://vuldb.com/ip/3.0.125.83) | ec2-3-0-125-83.ap-southeast-1.compute.amazonaws.com | - | Medium
+12 | [3.1.206.216](https://vuldb.com/ip/3.1.206.216) | ec2-3-1-206-216.ap-southeast-1.compute.amazonaws.com | - | Medium
+13 | [3.1.228.240](https://vuldb.com/ip/3.1.228.240) | ec2-3-1-228-240.ap-southeast-1.compute.amazonaws.com | - | Medium
+14 | [3.15.150.119](https://vuldb.com/ip/3.15.150.119) | ec2-3-15-150-119.us-east-2.compute.amazonaws.com | - | Medium
+15 | [3.72.85.14](https://vuldb.com/ip/3.72.85.14) | ec2-3-72-85-14.eu-central-1.compute.amazonaws.com | - | Medium
+16 | [3.76.253.201](https://vuldb.com/ip/3.76.253.201) | ec2-3-76-253-201.eu-central-1.compute.amazonaws.com | - | Medium
+17 | [3.79.194.172](https://vuldb.com/ip/3.79.194.172) | ec2-3-79-194-172.eu-central-1.compute.amazonaws.com | - | Medium
+18 | [3.80.41.78](https://vuldb.com/ip/3.80.41.78) | ec2-3-80-41-78.compute-1.amazonaws.com | - | Medium
+19 | [3.91.190.163](https://vuldb.com/ip/3.91.190.163) | ec2-3-91-190-163.compute-1.amazonaws.com | - | Medium
+20 | [3.94.113.223](https://vuldb.com/ip/3.94.113.223) | ec2-3-94-113-223.compute-1.amazonaws.com | - | Medium
+21 | [3.144.2.162](https://vuldb.com/ip/3.144.2.162) | ec2-3-144-2-162.us-east-2.compute.amazonaws.com | - | Medium
+22 | [4.196.180.3](https://vuldb.com/ip/4.196.180.3) | - | - | High
+23 | [4.197.75.190](https://vuldb.com/ip/4.197.75.190) | - | - | High
+24 | [4.210.154.233](https://vuldb.com/ip/4.210.154.233) | - | - | High
+25 | [4.231.236.138](https://vuldb.com/ip/4.231.236.138) | - | - | High
+26 | [4.233.147.41](https://vuldb.com/ip/4.233.147.41) | - | - | High
+27 | [4.233.217.146](https://vuldb.com/ip/4.233.217.146) | - | - | High
+28 | [4.234.97.238](https://vuldb.com/ip/4.234.97.238) | - | - | High
+29 | [4.236.181.235](https://vuldb.com/ip/4.236.181.235) | - | - | High
+30 | [5.8.19.5](https://vuldb.com/ip/5.8.19.5) | vm14135.hyper.hosting | - | High
+31 | [5.8.41.35](https://vuldb.com/ip/5.8.41.35) | floresbastian010.example.com | - | High
+32 | [5.35.99.214](https://vuldb.com/ip/5.35.99.214) | vasvasniks1.fvds.ru | - | High
+33 | [5.42.67.88](https://vuldb.com/ip/5.42.67.88) | - | - | High
+34 | [5.42.67.89](https://vuldb.com/ip/5.42.67.89) | - | - | High
+35 | [5.42.92.29](https://vuldb.com/ip/5.42.92.29) | - | - | High
+36 | [5.42.92.85](https://vuldb.com/ip/5.42.92.85) | hosted-by.yeezyhost.net | - | High
+37 | [5.42.92.156](https://vuldb.com/ip/5.42.92.156) | hosted.by.yeezyhost.net | - | High
+38 | [5.42.92.164](https://vuldb.com/ip/5.42.92.164) | benderrdp.ru | - | High
+39 | [5.42.92.177](https://vuldb.com/ip/5.42.92.177) | hosted-by.yeezyhost.net | - | High
+40 | [5.42.92.214](https://vuldb.com/ip/5.42.92.214) | hosted-by.yeezyhost.net | - | High
+41 | [5.42.199.22](https://vuldb.com/ip/5.42.199.22) | - | - | High
+42 | [5.45.67.18](https://vuldb.com/ip/5.45.67.18) | - | - | High
+43 | [5.83.152.9](https://vuldb.com/ip/5.83.152.9) | 5-83-152-9.rltx.net | - | High
+44 | [5.83.218.191](https://vuldb.com/ip/5.83.218.191) | - | - | High
+45 | [5.101.84.108](https://vuldb.com/ip/5.101.84.108) | vm20365.hyper.hosting | - | High
+46 | [5.129.251.54](https://vuldb.com/ip/5.129.251.54) | - | - | High
+47 | [5.178.111.176](https://vuldb.com/ip/5.178.111.176) | bursa-network.dehost.com.tr | - | High
+48 | [5.180.81.66](https://vuldb.com/ip/5.180.81.66) | ytbulten.web.tr | - | High
+49 | [5.180.151.9](https://vuldb.com/ip/5.180.151.9) | vmi2695271.contaboserver.net | - | High
+50 | [5.182.86.34](https://vuldb.com/ip/5.182.86.34) | ubiquitous-mine.aeza.network | - | High
+51 | [5.182.86.93](https://vuldb.com/ip/5.182.86.93) | urbane-doll.aeza.network | - | High
+52 | [5.182.86.157](https://vuldb.com/ip/5.182.86.157) | harmonious-care.aeza.network | - | High
+53 | [5.189.132.250](https://vuldb.com/ip/5.189.132.250) | vmi1583697.contaboserver.net | - | High
+54 | [5.199.166.68](https://vuldb.com/ip/5.199.166.68) | - | - | High
+55 | [5.230.155.117](https://vuldb.com/ip/5.230.155.117) | vps6873c28b06f00329895158.noezserver.de | - | High
+56 | [5.252.153.32](https://vuldb.com/ip/5.252.153.32) | hosted-by.benderrdp.ru | - | High
+57 | [5.252.153.139](https://vuldb.com/ip/5.252.153.139) | hosted-by.yeezyhost.net | - | High
+58 | [5.252.155.84](https://vuldb.com/ip/5.252.155.84) | - | - | High
+59 | [8.215.19.219](https://vuldb.com/ip/8.215.19.219) | - | - | High
+60 | [8.222.253.218](https://vuldb.com/ip/8.222.253.218) | - | - | High
+61 | [11.254.76.144](https://vuldb.com/ip/11.254.76.144) | - | - | High
+62 | [13.40.48.138](https://vuldb.com/ip/13.40.48.138) | ec2-13-40-48-138.eu-west-2.compute.amazonaws.com | - | Medium
+63 | [13.53.125.231](https://vuldb.com/ip/13.53.125.231) | ec2-13-53-125-231.eu-north-1.compute.amazonaws.com | - | Medium
+64 | [13.60.67.41](https://vuldb.com/ip/13.60.67.41) | ec2-13-60-67-41.eu-north-1.compute.amazonaws.com | - | Medium
+65 | [13.60.214.163](https://vuldb.com/ip/13.60.214.163) | ec2-13-60-214-163.eu-north-1.compute.amazonaws.com | - | Medium
+66 | [13.71.109.202](https://vuldb.com/ip/13.71.109.202) | - | - | High
+67 | [13.71.115.243](https://vuldb.com/ip/13.71.115.243) | - | - | High
+68 | [13.79.34.148](https://vuldb.com/ip/13.79.34.148) | - | - | High
+69 | [13.91.109.227](https://vuldb.com/ip/13.91.109.227) | - | - | High
+70 | [13.212.79.65](https://vuldb.com/ip/13.212.79.65) | ec2-13-212-79-65.ap-southeast-1.compute.amazonaws.com | - | Medium
+71 | [13.213.38.230](https://vuldb.com/ip/13.213.38.230) | ec2-13-213-38-230.ap-southeast-1.compute.amazonaws.com | - | Medium
+72 | [13.213.149.14](https://vuldb.com/ip/13.213.149.14) | ec2-13-213-149-14.ap-southeast-1.compute.amazonaws.com | - | Medium
+73 | [13.213.182.135](https://vuldb.com/ip/13.213.182.135) | ec2-13-213-182-135.ap-southeast-1.compute.amazonaws.com | - | Medium
+74 | [13.215.161.69](https://vuldb.com/ip/13.215.161.69) | ec2-13-215-161-69.ap-southeast-1.compute.amazonaws.com | - | Medium
+75 | [13.229.27.66](https://vuldb.com/ip/13.229.27.66) | ec2-13-229-27-66.ap-southeast-1.compute.amazonaws.com | - | Medium
+76 | [13.236.179.186](https://vuldb.com/ip/13.236.179.186) | ec2-13-236-179-186.ap-southeast-2.compute.amazonaws.com | - | Medium
+77 | [13.250.199.140](https://vuldb.com/ip/13.250.199.140) | ec2-13-250-199-140.ap-southeast-1.compute.amazonaws.com | - | Medium
+78 | [13.251.67.48](https://vuldb.com/ip/13.251.67.48) | ec2-13-251-67-48.ap-southeast-1.compute.amazonaws.com | - | Medium
+79 | [13.251.180.166](https://vuldb.com/ip/13.251.180.166) | ec2-13-251-180-166.ap-southeast-1.compute.amazonaws.com | - | Medium
+80 | [13.251.254.197](https://vuldb.com/ip/13.251.254.197) | ec2-13-251-254-197.ap-southeast-1.compute.amazonaws.com | - | Medium
+81 | [14.239.3.253](https://vuldb.com/ip/14.239.3.253) | static.vnpt.vn | - | High
+82 | [15.235.140.12](https://vuldb.com/ip/15.235.140.12) | vps-a40c3ee2.vps.ovh.ca | - | High
+83 | [16.16.193.34](https://vuldb.com/ip/16.16.193.34) | ec2-16-16-193-34.eu-north-1.compute.amazonaws.com | - | Medium
+84 | [18.134.206.231](https://vuldb.com/ip/18.134.206.231) | ec2-18-134-206-231.eu-west-2.compute.amazonaws.com | - | Medium
+85 | [18.136.39.188](https://vuldb.com/ip/18.136.39.188) | ec2-18-136-39-188.ap-southeast-1.compute.amazonaws.com | - | Medium
+86 | [18.136.73.1](https://vuldb.com/ip/18.136.73.1) | ec2-18-136-73-1.ap-southeast-1.compute.amazonaws.com | - | Medium
+87 | [18.136.180.254](https://vuldb.com/ip/18.136.180.254) | ec2-18-136-180-254.ap-southeast-1.compute.amazonaws.com | - | Medium
+88 | [18.138.195.208](https://vuldb.com/ip/18.138.195.208) | ec2-18-138-195-208.ap-southeast-1.compute.amazonaws.com | - | Medium
+89 | [18.139.236.62](https://vuldb.com/ip/18.139.236.62) | ec2-18-139-236-62.ap-southeast-1.compute.amazonaws.com | - | Medium
+90 | [18.141.3.52](https://vuldb.com/ip/18.141.3.52) | ec2-18-141-3-52.ap-southeast-1.compute.amazonaws.com | - | Medium
+91 | [18.141.22.174](https://vuldb.com/ip/18.141.22.174) | ec2-18-141-22-174.ap-southeast-1.compute.amazonaws.com | - | Medium
+92 | [18.141.202.110](https://vuldb.com/ip/18.141.202.110) | ec2-18-141-202-110.ap-southeast-1.compute.amazonaws.com | - | Medium
+93 | [18.141.244.123](https://vuldb.com/ip/18.141.244.123) | ec2-18-141-244-123.ap-southeast-1.compute.amazonaws.com | - | Medium
+94 | [18.142.44.78](https://vuldb.com/ip/18.142.44.78) | ec2-18-142-44-78.ap-southeast-1.compute.amazonaws.com | - | Medium
+95 | [18.142.232.246](https://vuldb.com/ip/18.142.232.246) | ec2-18-142-232-246.ap-southeast-1.compute.amazonaws.com | - | Medium
+96 | [18.143.214.68](https://vuldb.com/ip/18.143.214.68) | ec2-18-143-214-68.ap-southeast-1.compute.amazonaws.com | - | Medium
+97 | [18.170.59.177](https://vuldb.com/ip/18.170.59.177) | ec2-18-170-59-177.eu-west-2.compute.amazonaws.com | - | Medium
+98 | [20.0.100.134](https://vuldb.com/ip/20.0.100.134) | - | - | High
+99 | [20.3.243.37](https://vuldb.com/ip/20.3.243.37) | - | - | High
+100 | [20.6.81.237](https://vuldb.com/ip/20.6.81.237) | - | - | High
+101 | [20.11.200.213](https://vuldb.com/ip/20.11.200.213) | - | - | High
+102 | [20.39.184.218](https://vuldb.com/ip/20.39.184.218) | - | - | High
+103 | [20.55.63.136](https://vuldb.com/ip/20.55.63.136) | - | - | High
+104 | [20.55.110.193](https://vuldb.com/ip/20.55.110.193) | - | - | High
+105 | [20.55.233.193](https://vuldb.com/ip/20.55.233.193) | - | - | High
+106 | [20.67.233.144](https://vuldb.com/ip/20.67.233.144) | - | - | High
+107 | [20.75.90.103](https://vuldb.com/ip/20.75.90.103) | - | - | High
+108 | [20.77.15.101](https://vuldb.com/ip/20.77.15.101) | - | - | High
+109 | [20.84.147.169](https://vuldb.com/ip/20.84.147.169) | - | - | High
+110 | [20.90.160.195](https://vuldb.com/ip/20.90.160.195) | - | - | High
+111 | [20.102.111.125](https://vuldb.com/ip/20.102.111.125) | - | - | High
+112 | [20.106.172.90](https://vuldb.com/ip/20.106.172.90) | - | - | High
+113 | [20.121.44.156](https://vuldb.com/ip/20.121.44.156) | - | - | High
+114 | [20.121.46.232](https://vuldb.com/ip/20.121.46.232) | - | - | High
+115 | [20.162.226.228](https://vuldb.com/ip/20.162.226.228) | - | - | High
+116 | [20.163.24.200](https://vuldb.com/ip/20.163.24.200) | - | - | High
+117 | [20.163.83.232](https://vuldb.com/ip/20.163.83.232) | - | - | High
+118 | [20.169.230.2](https://vuldb.com/ip/20.169.230.2) | - | - | High
+119 | [20.173.98.99](https://vuldb.com/ip/20.173.98.99) | - | - | High
+120 | [20.173.104.216](https://vuldb.com/ip/20.173.104.216) | - | - | High
+121 | [20.189.72.75](https://vuldb.com/ip/20.189.72.75) | - | - | High
+122 | [20.191.194.222](https://vuldb.com/ip/20.191.194.222) | - | - | High
+123 | [20.195.201.245](https://vuldb.com/ip/20.195.201.245) | - | - | High
+124 | [20.197.42.180](https://vuldb.com/ip/20.197.42.180) | - | - | High
+125 | [20.197.227.88](https://vuldb.com/ip/20.197.227.88) | - | - | High
+126 | [20.198.249.208](https://vuldb.com/ip/20.198.249.208) | - | - | High
+127 | [20.198.251.69](https://vuldb.com/ip/20.198.251.69) | - | - | High
+128 | [20.199.42.249](https://vuldb.com/ip/20.199.42.249) | - | - | High
+129 | [20.229.186.157](https://vuldb.com/ip/20.229.186.157) | - | - | High
+130 | [20.235.246.169](https://vuldb.com/ip/20.235.246.169) | - | - | High
+131 | [20.236.74.148](https://vuldb.com/ip/20.236.74.148) | - | - | High
+132 | [20.244.0.31](https://vuldb.com/ip/20.244.0.31) | - | - | High
+133 | [20.244.82.63](https://vuldb.com/ip/20.244.82.63) | - | - | High
+134 | [20.244.98.155](https://vuldb.com/ip/20.244.98.155) | - | - | High
+135 | [23.27.120.116](https://vuldb.com/ip/23.27.120.116) | - | - | High
+136 | [23.92.65.142](https://vuldb.com/ip/23.92.65.142) | 23-92-65-142.static.hvvc.us | - | High
+137 | [23.94.153.130](https://vuldb.com/ip/23.94.153.130) | 23-94-153-130-host.colocrossing.com | - | High
+138 | [23.94.255.183](https://vuldb.com/ip/23.94.255.183) | 23-94-255-183-host.colocrossing.com | - | High
+139 | [23.96.242.60](https://vuldb.com/ip/23.96.242.60) | - | - | High
+140 | [23.101.206.34](https://vuldb.com/ip/23.101.206.34) | - | - | High
+141 | [23.132.164.76](https://vuldb.com/ip/23.132.164.76) | - | - | High
+142 | [23.224.102.158](https://vuldb.com/ip/23.224.102.158) | - | - | High
+143 | [23.251.33.21](https://vuldb.com/ip/23.251.33.21) | - | - | High
+144 | [23.251.33.77](https://vuldb.com/ip/23.251.33.77) | - | - | High
+145 | [23.254.229.105](https://vuldb.com/ip/23.254.229.105) | hwsrv-1302143.hostwindsdns.com | - | High
+146 | [24.133.200.15](https://vuldb.com/ip/24.133.200.15) | - | - | High
+147 | [24.144.89.120](https://vuldb.com/ip/24.144.89.120) | - | - | High
+148 | [24.144.93.215](https://vuldb.com/ip/24.144.93.215) | - | - | High
+149 | [27.124.4.217](https://vuldb.com/ip/27.124.4.217) | - | - | High
+150 | [27.124.4.223](https://vuldb.com/ip/27.124.4.223) | - | - | High
+151 | [27.124.4.224](https://vuldb.com/ip/27.124.4.224) | - | - | High
+152 | [31.13.224.82](https://vuldb.com/ip/31.13.224.82) | - | - | High
+153 | [31.13.224.233](https://vuldb.com/ip/31.13.224.233) | - | - | High
+154 | [31.42.190.137](https://vuldb.com/ip/31.42.190.137) | zdczmmu4y2nl.vantagem.we.bs | - | High
+155 | [31.44.2.39](https://vuldb.com/ip/31.44.2.39) | - | - | High
+156 | [31.57.216.126](https://vuldb.com/ip/31.57.216.126) | - | - | High
+157 | [31.57.228.145](https://vuldb.com/ip/31.57.228.145) | - | - | High
+158 | [31.59.114.219](https://vuldb.com/ip/31.59.114.219) | - | - | High
+159 | [31.59.131.10](https://vuldb.com/ip/31.59.131.10) | - | - | High
+160 | [31.59.184.185](https://vuldb.com/ip/31.59.184.185) | - | - | High
+161 | [31.77.12.106](https://vuldb.com/ip/31.77.12.106) | - | - | High
+162 | [31.177.108.45](https://vuldb.com/ip/31.177.108.45) | - | - | High
+163 | [31.177.108.119](https://vuldb.com/ip/31.177.108.119) | - | - | High
+164 | [31.177.109.72](https://vuldb.com/ip/31.177.109.72) | - | - | High
+165 | [31.177.109.154](https://vuldb.com/ip/31.177.109.154) | - | - | High
+166 | [31.177.110.65](https://vuldb.com/ip/31.177.110.65) | - | - | High
+167 | [31.177.110.138](https://vuldb.com/ip/31.177.110.138) | - | - | High
+168 | [31.210.50.162](https://vuldb.com/ip/31.210.50.162) | - | - | High
+169 | [31.220.17.227](https://vuldb.com/ip/31.220.17.227) | srv507548.hstgr.cloud | - | High
+170 | [31.220.49.60](https://vuldb.com/ip/31.220.49.60) | srv622755.hstgr.cloud | - | High
+171 | [34.42.132.228](https://vuldb.com/ip/34.42.132.228) | 228.132.42.34.bc.googleusercontent.com | - | Medium
+172 | [34.44.55.114](https://vuldb.com/ip/34.44.55.114) | 114.55.44.34.bc.googleusercontent.com | - | Medium
+173 | [34.107.114.24](https://vuldb.com/ip/34.107.114.24) | 24.114.107.34.bc.googleusercontent.com | - | Medium
+174 | [34.125.32.157](https://vuldb.com/ip/34.125.32.157) | 157.32.125.34.bc.googleusercontent.com | - | Medium
+175 | [34.141.15.123](https://vuldb.com/ip/34.141.15.123) | 123.15.141.34.bc.googleusercontent.com | - | Medium
+176 | [34.203.226.105](https://vuldb.com/ip/34.203.226.105) | ec2-34-203-226-105.compute-1.amazonaws.com | - | Medium
+177 | [35.226.17.12](https://vuldb.com/ip/35.226.17.12) | 12.17.226.35.bc.googleusercontent.com | - | Medium
+178 | [35.246.175.130](https://vuldb.com/ip/35.246.175.130) | 130.175.246.35.bc.googleusercontent.com | - | Medium
+179 | [35.246.183.49](https://vuldb.com/ip/35.246.183.49) | 49.183.246.35.bc.googleusercontent.com | - | Medium
+180 | [37.27.248.226](https://vuldb.com/ip/37.27.248.226) | static.226.248.27.37.clients.your-server.de | - | High
+181 | [37.46.130.210](https://vuldb.com/ip/37.46.130.210) | evgenytchurakin5.fvds.ru | - | High
+182 | [37.46.132.116](https://vuldb.com/ip/37.46.132.116) | grinevitchnicolas6.fvds.ru | - | High
+183 | [37.49.228.68](https://vuldb.com/ip/37.49.228.68) | server289.mukhost.uk | - | High
+184 | [37.49.230.236](https://vuldb.com/ip/37.49.230.236) | - | - | High
+185 | [37.60.238.252](https://vuldb.com/ip/37.60.238.252) | vmi1633964.contaboserver.net | - | High
+186 | [37.60.242.221](https://vuldb.com/ip/37.60.242.221) | vmi2988497.contaboserver.net | - | High
+187 | [37.60.251.9](https://vuldb.com/ip/37.60.251.9) | vmi1982837.contaboserver.net | - | High
+188 | [37.114.50.155](https://vuldb.com/ip/37.114.50.155) | 155.50.114.37.in-addr.arpa | - | High
+189 | [37.140.242.244](https://vuldb.com/ip/37.140.242.244) | - | - | High
+190 | [37.220.31.58](https://vuldb.com/ip/37.220.31.58) | h37-220-31-58.host.redstation.co.uk | - | High
+191 | [37.220.31.123](https://vuldb.com/ip/37.220.31.123) | h37-220-31-123.host.redstation.co.uk | - | High
+192 | [37.230.62.69](https://vuldb.com/ip/37.230.62.69) | - | - | High
+193 | [37.230.112.206](https://vuldb.com/ip/37.230.112.206) | reksiaeksinov4.fvds.ru | - | High
+194 | [37.247.108.171](https://vuldb.com/ip/37.247.108.171) | - | - | High
+195 | [37.247.108.194](https://vuldb.com/ip/37.247.108.194) | - | - | High
+196 | [38.6.187.146](https://vuldb.com/ip/38.6.187.146) | - | - | High
+197 | [38.54.94.129](https://vuldb.com/ip/38.54.94.129) | - | - | High
+198 | [38.54.96.204](https://vuldb.com/ip/38.54.96.204) | - | - | High
+199 | [38.54.104.51](https://vuldb.com/ip/38.54.104.51) | - | - | High
+200 | [38.60.205.80](https://vuldb.com/ip/38.60.205.80) | - | - | High
+201 | [38.60.250.199](https://vuldb.com/ip/38.60.250.199) | - | - | High
+202 | [38.150.2.6](https://vuldb.com/ip/38.150.2.6) | - | - | High
+203 | [38.180.132.32](https://vuldb.com/ip/38.180.132.32) | - | - | High
+204 | [38.180.149.179](https://vuldb.com/ip/38.180.149.179) | - | - | High
+205 | [38.180.242.206](https://vuldb.com/ip/38.180.242.206) | - | - | High
+206 | [38.207.178.212](https://vuldb.com/ip/38.207.178.212) | - | - | High
+207 | [38.242.145.226](https://vuldb.com/ip/38.242.145.226) | vmi1517115.contaboserver.net | - | High
+208 | [38.242.150.72](https://vuldb.com/ip/38.242.150.72) | vmi1543279.contaboserver.net | - | High
+209 | [38.246.253.146](https://vuldb.com/ip/38.246.253.146) | - | - | High
+210 | [39.109.117.207](https://vuldb.com/ip/39.109.117.207) | - | - | High
+211 | [40.67.240.145](https://vuldb.com/ip/40.67.240.145) | - | - | High
+212 | [40.76.124.5](https://vuldb.com/ip/40.76.124.5) | - | - | High
+213 | [40.85.148.217](https://vuldb.com/ip/40.85.148.217) | - | - | High
+214 | [41.216.183.215](https://vuldb.com/ip/41.216.183.215) | - | - | High
+215 | [41.216.188.84](https://vuldb.com/ip/41.216.188.84) | - | - | High
+216 | [41.216.188.85](https://vuldb.com/ip/41.216.188.85) | - | - | High
+217 | [42.51.42.243](https://vuldb.com/ip/42.51.42.243) | - | - | High
+218 | [42.96.3.123](https://vuldb.com/ip/42.96.3.123) | - | - | High
+219 | [42.96.11.30](https://vuldb.com/ip/42.96.11.30) | - | - | High
+220 | [43.130.252.32](https://vuldb.com/ip/43.130.252.32) | - | - | High
+221 | [43.153.117.231](https://vuldb.com/ip/43.153.117.231) | - | - | High
+222 | [43.160.253.145](https://vuldb.com/ip/43.160.253.145) | - | - | High
+223 | [43.207.241.87](https://vuldb.com/ip/43.207.241.87) | ec2-43-207-241-87.ap-northeast-1.compute.amazonaws.com | - | Medium
+224 | [43.224.227.246](https://vuldb.com/ip/43.224.227.246) | - | - | High
+225 | [43.225.58.100](https://vuldb.com/ip/43.225.58.100) | - | - | High
+226 | [43.243.73.167](https://vuldb.com/ip/43.243.73.167) | - | - | High
+227 | [44.211.217.70](https://vuldb.com/ip/44.211.217.70) | ec2-44-211-217-70.compute-1.amazonaws.com | - | Medium
+228 | [44.219.227.178](https://vuldb.com/ip/44.219.227.178) | ec2-44-219-227-178.compute-1.amazonaws.com | - | Medium
+229 | [45.8.145.113](https://vuldb.com/ip/45.8.145.113) | vm4265040.stark-industries.solutions | - | High
+230 | [45.11.181.30](https://vuldb.com/ip/45.11.181.30) | - | - | High
+231 | [45.11.181.156](https://vuldb.com/ip/45.11.181.156) | - | - | High
+232 | [45.12.2.233](https://vuldb.com/ip/45.12.2.233) | HB832huo.KetoLogy.com | - | High
+233 | [45.14.247.89](https://vuldb.com/ip/45.14.247.89) | vm2121607.stark-industries.solutions | - | High
+234 | [45.32.136.109](https://vuldb.com/ip/45.32.136.109) | 45.32.136.109.vultrusercontent.com | - | Medium
+235 | [45.33.122.33](https://vuldb.com/ip/45.33.122.33) | 45-33-122-33.ip.linodeusercontent.com | - | High
+236 | [45.38.42.190](https://vuldb.com/ip/45.38.42.190) | - | - | High
+237 | [45.45.217.148](https://vuldb.com/ip/45.45.217.148) | - | - | High
+238 | [45.45.218.216](https://vuldb.com/ip/45.45.218.216) | aonecarpetandfloor.com | - | High
+239 | [45.55.70.10](https://vuldb.com/ip/45.55.70.10) | - | - | High
+240 | [45.55.203.19](https://vuldb.com/ip/45.55.203.19) | - | - | High
+241 | [45.58.184.140](https://vuldb.com/ip/45.58.184.140) | customer.sharktech.net | - | High
+242 | [45.59.112.9](https://vuldb.com/ip/45.59.112.9) | - | - | High
+243 | [45.61.166.149](https://vuldb.com/ip/45.61.166.149) | - | - | High
+244 | [45.66.228.169](https://vuldb.com/ip/45.66.228.169) | - | - | High
+245 | [45.66.230.72](https://vuldb.com/ip/45.66.230.72) | - | - | High
+246 | [45.66.231.11](https://vuldb.com/ip/45.66.231.11) | - | - | High
+247 | [45.67.229.93](https://vuldb.com/ip/45.67.229.93) | vm2547366.stark-industries.solutions | - | High
+248 | [45.74.10.14](https://vuldb.com/ip/45.74.10.14) | - | - | High
+249 | [45.74.10.160](https://vuldb.com/ip/45.74.10.160) | - | - | High
+250 | [45.74.16.118](https://vuldb.com/ip/45.74.16.118) | - | - | High
+251 | [45.74.16.138](https://vuldb.com/ip/45.74.16.138) | - | - | High
+252 | [45.74.16.152](https://vuldb.com/ip/45.74.16.152) | - | - | High
+253 | [45.74.16.202](https://vuldb.com/ip/45.74.16.202) | - | - | High
+254 | [45.76.61.214](https://vuldb.com/ip/45.76.61.214) | 45.76.61.214.vultrusercontent.com | - | Medium
+255 | [45.76.87.78](https://vuldb.com/ip/45.76.87.78) | 45.76.87.78.vultrusercontent.com | - | Medium
+256 | [45.76.188.227](https://vuldb.com/ip/45.76.188.227) | 45.76.188.227.vultrusercontent.com | - | Medium
+257 | [45.77.140.9](https://vuldb.com/ip/45.77.140.9) | 45.77.140.9.vultrusercontent.com | - | Medium
+258 | [45.77.146.136](https://vuldb.com/ip/45.77.146.136) | 45.77.146.136.vultrusercontent.com | - | Medium
+259 | [45.77.170.174](https://vuldb.com/ip/45.77.170.174) | 45.77.170.174.vultrusercontent.com | - | Medium
+260 | [45.77.254.142](https://vuldb.com/ip/45.77.254.142) | 45.77.254.142.vultrusercontent.com | - | Medium
+261 | [45.79.191.168](https://vuldb.com/ip/45.79.191.168) | 45-79-191-168.ip.linodeusercontent.com | - | High
+262 | [45.79.214.249](https://vuldb.com/ip/45.79.214.249) | 45-79-214-249.ip.linodeusercontent.com | - | High
+263 | [45.80.158.118](https://vuldb.com/ip/45.80.158.118) | 45.80.158.118.powered.by.rdp.sh | - | High
+264 | [45.80.158.238](https://vuldb.com/ip/45.80.158.238) | 45.80.158.238.powered.by.rdp.sh | - | High
+265 | [45.81.39.149](https://vuldb.com/ip/45.81.39.149) | - | - | High
+266 | [45.81.115.141](https://vuldb.com/ip/45.81.115.141) | ip.count6.labas-group.net | - | High
+267 | [45.81.224.129](https://vuldb.com/ip/45.81.224.129) | vm4792021.52ssd.had.wf | - | High
+268 | [45.82.70.104](https://vuldb.com/ip/45.82.70.104) | vm4785181.1nvme.had.wf | - | High
+269 | [45.83.31.74](https://vuldb.com/ip/45.83.31.74) | - | - | High
+270 | [45.83.31.204](https://vuldb.com/ip/45.83.31.204) | - | - | High
+271 | [45.83.143.163](https://vuldb.com/ip/45.83.143.163) | vm3969263.stark-industries.solutions | - | High
+272 | [45.87.80.164](https://vuldb.com/ip/45.87.80.164) | - | - | High
+273 | [45.87.153.107](https://vuldb.com/ip/45.87.153.107) | cyberbadger.site | - | High
+274 | [45.88.76.89](https://vuldb.com/ip/45.88.76.89) | 45-88-76-89.netherlands-2.vps.ac | - | High
+275 | [45.88.79.168](https://vuldb.com/ip/45.88.79.168) | vm4857351.1nvme.had.wf | - | High
+276 | [45.88.88.58](https://vuldb.com/ip/45.88.88.58) | - | - | High
+277 | [45.88.88.78](https://vuldb.com/ip/45.88.88.78) | - | - | High
+278 | [45.88.91.120](https://vuldb.com/ip/45.88.91.120) | - | - | High
+279 | [45.88.105.148](https://vuldb.com/ip/45.88.105.148) | 45-88-105-148.netherlands-2.vps.ac | - | High
+280 | [45.88.186.66](https://vuldb.com/ip/45.88.186.66) | - | - | High
+281 | [45.88.186.129](https://vuldb.com/ip/45.88.186.129) | - | - | High
+282 | [45.89.247.153](https://vuldb.com/ip/45.89.247.153) | - | - | High
+283 | [45.91.200.43](https://vuldb.com/ip/45.91.200.43) | 45-91-200-43.netherlands-2.vps.ac | - | High
+284 | [45.91.201.250](https://vuldb.com/ip/45.91.201.250) | 45-91-201-250.netherlands-2.vps.ac | - | High
+285 | [45.92.1.37](https://vuldb.com/ip/45.92.1.37) | - | - | High
+286 | [45.93.201.92](https://vuldb.com/ip/45.93.201.92) | - | - | High
+287 | [45.94.31.48](https://vuldb.com/ip/45.94.31.48) | - | - | High
+288 | [45.94.31.85](https://vuldb.com/ip/45.94.31.85) | - | - | High
+289 | [45.94.31.89](https://vuldb.com/ip/45.94.31.89) | - | - | High
+290 | [45.94.31.93](https://vuldb.com/ip/45.94.31.93) | - | - | High
+291 | [45.94.31.179](https://vuldb.com/ip/45.94.31.179) | - | - | High
+292 | [45.94.31.191](https://vuldb.com/ip/45.94.31.191) | - | - | High
+293 | [45.95.42.238](https://vuldb.com/ip/45.95.42.238) | - | - | High
+294 | [45.125.66.45](https://vuldb.com/ip/45.125.66.45) | srv-45-125-66-45.minehost.eu | - | High
+295 | [45.126.125.227](https://vuldb.com/ip/45.126.125.227) | - | - | High
+296 | [45.128.96.116](https://vuldb.com/ip/45.128.96.116) | - | - | High
+297 | [45.128.233.99](https://vuldb.com/ip/45.128.233.99) | - | - | High
+298 | [45.130.145.30](https://vuldb.com/ip/45.130.145.30) | - | - | High
+299 | [45.130.229.139](https://vuldb.com/ip/45.130.229.139) | srv870177.hstgr.cloud | - | High
+300 | [45.131.2.163](https://vuldb.com/ip/45.131.2.163) | host-45.131.2.163.dehost.com.tr | - | High
+301 | [45.131.2.192](https://vuldb.com/ip/45.131.2.192) | host-45.131.2.192.dehost.com.tr | - | High
+302 | [45.132.181.170](https://vuldb.com/ip/45.132.181.170) | vdsturkiye.com | - | High
+303 | [45.133.36.153](https://vuldb.com/ip/45.133.36.153) | dgn.keyubu.com | - | High
+304 | [45.133.251.1](https://vuldb.com/ip/45.133.251.1) | - | - | High
+305 | [45.134.13.237](https://vuldb.com/ip/45.134.13.237) | - | - | High
+306 | [45.134.26.33](https://vuldb.com/ip/45.134.26.33) | - | - | High
+307 | [45.134.39.5](https://vuldb.com/ip/45.134.39.5) | 5.39.134.45.in-addr.arpa | - | High
+308 | [45.136.6.100](https://vuldb.com/ip/45.136.6.100) | - | - | High
+309 | [45.137.68.29](https://vuldb.com/ip/45.137.68.29) | - | - | High
+310 | [45.138.16.58](https://vuldb.com/ip/45.138.16.58) | 45.138.16.58.powered.by.rdp.sh | - | High
+311 | [45.138.16.161](https://vuldb.com/ip/45.138.16.161) | - | - | High
+312 | [45.138.16.225](https://vuldb.com/ip/45.138.16.225) | 45.138.16.225.powered.by.rdp.sh | - | High
+313 | [45.138.16.249](https://vuldb.com/ip/45.138.16.249) | tor-exit-node.powered.by.rdp.sh | - | High
+314 | [45.139.199.175](https://vuldb.com/ip/45.139.199.175) | host-45-139-199-175.olfedns.com | - | High
+315 | [45.141.85.181](https://vuldb.com/ip/45.141.85.181) | - | - | High
+316 | [45.141.85.216](https://vuldb.com/ip/45.141.85.216) | - | - | High
+317 | [45.141.149.186](https://vuldb.com/ip/45.141.149.186) | kaves.net | - | High
+318 | [45.141.233.43](https://vuldb.com/ip/45.141.233.43) | - | - | High
+319 | [45.141.233.47](https://vuldb.com/ip/45.141.233.47) | - | - | High
+320 | [45.141.233.64](https://vuldb.com/ip/45.141.233.64) | - | - | High
+321 | [45.141.233.103](https://vuldb.com/ip/45.141.233.103) | - | - | High
+322 | [45.141.233.171](https://vuldb.com/ip/45.141.233.171) | - | - | High
+323 | [45.141.233.172](https://vuldb.com/ip/45.141.233.172) | - | - | High
+324 | [45.143.4.73](https://vuldb.com/ip/45.143.4.73) | 45-143-4-73.dehost.com.tr | - | High
+325 | [45.144.52.189](https://vuldb.com/ip/45.144.52.189) | 113704.h2.nexus | - | High
+326 | [45.144.53.255](https://vuldb.com/ip/45.144.53.255) | - | - | High
+327 | [45.145.42.229](https://vuldb.com/ip/45.145.42.229) | - | - | High
+328 | [45.146.166.58](https://vuldb.com/ip/45.146.166.58) | - | - | High
+329 | [45.146.253.150](https://vuldb.com/ip/45.146.253.150) | - | - | High
+330 | [45.147.248.240](https://vuldb.com/ip/45.147.248.240) | - | - | High
+331 | [45.148.28.83](https://vuldb.com/ip/45.148.28.83) | - | - | High
+332 | [45.149.241.15](https://vuldb.com/ip/45.149.241.15) | - | - | High
+333 | [45.149.241.43](https://vuldb.com/ip/45.149.241.43) | - | - | High
+334 | [45.149.241.78](https://vuldb.com/ip/45.149.241.78) | - | - | High
+335 | [45.149.241.113](https://vuldb.com/ip/45.149.241.113) | - | - | High
+336 | [45.149.241.241](https://vuldb.com/ip/45.149.241.241) | - | - | High
+337 | [45.150.33.77](https://vuldb.com/ip/45.150.33.77) | obsceneworm.aeza.network | - | High
+338 | [45.150.34.112](https://vuldb.com/ip/45.150.34.112) | - | - | High
+339 | [45.150.34.120](https://vuldb.com/ip/45.150.34.120) | - | - | High
+340 | [45.150.34.163](https://vuldb.com/ip/45.150.34.163) | - | - | High
+341 | [45.150.34.182](https://vuldb.com/ip/45.150.34.182) | - | - | High
+342 | [45.150.34.183](https://vuldb.com/ip/45.150.34.183) | - | - | High
+343 | [45.150.34.198](https://vuldb.com/ip/45.150.34.198) | - | - | High
+344 | [45.150.65.142](https://vuldb.com/ip/45.150.65.142) | vm1859016.stark-industries.solutions | - | High
+345 | [45.151.62.158](https://vuldb.com/ip/45.151.62.158) | 47829.ip-ptr.tech | - | High
+346 | [45.154.98.11](https://vuldb.com/ip/45.154.98.11) | 45.154.98.11.powered.by.rdp.sh | - | High
+347 | [45.154.98.29](https://vuldb.com/ip/45.154.98.29) | - | - | High
+348 | [45.154.98.70](https://vuldb.com/ip/45.154.98.70) | 45.154.98.70.powered.by.rdp.sh | - | High
+349 | [45.156.25.186](https://vuldb.com/ip/45.156.25.186) | - | - | High
+350 | [45.156.87.7](https://vuldb.com/ip/45.156.87.7) | hosted-by.vmheaven.io | - | High
+351 | [45.158.14.11](https://vuldb.com/ip/45.158.14.11) | 45-158-14-11.hostlab.net.tr | - | High
+352 | [45.159.220.54](https://vuldb.com/ip/45.159.220.54) | vmi2065598.contaboserver.net | - | High
+353 | [45.200.148.13](https://vuldb.com/ip/45.200.148.13) | - | - | High
+354 | [45.200.148.209](https://vuldb.com/ip/45.200.148.209) | - | - | High
+355 | [45.200.149.122](https://vuldb.com/ip/45.200.149.122) | - | - | High
+356 | [45.200.149.141](https://vuldb.com/ip/45.200.149.141) | - | - | High
+357 | [45.202.32.96](https://vuldb.com/ip/45.202.32.96) | - | - | High
+358 | [45.202.35.104](https://vuldb.com/ip/45.202.35.104) | - | - | High
+359 | [45.204.193.80](https://vuldb.com/ip/45.204.193.80) | - | - | High
+360 | [45.204.218.173](https://vuldb.com/ip/45.204.218.173) | - | - | High
+361 | [45.207.194.33](https://vuldb.com/ip/45.207.194.33) | - | - | High
+362 | [45.207.197.14](https://vuldb.com/ip/45.207.197.14) | - | - | High
+363 | [45.207.212.9](https://vuldb.com/ip/45.207.212.9) | - | - | High
+364 | [45.207.212.81](https://vuldb.com/ip/45.207.212.81) | - | - | High
+365 | [45.207.212.160](https://vuldb.com/ip/45.207.212.160) | - | - | High
+366 | [45.221.64.110](https://vuldb.com/ip/45.221.64.110) | - | - | High
+367 | [46.28.44.28](https://vuldb.com/ip/46.28.44.28) | - | - | High
+368 | [46.29.239.26](https://vuldb.com/ip/46.29.239.26) | - | - | High
+369 | [46.137.207.240](https://vuldb.com/ip/46.137.207.240) | ec2-46-137-207-240.ap-southeast-1.compute.amazonaws.com | - | Medium
+370 | ... | ... | ... | ...
 
-There are 1458 more IOC items available. Please use our online service to access the data.
+There are 1476 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -395,14 +396,9 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-24, CWE-425 | Path Traversal | High
-2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059 | CWE-88, CWE-94 | Argument Injection | High
-4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-5 | T1068 | CWE-250, CWE-264, CWE-266, CWE-269, CWE-274, CWE-284 | Execution with Unnecessary Privileges | High
-6 | ... | ... | ... | ...
-
-There are 20 more TTP items available. Please use our online service to access the data.
+1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+2 | T1068 | CWE-269 | Execution with Unnecessary Privileges | High
+3 | T1202 | CWE-78 | Command Shell in Externally Accessible Directory | High
 
 ## IOA - Indicator of Attack
 
@@ -410,137 +406,9 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/add-pass.php` | High
-2 | File | `/addclient1.php` | High
-3 | File | `/addProduct.php` | High
-4 | File | `/addQuestion.php` | High
-5 | File | `/addvehicle.php` | High
-6 | File | `/add_dealerrequest.php` | High
-7 | File | `/add_deductions.php` | High
-8 | File | `/add_judge.php` | High
-9 | File | `/add_reserve.php` | High
-10 | File | `/adm/index.php` | High
-11 | File | `/admin-inbox.php` | High
-12 | File | `/admin/` | Low
-13 | File | `/admin/?page=system_info/contact_info` | High
-14 | File | `/admin/action/edit_chicken.php` | High
-15 | File | `/admin/add-category.php` | High
-16 | File | `/admin/add-customer-services.php` | High
-17 | File | `/admin/add-subadmin.php` | High
-18 | File | `/admin/addadvertisement.php` | High
-19 | File | `/admin/add_student.php` | High
-20 | File | `/admin/admin-profile.php` | High
-21 | File | `/admin/admin_user.php` | High
-22 | File | `/admin/ajax.php?action=delete_user` | High
-23 | File | `/admin/ajax_represent.php` | High
-24 | File | `/admin/app/profile_crud.php` | High
-25 | File | `/admin/approve_reservation.php` | High
-26 | File | `/admin/assets/` | High
-27 | File | `/admin/assets/plugins/DataTables/media/unit_testing/templates/dymanic_table.php` | High
-28 | File | `/admin/booking-search.php` | High
-29 | File | `/admin/book_add.php` | High
-30 | File | `/admin/bwdates-request-report-details.php` | High
-31 | File | `/admin/carousels/save` | High
-32 | File | `/admin/category.php` | High
-33 | File | `/admin/category_row.php` | High
-34 | File | `/admin/changeimage.php` | High
-35 | File | `/admin/changeimage1.php` | High
-36 | File | `/admin/checkout_query.php` | High
-37 | File | `/admin/combo.php` | High
-38 | File | `/admin/config_ISCGroupNoCache.php` | High
-39 | File | `/admin/config_time_sync.php` | High
-40 | File | `/admin/Create_category.php` | High
-41 | File | `/admin/delete-appointment.php` | High
-42 | File | `/admin/delete-row.php` | High
-43 | File | `/admin/deletedoctor.php` | High
-44 | File | `/admin/delete_account.php` | High
-45 | File | `/admin/delete_bloodGroup.php` | High
-46 | File | `/admin/department.php` | High
-47 | File | `/admin/edit-card-detail.php` | High
-48 | File | `/admin/edit-directory.php` | High
-49 | File | `/admin/forgot-password.php` | High
-50 | File | `/Admin/Http/Controllers/FileManagerController.php` | High
-51 | File | `/admin/index.php` | High
-52 | File | `/admin/index.php/datafile/download` | High
-53 | File | `/admin/inquiries/view_inquiry.php` | High
-54 | File | `/admin/login.php` | High
-55 | File | `/admin/manage-directory.php` | High
-56 | File | `/admin/manage-users.php` | High
-57 | File | `/admin/manage_movie.php` | High
-58 | File | `/admin/network/diag_pinginterface` | High
-59 | File | `/Admin/News.php` | High
-60 | File | `/admin/operations/booking.php` | High
-61 | File | `/admin/payment_save.php` | High
-62 | File | `/admin/profile.php` | High
-63 | File | `/admin/property-details.php` | High
-64 | File | `/admin/read.php?mudi=announContent` | High
-65 | File | `/admin/regester.php` | High
-66 | File | `/admin/services/manage_service.php` | High
-67 | File | `/admin/students/view_details.php` | High
-68 | File | `/admin/update-progress.php` | High
-69 | File | `/admin/update_room.php` | High
-70 | File | `/admin/user/index.php` | High
-71 | File | `/admin/userbuilderdelete.php` | High
-72 | File | `/admin/usersettingdel.php` | High
-73 | File | `/admin/v1/blog/edit` | High
-74 | File | `/admin/view-member-report.php` | High
-75 | File | `/admin/view_all_posts.php` | High
-76 | File | `/admin/voters_add.php` | High
-77 | File | `/admin?do=admin:user:editPost` | High
-78 | File | `/adminFile/upload` | High
-79 | File | `/adminpanel/admin/query/deleteCourseExe.php` | High
-80 | File | `/adminpanel/admin/query/deleteQuestionExe.php` | High
-81 | File | `/admin_paylog.php` | High
-82 | File | `/adposition/queryAll` | High
-83 | File | `/adpweb/a/base/barcodeDetail/` | High
-84 | File | `/adpweb/a/ica/api/service/rfa/testService` | High
-85 | File | `/agent/profile/edit` | High
-86 | File | `/ajax.php` | Medium
-87 | File | `/ajax.php?action=delete_member` | High
-88 | File | `/ajax.php?action=delete_plan` | High
-89 | File | `/ajax.php?action=save_membership` | High
-90 | File | `/ajax.php?action=save_package` | High
-91 | File | `/ajax.php?action=save_user` | High
-92 | File | `/ajax.php?Ajax=GetModal_Sensor_Graph` | High
-93 | File | `/ajax/chpwd.php` | High
-94 | File | `/all_student.php` | High
-95 | File | `/api/admin/system/store/order/list` | High
-96 | File | `/api/controllers/admin/app/AppController.php` | High
-97 | File | `/api/course/enroll-course` | High
-98 | File | `/api/deploy/upload` | High
-99 | File | `/Api/FileUploadApi.ashx` | High
-100 | File | `/api/process.php` | High
-101 | File | `/api/system/dashboard/getCount` | High
-102 | File | `/api/v1/bait/set` | High
-103 | File | `/api/v2/categories` | High
-104 | File | `/api/v2/schema` | High
-105 | File | `/api/wizard/getsyncpppoecfg` | High
-106 | File | `/app-api/v1/members/openid/` | High
-107 | File | `/app/action/add_staff.php` | High
-108 | File | `/app/api/v1/openvpn.py` | High
-109 | File | `/application/index/controller/Icon.php` | High
-110 | File | `/application/index/controller/Screen.php` | High
-111 | File | `/appointment.php` | High
-112 | File | `/apps/guests/register/` | High
-113 | File | `/apps/meteor/app/irc/server/servers/RFC2813/parseMessage.js` | High
-114 | File | `/apps/system/services/role_menu.go` | High
-115 | File | `/assetsGroupReport/fixedAssetsList.j%73p` | High
-116 | File | `/auth.asp` | Medium
-117 | File | `/Auth.php` | Medium
-118 | File | `/auth/orderQuery` | High
-119 | File | `/auth/userkey/logout.php` | High
-120 | File | `/b2b-supermarket/catalog/all-products` | High
-121 | File | `/backend/api/buscarUsuarioByDenuncia.php` | High
-122 | File | `/bbs/scrap_popin_update/qa/` | High
-123 | File | `/bilal final/edit_stud.php` | High
-124 | File | `/blog/comment` | High
-125 | File | `/boafrm/formMapDelDevice` | High
-126 | File | `/boafrm/formOneKeyAccessButton` | High
-127 | File | `/boafrm/formParentControl` | High
-128 | File | `/boafrm/formSysTel` | High
-129 | ... | ... | ...
-
-There are 1143 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+1 | File | `/cgi-bin/wireless.cgi` | High
+2 | File | `src/decode.c` | Medium
+3 | Argument | `wlan_conf/Channel/skiplist/ieee_80211h` | High
 
 ## References
 
@@ -868,6 +736,7 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://search.censys.io/hosts/47.128.64.139
 * https://search.censys.io/hosts/47.128.167.206
 * https://search.censys.io/hosts/49.51.202.217
+* https://search.censys.io/hosts/51.77.66.14
 * https://search.censys.io/hosts/51.79.182.113
 * https://search.censys.io/hosts/51.79.190.129
 * https://search.censys.io/hosts/51.79.196.122
@@ -1187,6 +1056,7 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://search.censys.io/hosts/91.92.255.76
 * https://search.censys.io/hosts/91.92.255.80
 * https://search.censys.io/hosts/91.92.255.110
+* https://search.censys.io/hosts/91.99.200.235
 * https://search.censys.io/hosts/91.103.252.97
 * https://search.censys.io/hosts/91.103.253.107+91.103.253.107.sslip.io
 * https://search.censys.io/hosts/91.107.122.180
@@ -1728,6 +1598,7 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://search.censys.io/hosts/185.93.69.149
 * https://search.censys.io/hosts/185.95.156.22
 * https://search.censys.io/hosts/185.100.157.17
+* https://search.censys.io/hosts/185.100.157.29
 * https://search.censys.io/hosts/185.100.157.85
 * https://search.censys.io/hosts/185.100.157.87
 * https://search.censys.io/hosts/185.100.157.188
@@ -2025,6 +1896,7 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://search.censys.io/hosts/217.114.43.105
 * https://search.censys.io/hosts/217.114.43.131
 * https://search.censys.io/hosts/217.197.107.103
+* https://tajapps.com/research/hook.html
 * https://threatfox.abuse.ch
 * https://twitter.com/BlueowlIOC/status/1735564395051446587
 * https://urlscan.io/result/019aeae3-3fb5-7365-9da3-d310e4e71a83
@@ -2047,9 +1919,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

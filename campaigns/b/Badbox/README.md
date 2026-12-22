@@ -30,12 +30,12 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [103.145.58.236](https://vuldb.com/ip/103.145.58.236) | - | [BADBOX](https://vuldb.com/actor/badbox) | High
-2 | [139.162.36.224](https://vuldb.com/ip/139.162.36.224) | 139-162-36-224.ip.linodeusercontent.com | [Unknown](https://vuldb.com/actor/unknown) | High
-3 | [139.162.40.221](https://vuldb.com/ip/139.162.40.221) | 139-162-40-221.ip.linodeusercontent.com | [Unknown](https://vuldb.com/actor/unknown) | High
+1 | [98.98.71.19](https://vuldb.com/ip/98.98.71.19) | - | [BADBOX](https://vuldb.com/actor/badbox) | High
+2 | [98.98.71.20](https://vuldb.com/ip/98.98.71.20) | - | [BADBOX](https://vuldb.com/actor/badbox) | High
+3 | [103.145.58.236](https://vuldb.com/ip/103.145.58.236) | - | [BADBOX](https://vuldb.com/actor/badbox) | High
 4 | ... | ... | ... | ...
 
-There are 4 more IOC items available. Please use our online service to access the data.
+There are 9 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -67,13 +67,14 @@ ID | Type | Indicator | Confidence
 9 | File | `/forum/away.php` | High
 10 | ... | ... | ...
 
-There are 75 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 78 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
 The following list contains _external sources_ which discuss the campaign and the associated activities:
 
 * https://censys.com/de/unpacking-the-badbox-botnet/
+* https://github.com/deepfield/public-research/blob/main/ipmoyu/report.md
 * https://www.bitsight.com/blog/badbox-botnet-back
 
 ## Literature

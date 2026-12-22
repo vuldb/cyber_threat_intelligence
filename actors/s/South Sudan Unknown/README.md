@@ -1,16 +1,16 @@
 # South Sudan Unknown - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [South Sudan Unknown](https://vuldb.com/?actor.south_sudan_unknown). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [South Sudan Unknown](https://vuldb.com/actor/south_sudan_unknown). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.south_sudan_unknown](https://vuldb.com/?actor.south_sudan_unknown)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/south_sudan_unknown](https://vuldb.com/actor/south_sudan_unknown)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with South Sudan Unknown:
 
-* [US](https://vuldb.com/?country.us)
-* [UA](https://vuldb.com/?country.ua)
-* [GB](https://vuldb.com/?country.gb)
+* [US](https://vuldb.com/country/us)
+* [UA](https://vuldb.com/country/ua)
+* [GB](https://vuldb.com/country/gb)
 * ...
 
 There are 43 more country items available. Please use our online service to access the data.
@@ -21,37 +21,37 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [38.43.72.0](https://vuldb.com/?ip.38.43.72.0) | - | - | High
-2 | [41.72.221.0](https://vuldb.com/?ip.41.72.221.0) | - | - | High
-3 | [41.79.24.0](https://vuldb.com/?ip.41.79.24.0) | - | - | High
-4 | [41.79.120.0](https://vuldb.com/?ip.41.79.120.0) | - | - | High
-5 | [41.84.208.0](https://vuldb.com/?ip.41.84.208.0) | - | - | High
-6 | [41.84.212.0](https://vuldb.com/?ip.41.84.212.0) | - | - | High
-7 | [41.138.240.0](https://vuldb.com/?ip.41.138.240.0) | - | - | High
-8 | [41.138.242.0](https://vuldb.com/?ip.41.138.242.0) | - | - | High
-9 | [41.138.244.0](https://vuldb.com/?ip.41.138.244.0) | - | - | High
-10 | [41.138.248.0](https://vuldb.com/?ip.41.138.248.0) | - | - | High
-11 | [41.173.18.0](https://vuldb.com/?ip.41.173.18.0) | - | - | High
-12 | [41.194.112.0](https://vuldb.com/?ip.41.194.112.0) | - | - | High
-13 | [41.207.97.0](https://vuldb.com/?ip.41.207.97.0) | - | - | High
-14 | [41.207.99.0](https://vuldb.com/?ip.41.207.99.0) | - | - | High
-15 | [41.207.108.0](https://vuldb.com/?ip.41.207.108.0) | - | - | High
-16 | [41.207.122.0](https://vuldb.com/?ip.41.207.122.0) | - | - | High
-17 | [41.207.126.0](https://vuldb.com/?ip.41.207.126.0) | - | - | High
-18 | [41.220.248.0](https://vuldb.com/?ip.41.220.248.0) | - | - | High
-19 | [41.222.72.0](https://vuldb.com/?ip.41.222.72.0) | - | - | High
-20 | [45.12.70.209](https://vuldb.com/?ip.45.12.70.209) | choir.globalhilive.com | - | High
-21 | [45.12.71.209](https://vuldb.com/?ip.45.12.71.209) | - | - | High
-22 | [45.148.27.0](https://vuldb.com/?ip.45.148.27.0) | - | - | High
-23 | [46.36.203.151](https://vuldb.com/?ip.46.36.203.151) | - | - | High
-24 | [46.36.203.152](https://vuldb.com/?ip.46.36.203.152) | - | - | High
-25 | [46.36.203.160](https://vuldb.com/?ip.46.36.203.160) | - | - | High
-26 | [62.56.138.0](https://vuldb.com/?ip.62.56.138.0) | - | - | High
-27 | [62.56.151.0](https://vuldb.com/?ip.62.56.151.0) | - | - | High
-28 | [62.56.218.0](https://vuldb.com/?ip.62.56.218.0) | - | - | High
-29 | [62.56.242.0](https://vuldb.com/?ip.62.56.242.0) | - | - | High
-30 | [62.56.242.83](https://vuldb.com/?ip.62.56.242.83) | - | - | High
-31 | [77.70.158.0](https://vuldb.com/?ip.77.70.158.0) | - | - | High
+1 | [38.43.72.0](https://vuldb.com/ip/38.43.72.0) | - | - | High
+2 | [41.72.221.0](https://vuldb.com/ip/41.72.221.0) | - | - | High
+3 | [41.79.24.0](https://vuldb.com/ip/41.79.24.0) | - | - | High
+4 | [41.79.120.0](https://vuldb.com/ip/41.79.120.0) | - | - | High
+5 | [41.84.208.0](https://vuldb.com/ip/41.84.208.0) | - | - | High
+6 | [41.84.212.0](https://vuldb.com/ip/41.84.212.0) | - | - | High
+7 | [41.138.240.0](https://vuldb.com/ip/41.138.240.0) | - | - | High
+8 | [41.138.242.0](https://vuldb.com/ip/41.138.242.0) | - | - | High
+9 | [41.138.244.0](https://vuldb.com/ip/41.138.244.0) | - | - | High
+10 | [41.138.248.0](https://vuldb.com/ip/41.138.248.0) | - | - | High
+11 | [41.173.18.0](https://vuldb.com/ip/41.173.18.0) | - | - | High
+12 | [41.194.112.0](https://vuldb.com/ip/41.194.112.0) | - | - | High
+13 | [41.207.97.0](https://vuldb.com/ip/41.207.97.0) | - | - | High
+14 | [41.207.99.0](https://vuldb.com/ip/41.207.99.0) | - | - | High
+15 | [41.207.108.0](https://vuldb.com/ip/41.207.108.0) | - | - | High
+16 | [41.207.122.0](https://vuldb.com/ip/41.207.122.0) | - | - | High
+17 | [41.207.126.0](https://vuldb.com/ip/41.207.126.0) | - | - | High
+18 | [41.220.248.0](https://vuldb.com/ip/41.220.248.0) | - | - | High
+19 | [41.222.72.0](https://vuldb.com/ip/41.222.72.0) | - | - | High
+20 | [45.12.70.209](https://vuldb.com/ip/45.12.70.209) | choir.globalhilive.com | - | High
+21 | [45.12.71.209](https://vuldb.com/ip/45.12.71.209) | - | - | High
+22 | [45.148.27.0](https://vuldb.com/ip/45.148.27.0) | - | - | High
+23 | [46.36.203.151](https://vuldb.com/ip/46.36.203.151) | - | - | High
+24 | [46.36.203.152](https://vuldb.com/ip/46.36.203.152) | - | - | High
+25 | [46.36.203.160](https://vuldb.com/ip/46.36.203.160) | - | - | High
+26 | [62.56.138.0](https://vuldb.com/ip/62.56.138.0) | - | - | High
+27 | [62.56.151.0](https://vuldb.com/ip/62.56.151.0) | - | - | High
+28 | [62.56.218.0](https://vuldb.com/ip/62.56.218.0) | - | - | High
+29 | [62.56.242.0](https://vuldb.com/ip/62.56.242.0) | - | - | High
+30 | [62.56.242.83](https://vuldb.com/ip/62.56.242.83) | - | - | High
+31 | [77.70.158.0](https://vuldb.com/ip/77.70.158.0) | - | - | High
 32 | ... | ... | ... | ...
 
 There are 122 more IOC items available. Please use our online service to access the data.
@@ -131,9 +131,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

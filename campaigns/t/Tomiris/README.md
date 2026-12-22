@@ -1,19 +1,19 @@
 # Tomiris - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the campaign known as _Tomiris_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the campaign known as _Tomiris_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor](https://vuldb.com/?actor)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Tomiris:
 
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* [CN](https://vuldb.com/?country.cn)
+* [US](https://vuldb.com/country/us)
+* [RU](https://vuldb.com/country/ru)
+* [CN](https://vuldb.com/country/cn)
 * ...
 
-There are 10 more country items available. Please use our online service to access the data.
+There are 11 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -21,8 +21,8 @@ These _actors_ are associated with Tomiris or other actors linked to the campaig
 
 ID | Actor | Confidence
 -- | ----- | ----------
-1 | [Nobelium](https://vuldb.com/?actor.nobelium) | High
-2 | [Tomiris](https://vuldb.com/?actor.tomiris) | High
+1 | [Nobelium](https://vuldb.com/actor/nobelium) | High
+2 | [Tomiris](https://vuldb.com/actor/tomiris) | High
 
 ## IOC - Indicator of Compromise
 
@@ -30,14 +30,14 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [51.195.68.217](https://vuldb.com/?ip.51.195.68.217) | time1.lyhuao.com | [Tomiris](https://vuldb.com/?actor.tomiris) | High
-2 | [62.113.114.209](https://vuldb.com/?ip.62.113.114.209) | v2966299.hosted-by-vdsina.ru | [Tomiris](https://vuldb.com/?actor.tomiris) | High
-3 | [62.113.115.89](https://vuldb.com/?ip.62.113.115.89) | v2991219.hosted-by-vdsina.ru | [Tomiris](https://vuldb.com/?actor.tomiris) | High
-4 | [64.7.199.193](https://vuldb.com/?ip.64.7.199.193) | - | [Tomiris](https://vuldb.com/?actor.tomiris) | High
-5 | [77.232.39.47](https://vuldb.com/?ip.77.232.39.47) | v1043789.macloud.host | [Tomiris](https://vuldb.com/?actor.tomiris) | High
-6 | [77.232.42.107](https://vuldb.com/?ip.77.232.42.107) | v1045389.macloud.host | [Tomiris](https://vuldb.com/?actor.tomiris) | High
-7 | [78.128.112.209](https://vuldb.com/?ip.78.128.112.209) | ip-112-209.4vendeta.com | [Tomiris](https://vuldb.com/?actor.tomiris) | High
-8 | [82.115.223.78](https://vuldb.com/?ip.82.115.223.78) | - | [Tomiris](https://vuldb.com/?actor.tomiris) | High
+1 | [51.195.68.217](https://vuldb.com/ip/51.195.68.217) | time1.lyhuao.com | [Tomiris](https://vuldb.com/actor/tomiris) | High
+2 | [62.113.114.209](https://vuldb.com/ip/62.113.114.209) | v2966299.hosted-by-vdsina.ru | [Tomiris](https://vuldb.com/actor/tomiris) | High
+3 | [62.113.115.89](https://vuldb.com/ip/62.113.115.89) | v2991219.hosted-by-vdsina.ru | [Tomiris](https://vuldb.com/actor/tomiris) | High
+4 | [64.7.199.193](https://vuldb.com/ip/64.7.199.193) | - | [Tomiris](https://vuldb.com/actor/tomiris) | High
+5 | [77.232.39.47](https://vuldb.com/ip/77.232.39.47) | v1043789.macloud.host | [Tomiris](https://vuldb.com/actor/tomiris) | High
+6 | [77.232.42.107](https://vuldb.com/ip/77.232.42.107) | v1045389.macloud.host | [Tomiris](https://vuldb.com/actor/tomiris) | High
+7 | [78.128.112.209](https://vuldb.com/ip/78.128.112.209) | ip-112-209.4vendeta.com | [Tomiris](https://vuldb.com/actor/tomiris) | High
+8 | [82.115.223.78](https://vuldb.com/ip/82.115.223.78) | - | [Tomiris](https://vuldb.com/actor/tomiris) | High
 9 | ... | ... | ... | ...
 
 There are 32 more IOC items available. Please use our online service to access the data.
@@ -110,9 +110,9 @@ The following list contains _external sources_ which discuss the campaign and th
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

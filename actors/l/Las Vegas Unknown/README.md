@@ -8,9 +8,12 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Las Vegas Unknown:
 
-* [US](https://vuldb.com/country/us)
 * [CN](https://vuldb.com/country/cn)
-* [PT](https://vuldb.com/country/pt)
+* [US](https://vuldb.com/country/us)
+* [DE](https://vuldb.com/country/de)
+* ...
+
+There are 1 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -149,9 +152,9 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+1 | T1202 | CWE-78 | Command Shell in Externally Accessible Directory | High
 2 | T1505 | CWE-89 | SQL Injection | High
-3 | T1552 | CWE-521 | Credentials Management | High
+3 | T1548.002 | CWE-285 | Improper Authorization | High
 4 | ... | ... | ... | ...
 
 There are 1 more TTP items available. Please use our online service to access the data.
@@ -163,11 +166,11 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/Admin/additems.php` | High
-2 | File | `/spip.php` | Medium
-3 | File | `suggest-category.php` | High
+2 | File | `/login/index.php` | High
+3 | File | `/usr/bin/webmgnt` | High
 4 | ... | ... | ...
 
-There are 4 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 5 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

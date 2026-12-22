@@ -101,10 +101,9 @@ ID | Type | Indicator | Confidence
 41 | File | `AdminViewError/AdminAddadmin` | High
 42 | File | `agentdisplay.php` | High
 43 | File | `appserv/main.php` | High
-44 | File | `auction.cgi` | Medium
-45 | ... | ... | ...
+44 | ... | ... | ...
 
-There are 385 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 383 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

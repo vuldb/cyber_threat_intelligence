@@ -16,8 +16,11 @@ The following _campaigns_ are known and can be associated with APT34:
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with APT34:
 
 * [US](https://vuldb.com/country/us)
+* [RS](https://vuldb.com/country/rs)
 * [NL](https://vuldb.com/country/nl)
-* [CO](https://vuldb.com/country/co)
+* ...
+
+There are 1 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -52,13 +55,13 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22 | Path Traversal | High
+1 | T1006 | CWE-22, CWE-23 | Path Traversal | High
 2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 3 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
 4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 5 | ... | ... | ... | ...
 
-There are 14 more TTP items available. Please use our online service to access the data.
+There are 15 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -74,43 +77,44 @@ ID | Type | Indicator | Confidence
 6 | File | `/admin/editsite.php` | High
 7 | File | `/admin/edit_activity_query.php` | High
 8 | File | `/admin/expenses.php` | High
-9 | File | `/admin/modules/lesson/index.php` | High
-10 | File | `/admin/quesadd.php` | High
-11 | File | `/admin/system/variableList.do` | High
-12 | File | `/admin/system/variableSave.do` | High
-13 | File | `/Administrator/PHP/AdminAddUser.php` | High
-14 | File | `/Administrator/PHP/AdminViewSongs.php` | High
-15 | File | `/api/jobs` | Medium
-16 | File | `/app/checkout/delete.php` | High
-17 | File | `/app/checkout/update.php` | High
-18 | File | `/app/complaint.php` | High
-19 | File | `/app/Jobs/Util/Import.php` | High
-20 | File | `/app/register.php?action=reg` | High
-21 | File | `/application/admin/logic/FilemanagerLogic.php` | High
-22 | File | `/base/safe_setting/` | High
-23 | File | `/blog/bContent/save` | High
-24 | File | `/boaform/formSamba` | High
-25 | File | `/boafrm/formWsc` | High
-26 | File | `/cgi-bin/cstecgi.cgi` | High
-27 | File | `/cgi-bin/imode_alldata.php` | High
-28 | File | `/cgi-bin/time_machine.cgi` | High
-29 | File | `/cgi/timepro.cgi` | High
-30 | File | `/contact_us.php` | High
-31 | File | `/controller.php?action=add` | High
-32 | File | `/controller/api/Room.php` | High
-33 | File | `/curvus2/signup.php` | High
-34 | File | `/customer_details.php` | High
-35 | File | `/data/pbootcms.db` | High
-36 | File | `/dayrui/Fcms/Init.php` | High
-37 | File | `/detail.php` | Medium
-38 | File | `/enroll.php` | Medium
-39 | File | `/equipment/get_Information` | High
-40 | File | `/form137.php` | Medium
-41 | File | `/fort/login/edit_pwd_mall` | High
-42 | File | `/fort/trust/version/common/common.jsp` | High
-43 | ... | ... | ...
+9 | File | `/admin/index.php` | High
+10 | File | `/admin/modules/lesson/index.php` | High
+11 | File | `/admin/quesadd.php` | High
+12 | File | `/admin/system/variableList.do` | High
+13 | File | `/admin/system/variableSave.do` | High
+14 | File | `/Administrator/PHP/AdminAddUser.php` | High
+15 | File | `/Administrator/PHP/AdminViewSongs.php` | High
+16 | File | `/api/jobs` | Medium
+17 | File | `/app/checkout/delete.php` | High
+18 | File | `/app/checkout/update.php` | High
+19 | File | `/app/complaint.php` | High
+20 | File | `/app/Jobs/Util/Import.php` | High
+21 | File | `/app/register.php?action=reg` | High
+22 | File | `/application/admin/logic/FilemanagerLogic.php` | High
+23 | File | `/base/safe_setting/` | High
+24 | File | `/blog/bContent/save` | High
+25 | File | `/boaform/formSamba` | High
+26 | File | `/boafrm/formWsc` | High
+27 | File | `/cgi-bin/cstecgi.cgi` | High
+28 | File | `/cgi-bin/imode_alldata.php` | High
+29 | File | `/cgi-bin/time_machine.cgi` | High
+30 | File | `/cgi/timepro.cgi` | High
+31 | File | `/contact_us.php` | High
+32 | File | `/controller.php?action=add` | High
+33 | File | `/controller/api/Room.php` | High
+34 | File | `/curvus2/signup.php` | High
+35 | File | `/customer_details.php` | High
+36 | File | `/data/pbootcms.db` | High
+37 | File | `/dayrui/Fcms/Init.php` | High
+38 | File | `/detail.php` | Medium
+39 | File | `/enroll.php` | Medium
+40 | File | `/equipment/get_Information` | High
+41 | File | `/form137.php` | Medium
+42 | File | `/fort/login/edit_pwd_mall` | High
+43 | File | `/fort/trust/version/common/common.jsp` | High
+44 | ... | ... | ...
 
-There are 371 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 384 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -134,7 +138,7 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License

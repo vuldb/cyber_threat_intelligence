@@ -35,11 +35,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-22 | Path Traversal | High
-2 | T1059 | CWE-94 | Argument Injection | High
-3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+3 | T1059 | CWE-94 | Argument Injection | High
 4 | ... | ... | ... | ...
 
-There are 11 more TTP items available. Please use our online service to access the data.
+There are 14 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -58,19 +58,21 @@ ID | Type | Indicator | Confidence
 9 | File | `/admin/request-received-bydonar.php` | High
 10 | File | `/admin/tasks` | Medium
 11 | File | `/admin/user/controller.php` | High
-12 | File | `/adv_dhcps.php` | High
-13 | File | `/ajax.php?action=save_user` | High
-14 | File | `/api/login/auth` | High
-15 | File | `/boafrm/formIpQoS` | High
-16 | File | `/boafrm/formWlSiteSurvey` | High
-17 | File | `/book/searchByPage` | High
-18 | File | `/bsms_ci/index.php/user/edit_user/` | High
-19 | File | `/cgi-bin/cstecgi.cgi` | High
-20 | File | `/class/edit/edit` | High
-21 | File | `/com/esafenet/servlet/client/DecryptApplicationService.java` | High
-22 | ... | ... | ...
+12 | File | `/admin79f2ec220c7e.php?c=api&m=demo&name=mobile` | High
+13 | File | `/adv_dhcps.php` | High
+14 | File | `/ajax.php?action=save_user` | High
+15 | File | `/api/esps` | Medium
+16 | File | `/api/login/auth` | High
+17 | File | `/api/v1/vdeskintegration/saml/user/createorupdate` | High
+18 | File | `/boafrm/formIpQoS` | High
+19 | File | `/boafrm/formWlSiteSurvey` | High
+20 | File | `/book/searchByPage` | High
+21 | File | `/bsms_ci/index.php/user/edit_user/` | High
+22 | File | `/cgi-bin/cstecgi.cgi` | High
+23 | File | `/class/edit/edit` | High
+24 | ... | ... | ...
 
-There are 184 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 200 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -84,7 +86,7 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License

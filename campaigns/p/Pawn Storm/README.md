@@ -9,11 +9,11 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Pawn Storm:
 
 * [VN](https://vuldb.com/country/vn)
-* [AR](https://vuldb.com/country/ar)
-* [GR](https://vuldb.com/country/gr)
+* [DE](https://vuldb.com/country/de)
+* [BG](https://vuldb.com/country/bg)
 * ...
 
-There are 2 more country items available. Please use our online service to access the data.
+There are 3 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -54,11 +54,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-21, CWE-22, CWE-23, CWE-24, CWE-26 | Path Traversal | High
-2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
-3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-4 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
-5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+1 | T1006 | CWE-21, CWE-22 | Path Traversal | High
+2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+3 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
+4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+5 | T1068 | CWE-250, CWE-264, CWE-266, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
 6 | ... | ... | ... | ...
 
 There are 21 more TTP items available. Please use our online service to access the data.
@@ -69,86 +69,60 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `../mtd/Config/Sha1Account1` | High
-2 | File | `/#ProductSerie/view/` | High
-3 | File | `/account.php?q=quiz&step=2` | High
-4 | File | `/Adm/OperatorStop` | High
-5 | File | `/admin/add-customer.php` | High
-6 | File | `/admin/add_room.php` | High
-7 | File | `/admin/admin-profile.php` | High
-8 | File | `/admin/blood/update/B+.php` | High
-9 | File | `/admin/booking-details.php` | High
-10 | File | `/admin/booking_report.php` | High
-11 | File | `/admin/categories/manage_category.php` | High
-12 | File | `/admin/departments/manage_department.php` | High
-13 | File | `/admin/edit-services.php` | High
-14 | File | `/admin/edit_subject.php` | High
-15 | File | `/admin/friend_link/delete` | High
-16 | File | `/admin/general-setting` | High
-17 | File | `/admin/generalsettings.php` | High
-18 | File | `/admin/getallarticleinfo` | High
-19 | File | `/admin/list_crl_conf` | High
-20 | File | `/admin/list_resource_icon.php?action=delete` | High
-21 | File | `/admin/Member/index.html` | High
-22 | File | `/admin/php/crud.php` | High
-23 | File | `/admin/process_category_add.php` | High
-24 | File | `/Admin/sporttype.php` | High
-25 | File | `/admin/student.php` | High
-26 | File | `/admin/students.php` | High
-27 | File | `/admin/SysModule/upload/ajaxmodel/upload/uploadfilepath/sysmodule_1` | High
-28 | File | `/admin/update-clients.php` | High
-29 | File | `/admin/upload.php` | High
-30 | File | `/admin/user.php` | High
-31 | File | `/admin/user/index.php?view=edit` | High
-32 | File | `/admin/view_payorder.php` | High
-33 | File | `/Administrator/PHP/AdminUpdateUser.php` | High
-34 | File | `/admin_class.php` | High
-35 | File | `/adms/admin/?page=vehicles/sell_vehicle` | High
-36 | File | `/adpweb/a/sys/office/treeData` | High
-37 | File | `/agenttrayicon` | High
-38 | File | `/ajax.php?action=read_msg` | High
-39 | File | `/ajax.php?action=save_category` | High
-40 | File | `/ajax.php?action=update_account` | High
-41 | File | `/api/auditPublishing/get` | High
-42 | File | `/api/v1/payment/withdraw/review?action=approve` | High
-43 | File | `/api/v2/events` | High
-44 | File | `/app/ajax/sell_return_data.php` | High
-45 | File | `/app/fax/fax_view.php` | High
-46 | File | `/app/xml_cdr/xml_cdr_details.php` | High
-47 | File | `/application/index/controller/Databasesource.php` | High
-48 | File | `/approve_lawyer.php` | High
-49 | File | `/apps/system/api/user.go` | High
-50 | File | `/bbdms/admin/update-contactinfo.php` | High
-51 | File | `/bin/ate` | Medium
-52 | File | `/bin/httpd` | Medium
-53 | File | `/boafrm/formDebugDiagnosticRun` | High
-54 | File | `/boafrm/formFilter` | High
-55 | File | `/boafrm/formSysLog` | High
-56 | File | `/brightmail/setting/compliance/DlpConnectFlow$view.flo` | High
-57 | File | `/C6/Jhsoft.Web.departments/GetTreeDate.aspx` | High
-58 | File | `/callrec/audio.jsp` | High
-59 | File | `/cart.php` | Medium
-60 | File | `/catalog/all-products` | High
-61 | File | `/CDGServer3/UserAjax` | High
-62 | File | `/cgi-bin/adm.cgi` | High
-63 | File | `/cgi-bin/cgiServer.exx` | High
-64 | File | `/cgi-bin/cstecgi.cgi` | High
-65 | File | `/cgi-bin/firewall.cgi` | High
-66 | File | `/cgi-bin/hd_config.cgi` | High
-67 | File | `/cgi-bin/lighttpd.cgi` | High
-68 | File | `/cgi-bin/widget_api.cgi` | High
-69 | File | `/cgi-bin/wlogin.cgi` | High
-70 | File | `/classes/Master.php?f=delete_product` | High
-71 | File | `/classes/Master.php?f=save_inquiry` | High
-72 | File | `/classes/Users.php?f=save` | High
-73 | File | `/ClickAndBanexDemo/admin/admin_dblayers.asp` | High
-74 | File | `/cms/classes/Users.php?f=delete_client` | High
-75 | File | `/config/myfield/test.php` | High
-76 | File | `/contact.php` | Medium
-77 | File | `/crm/WeiXinApp/marketing/index.php?module=Users&action=getActionList` | High
-78 | ... | ... | ...
+1 | File | `/admin#themes` | High
+2 | File | `/admin.php` | Medium
+3 | File | `/admin/?page=bike` | High
+4 | File | `/admin/about-us.php` | High
+5 | File | `/admin/article.php?a=mod` | High
+6 | File | `/admin/change-image.php` | High
+7 | File | `/admin/contact-us.php` | High
+8 | File | `/admin/controller/student_controller.php` | High
+9 | File | `/admin/delete-user.php` | High
+10 | File | `/Admin/mode.php` | High
+11 | File | `/admin/patient_action.php` | High
+12 | File | `/admin/plugin.php` | High
+13 | File | `/admin/product/combinations/update` | High
+14 | File | `/admin/singlelogin.php?submit=1` | High
+15 | File | `/adminPage/www/addOver` | High
+16 | File | `/admin_class.php` | High
+17 | File | `/admin_ping.htm` | High
+18 | File | `/adposition/queryAll` | High
+19 | File | `/ample/app/action/edit_product.php` | High
+20 | File | `/api/agents` | Medium
+21 | File | `/api/esps` | Medium
+22 | File | `/api/log` | Medium
+23 | File | `/api/products_handler.php?action=save` | High
+24 | File | `/api/server/shutdown` | High
+25 | File | `/api/v1/askPMI` | High
+26 | File | `/api/v2/serve/awel/flow/import` | High
+27 | File | `/App/Tpl/Admin/Default/Channel/index.html.Attackers` | High
+28 | File | `/authz/users` | Medium
+29 | File | `/bidnow.php` | Medium
+30 | File | `/book_edit_do.html` | High
+31 | File | `/BRS_top.html` | High
+32 | File | `/c6/Jhsoft.Web.projectmanage/TaskManage/AddTask.aspx/?Type=add` | High
+33 | File | `/cart.php` | Medium
+34 | File | `/cgi-bin/cstecgi.cgi` | High
+35 | File | `/cgi-bin/dispatcher.cgi` | High
+36 | File | `/cgi-bin/logs_smtp.cgi` | High
+37 | File | `/cgi-bin/mainfunction.cgi` | High
+38 | File | `/cgi-bin/mainfunction.cgi/uploadlangs` | High
+39 | File | `/cgi-bin/uplinkeditor.cgi` | High
+40 | File | `/cgi/iux_set.cgi` | High
+41 | File | `/cgi/timepro.cgi` | High
+42 | File | `/client/api/json/v2/nfareports/compareReport` | High
+43 | File | `/cluster/local/config` | High
+44 | File | `/cms/collect/getPages` | High
+45 | File | `/customer/` | Medium
+46 | File | `/download/` | Medium
+47 | File | `/edit-photo` | Medium
+48 | File | `/en-US/static/` | High
+49 | File | `/etc/emDaemon/mosquitto.conf` | High
+50 | File | `/etc/shadow` | Medium
+51 | File | `/EXCU_SHELL` | Medium
+52 | ... | ... | ...
 
-There are 687 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 451 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

@@ -15,7 +15,6 @@ The following _campaigns_ are known and can be associated with Ramnit:
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Ramnit:
 
 * [CN](https://vuldb.com/country/cn)
-* [US](https://vuldb.com/country/us)
 
 ## IOC - Indicator of Compromise
 
@@ -109,7 +108,7 @@ ID | Technique | Weakness | Description | Confidence
 3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 4 | ... | ... | ... | ...
 
-There are 13 more TTP items available. Please use our online service to access the data.
+There are 11 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -124,10 +123,9 @@ ID | Type | Indicator | Confidence
 5 | File | `/admin/login.php` | High
 6 | File | `/admin/network/ajax_getChannelList` | High
 7 | File | `/admin/operations/travellers.php` | High
-8 | File | `/adpweb/a/sys/office/treeData` | High
-9 | ... | ... | ...
+8 | ... | ... | ...
 
-There are 65 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 61 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

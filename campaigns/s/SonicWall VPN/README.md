@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [ES](https://vuldb.com/country/es)
 * ...
 
-There are 13 more country items available. Please use our online service to access the data.
+There are 14 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -46,7 +46,8 @@ ID | Technique | Weakness | Description | Confidence
 1 | T1006 | CWE-22, CWE-24 | Path Traversal | High
 2 | T1040 | CWE-294 | Authentication Bypass by Capture-replay | High
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-4 | ... | ... | ... | ...
+4 | T1059 | CWE-94 | Argument Injection | High
+5 | ... | ... | ... | ...
 
 There are 14 more TTP items available. Please use our online service to access the data.
 
@@ -65,36 +66,39 @@ ID | Type | Indicator | Confidence
 7 | File | `/admin/ajax.php?action=delete_cart` | High
 8 | File | `/admin/create_product.php` | High
 9 | File | `/admin/emp-profile-avatar.php` | High
-10 | File | `/admin/SysModule/upload/ajaxmodel/upload/uploadfilepath/sysmodule_1` | High
-11 | File | `/ajax.php?action=delete_tenant` | High
-12 | File | `/animalsadd.php` | High
-13 | File | `/api/authentication/login` | High
-14 | File | `/apiadmin/upload/attach` | High
-15 | File | `/artist-display.php` | High
-16 | File | `/backend/admin/his_admin_register_patient.php` | High
-17 | File | `/billing/test_accesscodelogin.php` | High
-18 | File | `/boafrm/formParentControl` | High
-19 | File | `/cgi-bin/nas_sharing.cgi` | High
-20 | File | `/cgi-bin/p1_ftpserver.php` | High
-21 | File | `/cgi-bin/supervisor/PwdGrp.cgi` | High
-22 | File | `/cgi-bin/tosei_kikai.php` | High
-23 | File | `/classes/Master.php` | High
-24 | File | `/classes/profile.class.php` | High
-25 | File | `/classes/SystemSettings.php?f=update_settings` | High
-26 | File | `/conf/app.conf` | High
-27 | File | `/control/register_case.php` | High
-28 | File | `/daily-task-report.php` | High
-29 | File | `/edit/server` | Medium
-30 | File | `/foms/routers/place-order.php` | High
-31 | File | `/forum/away.php` | High
-32 | File | `/freelist_main.php` | High
-33 | File | `/goform/AdvSetWrlsafeset` | High
-34 | File | `/goform/formSetPassword` | High
-35 | File | `/goform/SetIpBind` | High
-36 | File | `/goform/WrlclientSet` | High
-37 | ... | ... | ...
+10 | File | `/admin/freelist_main.php` | High
+11 | File | `/admin/SysModule/upload/ajaxmodel/upload/uploadfilepath/sysmodule_1` | High
+12 | File | `/AFLplusplus/tsMuxer_prev/tsMuxer/hevc.cpp` | High
+13 | File | `/ajax.php?action=delete_tenant` | High
+14 | File | `/ample/app/action/edit_product.php` | High
+15 | File | `/animalsadd.php` | High
+16 | File | `/api/authentication/login` | High
+17 | File | `/apiadmin/upload/attach` | High
+18 | File | `/artist-display.php` | High
+19 | File | `/auth/keycloak/authorize` | High
+20 | File | `/backend/admin/his_admin_register_patient.php` | High
+21 | File | `/billing/test_accesscodelogin.php` | High
+22 | File | `/boafrm/formParentControl` | High
+23 | File | `/ccm/calendar/view_event` | High
+24 | File | `/cgi-bin/nas_sharing.cgi` | High
+25 | File | `/cgi-bin/p1_ftpserver.php` | High
+26 | File | `/cgi-bin/supervisor/PwdGrp.cgi` | High
+27 | File | `/cgi-bin/tosei_kikai.php` | High
+28 | File | `/classes/Login.php` | High
+29 | File | `/classes/Master.php` | High
+30 | File | `/classes/profile.class.php` | High
+31 | File | `/classes/SystemSettings.php?f=update_settings` | High
+32 | File | `/conf/app.conf` | High
+33 | File | `/control/register_case.php` | High
+34 | File | `/daily-task-report.php` | High
+35 | File | `/drug_recommender/Admin/edit_user.php` | High
+36 | File | `/edit/server` | Medium
+37 | File | `/foms/routers/place-order.php` | High
+38 | File | `/forum/away.php` | High
+39 | File | `/freelist_main.php` | High
+40 | ... | ... | ...
 
-There are 318 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 349 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

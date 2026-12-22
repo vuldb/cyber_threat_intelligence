@@ -10,10 +10,10 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [US](https://vuldb.com/country/us)
 * [CN](https://vuldb.com/country/cn)
-* [ID](https://vuldb.com/country/id)
+* [RU](https://vuldb.com/country/ru)
 * ...
 
-There are 27 more country items available. Please use our online service to access the data.
+There are 28 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -40,14 +40,15 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-23, CWE-24, CWE-44 | Path Traversal | High
-2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
-4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-5 | T1068 | CWE-250, CWE-264, CWE-266, CWE-269, CWE-271, CWE-284 | Execution with Unnecessary Privileges | High
-6 | ... | ... | ... | ...
+1 | T1006 | CWE-22, CWE-24, CWE-44 | Path Traversal | High
+2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
+3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+4 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
+5 | T1059.007 | CWE-79, CWE-80, CWE-87 | Basic Cross Site Scripting | High
+6 | T1068 | CWE-250, CWE-264, CWE-266, CWE-269, CWE-271, CWE-284 | Execution with Unnecessary Privileges | High
+7 | ... | ... | ... | ...
 
-There are 21 more TTP items available. Please use our online service to access the data.
+There are 22 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -57,61 +58,79 @@ ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `.FBCIndex` | Medium
 2 | File | `.git/` | Low
-3 | File | `/admin-cp/menus` | High
-4 | File | `/admin/Add%20notice/add%20notice.php` | High
-5 | File | `/Admin/changepassword.php` | High
-6 | File | `/admin/fields/manage_field.php` | High
-7 | File | `/admin/index.php` | High
-8 | File | `/admin/index2.html` | High
-9 | File | `/admin/login.php` | High
-10 | File | `/admin/manage_academic.php` | High
-11 | File | `/admin/upload.php` | High
-12 | File | `/admin/user/user-move-run.php` | High
-13 | File | `/adminapi/system/crud` | High
-14 | File | `/ajax_city.php` | High
-15 | File | `/analysisProject/pagingQueryData` | High
-16 | File | `/api/baskets/{name}` | High
-17 | File | `/api/snapshots/` | High
-18 | File | `/api/sys/login` | High
-19 | File | `/api/upload.php` | High
-20 | File | `/api/wizard/getWifiNeighbour` | High
-21 | File | `/application/index/controller/Databasesource.php` | High
-22 | File | `/ari/asterisk/variable` | High
-23 | File | `/assetsGroupReport/fixedAssetsList.j%73p` | High
-24 | File | `/backend/register.php` | High
-25 | File | `/blog` | Low
-26 | File | `/boaform/getASPdata/formFirewall` | High
-27 | File | `/boafrm/formParentControl` | High
-28 | File | `/category/order/hits/copyright/46/finish/1/list/1` | High
-29 | File | `/CDGServer3/logManagement/backupLogDetail.jsp` | High
-30 | File | `/cgi-bin/cstecgi.cgi` | High
-31 | File | `/cgi-bin/cstecgi.cgi?action=exportOvpn&type=user` | High
-32 | File | `/cgi-bin/download_config.cgi` | High
-33 | File | `/cgi-bin/sessions/get-temp-file` | High
-34 | File | `/cgi-bin/wlogin.cgi` | High
-35 | File | `/change-password.php` | High
-36 | File | `/client/manage/ourphp_out.php` | High
-37 | File | `/config/config.json` | High
-38 | File | `/control/register_case.php` | High
-39 | File | `/control/WANIPConnection` | High
-40 | File | `/debug/pprof` | Medium
-41 | File | `/delete.php` | Medium
-42 | File | `/display/map` | Medium
-43 | File | `/Doc/deleteDoc.do` | High
-44 | File | `/dottie.js` | Medium
-45 | File | `/dtale/chart-data/1` | High
-46 | File | `/Employer/EditProfile.php` | High
-47 | File | `/forgot-password.php` | High
-48 | File | `/fort/portal_login` | High
-49 | File | `/forum/away.php` | High
-50 | File | `/goform/apPortalPhoneAuth` | High
-51 | File | `/goform/setcfm` | High
-52 | File | `/HNAP1` | Low
-53 | File | `/includes/get_message_ajax.php` | High
-54 | File | `/index.php?menu=asterisk_cli` | High
-55 | ... | ... | ...
+3 | File | `/?r=recruit/resume/edit&op=status` | High
+4 | File | `/admin-cp/menus` | High
+5 | File | `/admin/?page=product/manage_product&id=2` | High
+6 | File | `/admin/Add%20notice/add%20notice.php` | High
+7 | File | `/admin/Add%20notice/batch-notice.php` | High
+8 | File | `/admin/add-subcategory.php` | High
+9 | File | `/admin/add_course.php` | High
+10 | File | `/admin/admin-profile.php` | High
+11 | File | `/admin/admin_running.php` | High
+12 | File | `/admin/appointment_action.php` | High
+13 | File | `/admin/booking-bwdates-reports-details.php` | High
+14 | File | `/admin/bookings/view_details.php` | High
+15 | File | `/Admin/changepassword.php` | High
+16 | File | `/admin/code/tce_edit_group.php` | High
+17 | File | `/admin/curriculum/view_curriculum.php` | High
+18 | File | `/admin/deleteproduct.php` | High
+19 | File | `/admin/delete_account.php` | High
+20 | File | `/admin/edit-course.php` | High
+21 | File | `/admin/edit-products.php` | High
+22 | File | `/admin/forget-password.php` | High
+23 | File | `/admin/index.php` | High
+24 | File | `/admin/index2.html` | High
+25 | File | `/admin/login.php` | High
+26 | File | `/admin/pass-bwdates-reports-details.php` | High
+27 | File | `/admin/patient_action.php` | High
+28 | File | `/admin/post-avehical.php` | High
+29 | File | `/admin/process_login.php` | High
+30 | File | `/admin/save.php` | High
+31 | File | `/admin/search-report-details.php` | High
+32 | File | `/admin/settings/index.php?page=accounts` | High
+33 | File | `/admin/slide.php` | High
+34 | File | `/admin/user/user-move-run.php` | High
+35 | File | `/admin/violation_add.php?id=2` | High
+36 | File | `/adminapi/system/crud` | High
+37 | File | `/admin_cron.php` | High
+38 | File | `/ajax_city.php` | High
+39 | File | `/analysisProject/pagingQueryData` | High
+40 | File | `/api/research/agents.csv` | High
+41 | File | `/api/security/quick-setup` | High
+42 | File | `/api/snapshots/` | High
+43 | File | `/api/sys/login` | High
+44 | File | `/api/upload.php` | High
+45 | File | `/api/v2/armessages` | High
+46 | File | `/api/wizard/getBasicInfo` | High
+47 | File | `/api/wizard/getWifiNeighbour` | High
+48 | File | `/apiv1/` | Low
+49 | File | `/app/complaint.php` | High
+50 | File | `/application/index/controller/Databasesource.php` | High
+51 | File | `/assetsGroupReport/fixedAssetsList.j%73p` | High
+52 | File | `/attendancelist.php` | High
+53 | File | `/backend/register.php` | High
+54 | File | `/bloodrequest.php` | High
+55 | File | `/boaform/getASPdata/formFirewall` | High
+56 | File | `/boafrm/formParentControl` | High
+57 | File | `/branch_viewmore.php` | High
+58 | File | `/brand/queryAll` | High
+59 | File | `/category/order/hits/copyright/46/finish/1/list/1` | High
+60 | File | `/CDGServer3/logManagement/backupLogDetail.jsp` | High
+61 | File | `/CDGServer3/workflowE/useractivate/updateorg.jsp` | High
+62 | File | `/cgi-bin/cstecgi.cgi` | High
+63 | File | `/cgi-bin/cstecgi.cgi?action=exportOvpn&type=user` | High
+64 | File | `/cgi-bin/download_config.cgi` | High
+65 | File | `/cgi-bin/sessions/get-temp-file` | High
+66 | File | `/cgi-bin/upload.cgi` | High
+67 | File | `/cgi-bin/wlogin.cgi` | High
+68 | File | `/change-password.php` | High
+69 | File | `/checkuser.php` | High
+70 | File | `/client/manage/ourphp_out.php` | High
+71 | File | `/code` | Low
+72 | File | `/config/config.json` | High
+73 | ... | ... | ...
 
-There are 477 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 641 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

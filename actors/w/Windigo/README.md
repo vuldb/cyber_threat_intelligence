@@ -132,9 +132,10 @@ ID | Type | Indicator | Confidence
 75 | File | `/borrow.php` | Medium
 76 | File | `/browse.php` | Medium
 77 | File | `/cgi-bin/apkg_mgr.cgi` | High
-78 | ... | ... | ...
+78 | File | `/cgi-bin/cstecgi.cgi` | High
+79 | ... | ... | ...
 
-There are 689 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 695 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

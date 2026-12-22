@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [BR](https://vuldb.com/country/br)
 * ...
 
-There are 10 more country items available. Please use our online service to access the data.
+There are 11 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -62,18 +62,18 @@ ID | Type | Indicator | Confidence
 4 | File | `/Admin/InsertCategory.php` | High
 5 | File | `/admin/process_login.php` | High
 6 | File | `/admin/userScore_deal.php?mudi=del` | High
-7 | File | `/ajax/get_patient_history.php` | High
-8 | File | `/app/admin/controller/Upload.php` | High
-9 | File | `/boafrm/formVpnConfigSetup` | High
-10 | File | `/bwdates-reports-details.php?vid=2` | High
-11 | File | `/carManager/carUseDetailList.j%73p` | High
-12 | File | `/cgi-bin/cstecgi.cgi` | High
-13 | File | `/cgi-bin/nightled.cgi` | High
-14 | File | `/cgi-bin/webproc` | High
-15 | File | `/docarray/data/torch_dataset.py` | High
+7 | File | `/aim/storage/query.py` | High
+8 | File | `/ajax/get_patient_history.php` | High
+9 | File | `/app/admin/controller/Upload.php` | High
+10 | File | `/boafrm/formVpnConfigSetup` | High
+11 | File | `/bwdates-reports-details.php?vid=2` | High
+12 | File | `/carManager/carUseDetailList.j%73p` | High
+13 | File | `/cgi-bin/cstecgi.cgi` | High
+14 | File | `/cgi-bin/nightled.cgi` | High
+15 | File | `/cgi-bin/webproc` | High
 16 | ... | ... | ...
 
-There are 130 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 132 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

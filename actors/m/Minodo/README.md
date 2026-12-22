@@ -1,19 +1,19 @@
 # Minodo - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Minodo](https://vuldb.com/?actor.minodo). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Minodo](https://vuldb.com/actor/minodo). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.minodo](https://vuldb.com/?actor.minodo)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/minodo](https://vuldb.com/actor/minodo)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Minodo:
 
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* [RU](https://vuldb.com/?country.ru)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [RU](https://vuldb.com/country/ru)
 * ...
 
-There are 18 more country items available. Please use our online service to access the data.
+There are 19 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -21,10 +21,10 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.182.37.118](https://vuldb.com/?ip.5.182.37.118) | vps.hostry.com | - | High
-2 | [5.252.177.8](https://vuldb.com/?ip.5.252.177.8) | no-rdns.mivocloud.com | - | High
-3 | [5.252.177.15](https://vuldb.com/?ip.5.252.177.15) | no-rdns.mivocloud.com | - | High
-4 | [23.227.193.141](https://vuldb.com/?ip.23.227.193.141) | arthritisdocs.net | - | High
+1 | [5.182.37.118](https://vuldb.com/ip/5.182.37.118) | vps.hostry.com | - | High
+2 | [5.252.177.8](https://vuldb.com/ip/5.252.177.8) | no-rdns.mivocloud.com | - | High
+3 | [5.252.177.15](https://vuldb.com/ip/5.252.177.15) | no-rdns.mivocloud.com | - | High
+4 | [23.227.193.141](https://vuldb.com/ip/23.227.193.141) | arthritisdocs.net | - | High
 5 | ... | ... | ... | ...
 
 There are 17 more IOC items available. Please use our online service to access the data.
@@ -76,25 +76,25 @@ ID | Type | Indicator | Confidence
 24 | File | `/goform/L7Im` | Medium
 25 | File | `/h/autoSaveDraft` | High
 26 | File | `/h/calendar` | Medium
-27 | File | `/icingaweb2/navigation/add` | High
-28 | File | `/inc/extensions.php` | High
-29 | File | `/index.php` | Medium
-30 | File | `/mhds/clinic/view_details.php` | High
-31 | File | `/netflow/jspui/editProfile.jsp` | High
-32 | File | `/nova/bin/console` | High
-33 | File | `/nova/bin/detnet` | High
-34 | File | `/out.php` | Medium
-35 | File | `/php-sms/classes/Master.php?f=save_quote` | High
-36 | File | `/php/ping.php` | High
-37 | File | `/rapi/read_url` | High
-38 | File | `/req_password_user.php` | High
-39 | File | `/rom-0` | Low
-40 | File | `/scripts/unlock_tasks.php` | High
-41 | File | `/secure/QueryComponent!Default.jspa` | High
-42 | File | `/ServletAPI/accounts/login` | High
+27 | File | `/hr_soft/admin/Update_User.php` | High
+28 | File | `/icingaweb2/navigation/add` | High
+29 | File | `/inc/extensions.php` | High
+30 | File | `/index.php` | Medium
+31 | File | `/mhds/clinic/view_details.php` | High
+32 | File | `/netflow/jspui/editProfile.jsp` | High
+33 | File | `/nova/bin/console` | High
+34 | File | `/nova/bin/detnet` | High
+35 | File | `/out.php` | Medium
+36 | File | `/php-sms/classes/Master.php?f=save_quote` | High
+37 | File | `/php/ping.php` | High
+38 | File | `/rapi/read_url` | High
+39 | File | `/req_password_user.php` | High
+40 | File | `/rom-0` | Low
+41 | File | `/scripts/unlock_tasks.php` | High
+42 | File | `/secure/QueryComponent!Default.jspa` | High
 43 | ... | ... | ...
 
-There are 369 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 374 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -107,9 +107,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

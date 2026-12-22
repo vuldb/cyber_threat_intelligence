@@ -21,8 +21,8 @@ There are 9 more campaign items available. Please use our online service to acce
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with APT28:
 
 * [US](https://vuldb.com/country/us)
+* [IT](https://vuldb.com/country/it)
 * [UA](https://vuldb.com/country/ua)
-* [DE](https://vuldb.com/country/de)
 * ...
 
 There are 3 more country items available. Please use our online service to access the data.
@@ -162,7 +162,7 @@ ID | Technique | Weakness | Description | Confidence
 3 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
 4 | ... | ... | ... | ...
 
-There are 7 more TTP items available. Please use our online service to access the data.
+There are 8 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -170,21 +170,23 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/?r=email/api/mark&op=delFromSend` | High
-2 | File | `/?r=report/api/getlist` | High
-3 | File | `/admin/info_deal.php` | High
-4 | File | `/admin/products/manage_product.php` | High
-5 | File | `/admin/subjects.php` | High
-6 | File | `/bilal final/edit_stud.php` | High
-7 | File | `/bilal final/login.php` | High
-8 | File | `/boafrm/formSysLog` | High
-9 | File | `/config/myfield/test.php` | High
-10 | File | `/dayrui/Fcms/View/system_log.html` | High
-11 | File | `/dayrui/My/Config/Install.txt` | High
-12 | File | `/dayrui/My/View/main.html` | High
-13 | ... | ... | ...
+1 | File | `.claude/settings.json` | High
+2 | File | `/?r=email/api/mark&op=delFromSend` | High
+3 | File | `/?r=report/api/getlist` | High
+4 | File | `/admin/info_deal.php` | High
+5 | File | `/admin/maintenance/manage_department.php` | High
+6 | File | `/admin/products/manage_product.php` | High
+7 | File | `/admin/subjects.php` | High
+8 | File | `/api/system/sys/dept/page` | High
+9 | File | `/appointment.php` | High
+10 | File | `/bilal final/edit_stud.php` | High
+11 | File | `/bilal final/login.php` | High
+12 | File | `/boafrm/formSysLog` | High
+13 | File | `/config/myfield/test.php` | High
+14 | File | `/dayrui/Fcms/View/system_log.html` | High
+15 | ... | ... | ...
 
-There are 104 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 123 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

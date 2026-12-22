@@ -8,8 +8,7 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Guam Unknown:
 
-* [CA](https://vuldb.com/country/ca)
-* [CN](https://vuldb.com/country/cn)
+* [GU](https://vuldb.com/country/gu)
 
 ## IOC - Indicator of Compromise
 
@@ -121,12 +120,7 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1059 | CWE-94 | Argument Injection | High
-2 | T1505 | CWE-89 | SQL Injection | High
-3 | T1600 | CWE-311, CWE-326 | Cryptographic Issues | High
-4 | ... | ... | ... | ...
-
-There are 1 more TTP items available. Please use our online service to access the data.
+1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
 
 ## IOA - Indicator of Attack
 
@@ -134,12 +128,8 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/monitor/cache/getnames` | High
-2 | File | `wallet.dat` | Medium
-3 | File | `\controller\Sitemap.php` | High
-4 | ... | ... | ...
-
-There are 2 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+1 | File | `admin/admin.php?action=users&mode=info&user=2` | High
+2 | Argument | `username` | Medium
 
 ## References
 

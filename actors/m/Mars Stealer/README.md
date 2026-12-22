@@ -1,19 +1,19 @@
 # Mars Stealer - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Mars Stealer](https://vuldb.com/?actor.mars_stealer). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Mars Stealer](https://vuldb.com/actor/mars_stealer). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.mars_stealer](https://vuldb.com/?actor.mars_stealer)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/mars_stealer](https://vuldb.com/actor/mars_stealer)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Mars Stealer:
 
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* [DE](https://vuldb.com/?country.de)
+* [US](https://vuldb.com/country/us)
+* [RU](https://vuldb.com/country/ru)
+* [DE](https://vuldb.com/country/de)
 * ...
 
-There are 21 more country items available. Please use our online service to access the data.
+There are 22 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -21,20 +21,20 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.45.84.214](https://vuldb.com/?ip.5.45.84.214) | - | - | High
-2 | [5.63.155.126](https://vuldb.com/?ip.5.63.155.126) | 5-63-155-126.cloudvps.regruhosting.ru | - | High
-3 | [5.181.80.130](https://vuldb.com/?ip.5.181.80.130) | ip-80-130-bullethost.net | - | High
-4 | [13.58.70.215](https://vuldb.com/?ip.13.58.70.215) | ec2-13-58-70-215.us-east-2.compute.amazonaws.com | - | Medium
-5 | [20.185.186.224](https://vuldb.com/?ip.20.185.186.224) | - | - | High
-6 | [23.239.9.184](https://vuldb.com/?ip.23.239.9.184) | 23-239-9-184.ip.linodeusercontent.com | - | High
-7 | [45.9.20.31](https://vuldb.com/?ip.45.9.20.31) | - | - | High
-8 | [45.67.230.47](https://vuldb.com/?ip.45.67.230.47) | vm718000.stark-industries.solutions | - | High
-9 | [45.77.112.250](https://vuldb.com/?ip.45.77.112.250) | 45.77.112.250.vultrusercontent.com | - | Medium
-10 | [45.140.147.99](https://vuldb.com/?ip.45.140.147.99) | vm716958.stark-industries.solutions | - | High
-11 | [62.3.12.9](https://vuldb.com/?ip.62.3.12.9) | zserg.ch | - | High
-12 | [62.113.99.76](https://vuldb.com/?ip.62.113.99.76) | - | - | High
-13 | [62.204.41.69](https://vuldb.com/?ip.62.204.41.69) | - | - | High
-14 | [62.204.41.70](https://vuldb.com/?ip.62.204.41.70) | - | - | High
+1 | [5.45.84.214](https://vuldb.com/ip/5.45.84.214) | - | - | High
+2 | [5.63.155.126](https://vuldb.com/ip/5.63.155.126) | 5-63-155-126.cloudvps.regruhosting.ru | - | High
+3 | [5.181.80.130](https://vuldb.com/ip/5.181.80.130) | ip-80-130-bullethost.net | - | High
+4 | [13.58.70.215](https://vuldb.com/ip/13.58.70.215) | ec2-13-58-70-215.us-east-2.compute.amazonaws.com | - | Medium
+5 | [20.185.186.224](https://vuldb.com/ip/20.185.186.224) | - | - | High
+6 | [23.239.9.184](https://vuldb.com/ip/23.239.9.184) | 23-239-9-184.ip.linodeusercontent.com | - | High
+7 | [45.9.20.31](https://vuldb.com/ip/45.9.20.31) | - | - | High
+8 | [45.67.230.47](https://vuldb.com/ip/45.67.230.47) | vm718000.stark-industries.solutions | - | High
+9 | [45.77.112.250](https://vuldb.com/ip/45.77.112.250) | 45.77.112.250.vultrusercontent.com | - | Medium
+10 | [45.140.147.99](https://vuldb.com/ip/45.140.147.99) | vm716958.stark-industries.solutions | - | High
+11 | [62.3.12.9](https://vuldb.com/ip/62.3.12.9) | zserg.ch | - | High
+12 | [62.113.99.76](https://vuldb.com/ip/62.113.99.76) | - | - | High
+13 | [62.204.41.69](https://vuldb.com/ip/62.204.41.69) | - | - | High
+14 | [62.204.41.70](https://vuldb.com/ip/62.204.41.70) | - | - | High
 15 | ... | ... | ... | ...
 
 There are 58 more IOC items available. Please use our online service to access the data.
@@ -106,30 +106,30 @@ ID | Type | Indicator | Confidence
 44 | File | `/cgi-bin/mainfunction.cgi/uploadlangs` | High
 45 | File | `/cgi-bin/nas_sharing.cgi` | High
 46 | File | `/cgi-bin/photocenter_mgr.cgi` | High
-47 | File | `/cgi-bin/webfile_mgr.cgi` | High
-48 | File | `/cgi-bin/wireless.cgi` | High
-49 | File | `/cgi-bin/wlogin.cgi` | High
-50 | File | `/classes/Master.php?f=save_inquiry` | High
-51 | File | `/classes/SystemSettings.php?f=update_settings` | High
-52 | File | `/com/esafenet/servlet/policy/HookWhiteListService.java` | High
-53 | File | `/control/register_case.php` | High
-54 | File | `/controllers/control.php` | High
-55 | File | `/core/tools/customblock.php` | High
-56 | File | `/covidtms/registered-user-testing.php` | High
-57 | File | `/cstecgi.cgi` | Medium
-58 | File | `/dashboard/add-service.php` | High
-59 | File | `/dashboard/updatelogo.php` | High
-60 | File | `/Default/Bd` | Medium
-61 | File | `/dm/dispatch/user/add` | High
-62 | File | `/download` | Medium
-63 | File | `/emap/devicePoint_addImgIco?hasSubsystem=true` | High
-64 | File | `/enrollment_edit1.php` | High
-65 | File | `/event/admin/?page=user/list` | High
-66 | File | `/face-recognition-php/facepay-master/camera.php` | High
-67 | File | `/filemanager/upload/drop` | High
+47 | File | `/cgi-bin/UploadCfg` | High
+48 | File | `/cgi-bin/webfile_mgr.cgi` | High
+49 | File | `/cgi-bin/wireless.cgi` | High
+50 | File | `/cgi-bin/wlogin.cgi` | High
+51 | File | `/classes/Master.php?f=save_inquiry` | High
+52 | File | `/classes/SystemSettings.php?f=update_settings` | High
+53 | File | `/com/esafenet/servlet/policy/HookWhiteListService.java` | High
+54 | File | `/control/register_case.php` | High
+55 | File | `/controllers/control.php` | High
+56 | File | `/core/tools/customblock.php` | High
+57 | File | `/covidtms/registered-user-testing.php` | High
+58 | File | `/cstecgi.cgi` | Medium
+59 | File | `/dashboard/add-service.php` | High
+60 | File | `/dashboard/updatelogo.php` | High
+61 | File | `/Default/Bd` | Medium
+62 | File | `/dm/dispatch/user/add` | High
+63 | File | `/download` | Medium
+64 | File | `/emap/devicePoint_addImgIco?hasSubsystem=true` | High
+65 | File | `/enrollment_edit1.php` | High
+66 | File | `/event/admin/?page=user/list` | High
+67 | File | `/face-recognition-php/facepay-master/camera.php` | High
 68 | ... | ... | ...
 
-There are 595 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 598 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -159,9 +159,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

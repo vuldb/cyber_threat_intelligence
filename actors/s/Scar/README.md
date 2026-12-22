@@ -1,16 +1,16 @@
 # Scar - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Scar](https://vuldb.com/?actor.scar). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Scar](https://vuldb.com/actor/scar). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.scar](https://vuldb.com/?actor.scar)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/scar](https://vuldb.com/actor/scar)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Scar:
 
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* [IT](https://vuldb.com/?country.it)
+* [US](https://vuldb.com/country/us)
+* [RU](https://vuldb.com/country/ru)
+* [IT](https://vuldb.com/country/it)
 
 ## IOC - Indicator of Compromise
 
@@ -18,11 +18,11 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [35.186.232.167](https://vuldb.com/?ip.35.186.232.167) | 167.232.186.35.bc.googleusercontent.com | - | Medium
-2 | [52.85.151.4](https://vuldb.com/?ip.52.85.151.4) | server-52-85-151-4.iad89.r.cloudfront.net | - | High
-3 | [52.85.151.59](https://vuldb.com/?ip.52.85.151.59) | server-52-85-151-59.iad89.r.cloudfront.net | - | High
-4 | [64.186.131.47](https://vuldb.com/?ip.64.186.131.47) | - | - | High
-5 | [67.228.31.225](https://vuldb.com/?ip.67.228.31.225) | e1.1f.e443.ip4.static.sl-reverse.com | - | High
+1 | [35.186.232.167](https://vuldb.com/ip/35.186.232.167) | 167.232.186.35.bc.googleusercontent.com | - | Medium
+2 | [52.85.151.4](https://vuldb.com/ip/52.85.151.4) | server-52-85-151-4.iad89.r.cloudfront.net | - | High
+3 | [52.85.151.59](https://vuldb.com/ip/52.85.151.59) | server-52-85-151-59.iad89.r.cloudfront.net | - | High
+4 | [64.186.131.47](https://vuldb.com/ip/64.186.131.47) | - | - | High
+5 | [67.228.31.225](https://vuldb.com/ip/67.228.31.225) | e1.1f.e443.ip4.static.sl-reverse.com | - | High
 6 | ... | ... | ... | ...
 
 There are 22 more IOC items available. Please use our online service to access the data.
@@ -66,9 +66,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

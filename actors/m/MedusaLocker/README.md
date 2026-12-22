@@ -1,19 +1,16 @@
 # MedusaLocker - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [MedusaLocker](https://vuldb.com/?actor.medusalocker). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [MedusaLocker](https://vuldb.com/actor/medusalocker). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.medusalocker](https://vuldb.com/?actor.medusalocker)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/medusalocker](https://vuldb.com/actor/medusalocker)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with MedusaLocker:
 
-* [IT](https://vuldb.com/?country.it)
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* ...
-
-There are 8 more country items available. Please use our online service to access the data.
+* [US](https://vuldb.com/country/us)
+* [PT](https://vuldb.com/country/pt)
+* [PL](https://vuldb.com/country/pl)
 
 ## IOC - Indicator of Compromise
 
@@ -21,11 +18,11 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [3.29.17.1](https://vuldb.com/?ip.3.29.17.1) | ec2-3-29-17-1.me-central-1.compute.amazonaws.com | - | Medium
-2 | [40.92.90.105](https://vuldb.com/?ip.40.92.90.105) | mail-vi1eur05olkn2105.outbound.protection.outlook.com | - | High
-3 | [45.146.164.141](https://vuldb.com/?ip.45.146.164.141) | - | - | High
-4 | [50.80.219.149](https://vuldb.com/?ip.50.80.219.149) | 50-80-219-149.client.mchsi.com | - | High
-5 | [84.38.189.52](https://vuldb.com/?ip.84.38.189.52) | wmw10.empresagozalez.miami | - | High
+1 | [3.29.17.1](https://vuldb.com/ip/3.29.17.1) | ec2-3-29-17-1.me-central-1.compute.amazonaws.com | - | Medium
+2 | [40.92.90.105](https://vuldb.com/ip/40.92.90.105) | mail-vi1eur05olkn2105.outbound.protection.outlook.com | - | High
+3 | [45.146.164.141](https://vuldb.com/ip/45.146.164.141) | - | - | High
+4 | [50.80.219.149](https://vuldb.com/ip/50.80.219.149) | 50-80-219-149.client.mchsi.com | - | High
+5 | [84.38.189.52](https://vuldb.com/ip/84.38.189.52) | wmw10.empresagozalez.miami | - | High
 6 | ... | ... | ... | ...
 
 There are 20 more IOC items available. Please use our online service to access the data.
@@ -36,13 +33,14 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-24 | Path Traversal | High
-2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
-3 | T1059 | CWE-94 | Argument Injection | High
-4 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-5 | ... | ... | ... | ...
+1 | T1006 | CWE-22, CWE-24, CWE-425 | Path Traversal | High
+2 | T1040 | CWE-294 | Authentication Bypass by Capture-replay | High
+3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+4 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
+5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+6 | ... | ... | ... | ...
 
-There are 16 more TTP items available. Please use our online service to access the data.
+There are 19 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -50,117 +48,162 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `../mtd/Config/Sha1Account1` | High
-2 | File | `/;/admin/role/edit` | High
-3 | File | `/?route=extension/live_search/module/live_search.searchresults` | High
-4 | File | `/academic-calendar` | High
-5 | File | `/account.php` | Medium
-6 | File | `/add-normal-ticket.php` | High
-7 | File | `/add-pig.php` | Medium
-8 | File | `/add-product.php` | High
-9 | File | `/addCatController.php` | High
-10 | File | `/addelidetails.php` | High
-11 | File | `/adding-exec.php` | High
-12 | File | `/add_achievement_details.php` | High
-13 | File | `/add_personal_details.php` | High
-14 | File | `/add_user.php` | High
-15 | File | `/adm/index.php` | High
-16 | File | `/admin.php?mod=brand&act=del` | High
-17 | File | `/admin/aboutus.php` | High
-18 | File | `/admin/add-ambulance.php` | High
-19 | File | `/admin/add-art-product.php` | High
-20 | File | `/admin/add-artist.php` | High
-21 | File | `/admin/add-customer-services.php` | High
-22 | File | `/admin/add-property.php` | High
-23 | File | `/admin/add-propertytype.php` | High
-24 | File | `/admin/add_student.php` | High
-25 | File | `/admin/admin-profile.php` | High
-26 | File | `/admin/admin_action.php` | High
-27 | File | `/admin/admin_football.php` | High
-28 | File | `/admin/ajax.php?action=login` | High
-29 | File | `/admin/all_users.php` | High
-30 | File | `/admin/app/profile_crud.php` | High
-31 | File | `/admin/article.php` | High
-32 | File | `/admin/article.php?action=upload_cover` | High
-33 | File | `/admin/auto-taxi-entry-detail.php` | High
-34 | File | `/admin/ballot_down.php` | High
-35 | File | `/admin/bookdate.php` | High
-36 | File | `/admin/booktime.php` | High
-37 | File | `/admin/candidates_add.php` | High
-38 | File | `/admin/categories/update` | High
-39 | File | `/admin/category.php` | High
-40 | File | `/admin/changeimage.php` | High
-41 | File | `/Admin/changepassword.php` | High
-42 | File | `/admin/chatroom.php` | High
-43 | File | `/admin/confirm.php` | High
-44 | File | `/admin/contactus.php` | High
-45 | File | `/admin/content/book` | High
-46 | File | `/admin/content/editor` | High
-47 | File | `/admin/course.php` | High
-48 | File | `/admin/create_product.php` | High
-49 | File | `/admin/delete-session.php` | High
-50 | File | `/admin/deletedoctorclinic.php` | High
-51 | File | `/admin/deleteitem.php` | High
-52 | File | `/admin/delete_file.php` | High
-53 | File | `/admin/doctor-specilization.php` | High
-54 | File | `/admin/edit-admin.php` | High
-55 | File | `/admin/edit-category.php` | High
-56 | File | `/admin/edit-guard-detail.php` | High
-57 | File | `/admin/edit-propertytype.php` | High
-58 | File | `/admin/edit-subjects-detail.php` | High
-59 | File | `/admin/edit-user.php` | High
-60 | File | `/admin/edit.php` | High
-61 | File | `/admin/edit_admin_details.php?id=admin` | High
-62 | File | `/admin/edit_admin_query.php` | High
-63 | File | `/admin/edit_expenses_query.php` | High
-64 | File | `/admin/edit_members.php` | High
-65 | File | `/admin/edit_student_query.php` | High
-66 | File | `/admin/employee/index.php?view=edit` | High
-67 | File | `/admin/forget-password.php` | High
-68 | File | `/admin/group/edit.do` | High
-69 | File | `/admin/images/add` | High
-70 | File | `/admin/ImgUpdaPost.php` | High
-71 | File | `/admin/index.php` | High
-72 | File | `/admin/lab.php` | High
-73 | File | `/admin/login-back.php` | High
-74 | File | `/admin/login.php` | High
-75 | File | `/admin/manage-notices.php` | High
-76 | File | `/admin/manage-tickets.php` | High
-77 | File | `/admin/member_save.php` | High
-78 | File | `/admin/menus/view_menu.php` | High
-79 | File | `/admin/newsletter.php` | High
-80 | File | `/admin/operation/user.php` | High
-81 | File | `/admin/operations/expense.php` | High
-82 | File | `/admin/Operations/Role.php` | High
-83 | File | `/admin/print.php` | High
-84 | File | `/admin/print1.php` | High
-85 | File | `/admin/profile.php` | High
-86 | File | `/admin/property-details.php` | High
-87 | File | `/admin/publishnews.php` | High
-88 | File | `/admin/registration.php` | High
-89 | File | `/admin/report.php` | High
-90 | File | `/admin/rooms.php` | High
-91 | File | `/admin/search-directory.php` | High
-92 | File | `/admin/search-invoices.php` | High
-93 | File | `/admin/search-maid.php` | High
-94 | File | `/admin/search-property.php` | High
-95 | File | `/admin/state.php` | High
-96 | File | `/admin/storage/delete` | High
-97 | File | `/admin/student_action.php` | High
-98 | File | `/admin/suppliercontroller.php` | High
-99 | File | `/admin/updateorder.php` | High
-100 | File | `/admin/updatestudent.php` | High
-101 | File | `/admin/update_main_topic_img.php?topic_id=529` | High
-102 | File | `/admin/update_room.php` | High
-103 | File | `/admin/update_user.php` | High
-104 | File | `/admin/update_users.php` | High
-105 | File | `/admin/user.php` | High
-106 | File | `/admin/user/edit.do` | High
-107 | File | `/admin/users.php` | High
-108 | File | `/admin/v1/blog/edit` | High
-109 | ... | ... | ...
+1 | File | `.claude/settings.json` | High
+2 | File | `/3/ucenter_api/code/register_nodb.php` | High
+3 | File | `/?g=route_ispinfo_export_save` | High
+4 | File | `/?r=recruit/resume/edit&op=status` | High
+5 | File | `/abs.php` | Medium
+6 | File | `/academic-calendar` | High
+7 | File | `/account/forgotpassword` | High
+8 | File | `/Account/Login` | High
+9 | File | `/activation.php` | High
+10 | File | `/add-category.php` | High
+11 | File | `/add-lockertype.php` | High
+12 | File | `/admin#article/edit?id=2` | High
+13 | File | `/admin.php/update/getFile.html` | High
+14 | File | `/admin/` | Low
+15 | File | `/admin/?page=products/view_product` | High
+16 | File | `/admin/?page=reminders/view_reminder` | High
+17 | File | `/admin/?page=reports` | High
+18 | File | `/admin/aboutus.php` | High
+19 | File | `/admin/ajax.php?action=save_category` | High
+20 | File | `/admin/ajax.php?action=set_appointment` | High
+21 | File | `/admin/app/product.php` | High
+22 | File | `/admin/bookings/view_details.php` | High
+23 | File | `/admin/check_admin_login.php` | High
+24 | File | `/admin/configuration/cache-management/execute` | High
+25 | File | `/admin/contact-us.php` | High
+26 | File | `/admin/customers/search` | High
+27 | File | `/admin/del_category.php` | High
+28 | File | `/admin/del_service.php` | High
+29 | File | `/admin/department/add` | High
+30 | File | `/admin/edit-directory.php` | High
+31 | File | `/admin/edit_admin_details.php?id=admin` | High
+32 | File | `/admin/edit_category.php` | High
+33 | File | `/admin/edit_product.php` | High
+34 | File | `/admin/educloud/videobind.html` | High
+35 | File | `/admin/eligibility.php` | High
+36 | File | `/admin/employee/index.php` | High
+37 | File | `/admin/fetch_product_details.php` | High
+38 | File | `/admin/foreigner-search.php` | High
+39 | File | `/admin/includes/checklogin.php` | High
+40 | File | `/admin/index.php` | High
+41 | File | `/admin/index.php?r=friendly-link%2Fupdate` | High
+42 | File | `/admin/login.php` | High
+43 | File | `/Admin/login.php` | High
+44 | File | `/admin/login1.php` | High
+45 | File | `/admin/maintenance/manage_department.php` | High
+46 | File | `/admin/manage-students.php` | High
+47 | File | `/admin/massage.php` | High
+48 | File | `/admin/member_save.php` | High
+49 | File | `/admin/modal_add_course1.php` | High
+50 | File | `/admin/modal_add_course2.php` | High
+51 | File | `/admin/modal_add_product.php` | High
+52 | File | `/admin/network/diag_pinginterface` | High
+53 | File | `/admin/network/diag_traceroute6` | High
+54 | File | `/admin/orders/view_order.php` | High
+55 | File | `/admin/profile.php` | High
+56 | File | `/admin/sales/manage_sale.php` | High
+57 | File | `/admin/service_requests/manage_inventory.php` | High
+58 | File | `/admin/session.php` | High
+59 | File | `/admin/sou.php` | High
+60 | File | `/admin/students/update_status.php` | High
+61 | File | `/admin/sys/user/list` | High
+62 | File | `/admin/system/structure/updateStructure/deflate/Insecure/Staffshinel Ds.jsp?Shine ID=aaa` | High
+63 | File | `/admin/team_update.php` | High
+64 | File | `/admin/template/update` | High
+65 | File | `/admin/user/manage_user.php` | High
+66 | File | `/adminapi/system/crontab/save` | High
+67 | File | `/adminPage/main/autoUpdate` | High
+68 | File | `/admin_transaction.php` | High
+69 | File | `/ajax.php` | Medium
+70 | File | `/ajax.php?action=delete_voting` | High
+71 | File | `/ajax.php?action=login` | High
+72 | File | `/ajax.php?action=save_user` | High
+73 | File | `/ajax/get_patient_history.php` | High
+74 | File | `/api.php` | Medium
+75 | File | `/api/auth/login` | High
+76 | File | `/api/connections` | High
+77 | File | `/api/controllers/common/UploadsController.php` | High
+78 | File | `/api/esps` | Medium
+79 | File | `/api/files/recipepictures/` | High
+80 | File | `/api/iam/tenant/resource` | High
+81 | File | `/api/search-source/connectors/mcp/test` | High
+82 | File | `/api/system/sys/dept/page` | High
+83 | File | `/api/vendors_handler.php` | High
+84 | File | `/api/ZRFirmware/set_time_zone` | High
+85 | File | `/api/ZRnetwork/firstLogin` | High
+86 | File | `/api/ZRnetwork/ping` | High
+87 | File | `/api/ZRnetwork/set_syslog` | High
+88 | File | `/app/saipackage/install/upload` | High
+89 | File | `/appointment.php` | High
+90 | File | `/ap_ip.cgi` | Medium
+91 | File | `/AssignmentSection/submission/upload.php` | High
+92 | File | `/auth/realms/default/protocol/openid-connect/logout` | High
+93 | File | `/auth_files/photo/` | High
+94 | File | `/backend/functions/src/cloud-functions/crawler.ts` | High
+95 | File | `/base/api/systemSettings` | High
+96 | File | `/bilal final/login.php` | High
+97 | File | `/bin/httpd` | Medium
+98 | File | `/birthing.php` | High
+99 | File | `/birthing_print.php` | High
+100 | File | `/blog/comment` | High
+101 | File | `/boaform/admin/formURL` | High
+102 | File | `/boaform/formWlanSetup` | High
+103 | File | `/boafrm/formDiskCreateShare` | High
+104 | File | `/boafrm/formIpQoS` | High
+105 | File | `/boafrm/formSysCmd` | High
+106 | File | `/bookingconfirm.php` | High
+107 | File | `/BSIS.php` | Medium
+108 | File | `/C6/JHSoft.Web.HrmAttendance/attendance_out_approve.aspx` | High
+109 | File | `/callrec/roleAddAction.do` | High
+110 | File | `/callrec/searchAction.do` | High
+111 | File | `/callrec/userAddAction.do` | High
+112 | File | `/cancel.php` | Medium
+113 | File | `/card_activation.sql` | High
+114 | File | `/category.php` | High
+115 | File | `/cgi-bin/addon_center.cgi` | High
+116 | File | `/cgi-bin/admin.cgi` | High
+117 | File | `/cgi-bin/cstecgi.cgi` | High
+118 | File | `/cgi-bin/cstecgi.cgi?action=save&setting` | High
+119 | File | `/cgi-bin/discovery.cgi` | High
+120 | File | `/cgi-bin/glc` | Medium
+121 | File | `/cgi-bin/json.cgi?PingTest` | High
+122 | File | `/cgi-bin/mainfunction.cgi/apmcfgupload` | High
+123 | File | `/cgi-bin/mbox-config?method=SET&section=ntp_timezone` | High
+124 | File | `/cgi-bin/mbox-config?method=SET&section=ptest_channel` | High
+125 | File | `/cgi-bin/mbox-config?method=SET&section=ptest_ssid` | High
+126 | File | `/cgi-bin/usb_device.cgi` | High
+127 | File | `/cgi/d.cgi` | Medium
+128 | File | `/cgi/file_sharing.cgi` | High
+129 | File | `/change_pass/forgot_password_sql.php` | High
+130 | File | `/check_availability.php` | High
+131 | File | `/classes/Master.php` | High
+132 | File | `/classes/Master.php?f=delete_img` | High
+133 | File | `/classes/master.php?f=delete_order` | High
+134 | File | `/classes/Master.php?f=delete_product` | High
+135 | File | `/classes/Master.php?f=delete_service` | High
+136 | File | `/classes/Master.php?f=save_service` | High
+137 | File | `/classes/Users.php?f=save` | High
+138 | File | `/com/esafenet/servlet/ajax/NetSecPolicyAjax.java` | High
+139 | File | `/common/function/system.func.php` | High
+140 | File | `/common/sysFile/list` | High
+141 | File | `/commons/file-editor-save` | High
+142 | File | `/control/activate_case.php` | High
+143 | File | `/controller/employee.php` | High
+144 | File | `/controllers/updatesettings.php` | High
+145 | File | `/corefuzzer_deps/free5gc/NFs/amf/internal/gmm/handler.go` | High
+146 | File | `/crm/login.php` | High
+147 | File | `/cwms/admin/?page=articles/view_article/` | High
+148 | File | `/Daily-Expense-Manager/exp_ak.sql` | High
+149 | File | `/dashboard/admin/updateplan.php` | High
+150 | File | `/dataSet/resolveSql` | High
+151 | File | `/decoration/admin/update_image.php` | High
+152 | File | `/decoration/admin/user_permission.php` | High
+153 | File | `/delete.php` | Medium
+154 | ... | ... | ...
 
-There are 967 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 1369 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -173,9 +216,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

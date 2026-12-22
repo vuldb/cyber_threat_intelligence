@@ -1,16 +1,16 @@
 # Darkode - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Darkode](https://vuldb.com/?actor.darkode). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Darkode](https://vuldb.com/actor/darkode). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.darkode](https://vuldb.com/?actor.darkode)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/darkode](https://vuldb.com/actor/darkode)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Darkode:
 
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* [IR](https://vuldb.com/?country.ir)
+* [US](https://vuldb.com/country/us)
+* [NL](https://vuldb.com/country/nl)
+* [RU](https://vuldb.com/country/ru)
 * ...
 
 There are 9 more country items available. Please use our online service to access the data.
@@ -21,7 +21,7 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [80.82.66.204](https://vuldb.com/?ip.80.82.66.204) | no-reverse-dns-configured.com | - | High
+1 | [80.82.66.204](https://vuldb.com/ip/80.82.66.204) | no-reverse-dns-configured.com | - | High
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -36,7 +36,7 @@ ID | Technique | Weakness | Description | Confidence
 5 | T1068 | CWE-250, CWE-264, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
 6 | ... | ... | ... | ...
 
-There are 18 more TTP items available. Please use our online service to access the data.
+There are 19 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -52,22 +52,24 @@ ID | Type | Indicator | Confidence
 6 | File | `/admin/process_category_add.php` | High
 7 | File | `/admin/quizquestion.php` | High
 8 | File | `/admin/search-appointment.php` | High
-9 | File | `/app/api/controller/caiji.php` | High
-10 | File | `/buscar_integrada.php` | High
-11 | File | `/cgi-bin/user/Config.cgi` | High
-12 | File | `/cgi-bin/wlogin.cgi` | High
-13 | File | `/classes/Master.php` | High
-14 | File | `/config/php.ini` | High
-15 | File | `/endpoint/add-calorie.php` | High
-16 | File | `/htdocs/cgibin` | High
-17 | File | `/index.php` | Medium
-18 | File | `/manage_supplier.php` | High
-19 | File | `/myprofile.php` | High
-20 | File | `/pda/workflow/check_seal.php` | High
-21 | File | `/teacher.php` | Medium
-22 | ... | ... | ...
+9 | File | `/admin/subcategory.php` | High
+10 | File | `/app/api/controller/caiji.php` | High
+11 | File | `/boafrm/formFirewallAdv` | High
+12 | File | `/buscar_integrada.php` | High
+13 | File | `/cgi-bin/mbox-config?method=SET&section=ntp_timezone` | High
+14 | File | `/cgi-bin/user/Config.cgi` | High
+15 | File | `/cgi-bin/wireless.cgi` | High
+16 | File | `/cgi-bin/wlogin.cgi` | High
+17 | File | `/classes/Master.php` | High
+18 | File | `/config/php.ini` | High
+19 | File | `/dm/dispatch/user/add` | High
+20 | File | `/endpoint/add-calorie.php` | High
+21 | File | `/htdocs/cgibin` | High
+22 | File | `/index.php` | Medium
+23 | File | `/manage_supplier.php` | High
+24 | ... | ... | ...
 
-There are 181 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 203 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -79,9 +81,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

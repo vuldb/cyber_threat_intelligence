@@ -35,11 +35,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-22, CWE-35 | Path Traversal | High
-2 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-3 | T1068 | CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
+2 | T1059 | CWE-1321 | Argument Injection | High
+3 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
 4 | ... | ... | ... | ...
 
-There are 6 more TTP items available. Please use our online service to access the data.
+There are 7 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -55,11 +55,12 @@ ID | Type | Indicator | Confidence
 6 | File | `/admin/index3.php` | High
 7 | File | `/admin/login.php` | High
 8 | File | `/admin/modules/student/index.php?view=view` | High
-9 | File | `/admin/request-received-bydonar.php` | High
-10 | File | `/admin/voters_delete.php` | High
-11 | ... | ... | ...
+9 | File | `/admin/mod_amenities/controller.php?action=add` | High
+10 | File | `/admin/request-received-bydonar.php` | High
+11 | File | `/admin/voters_delete.php` | High
+12 | ... | ... | ...
 
-There are 80 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 95 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

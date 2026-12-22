@@ -4,6 +4,12 @@ These _indicators_ were reported, collected, and generated during the [VulDB CTI
 
 _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
+## Countries
+
+These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with GoldBackdoor:
+
+* [US](https://vuldb.com/country/us)
+
 ## Actors
 
 These _actors_ are associated with GoldBackdoor or other actors linked to the campaign.
@@ -22,6 +28,23 @@ ID | IP address | Hostname | Actor | Confidence
 1 | [13.107.42.12](https://vuldb.com/ip/13.107.42.12) | 1drv.ms | [GoldBackdoor](https://vuldb.com/actor/goldbackdoor) | High
 2 | [131.107.255.255](https://vuldb.com/ip/131.107.255.255) | dns.msftncsi.com | [GoldBackdoor](https://vuldb.com/actor/goldbackdoor) | High
 3 | [142.93.201.77](https://vuldb.com/ip/142.93.201.77) | - | [GoldBackdoor](https://vuldb.com/actor/goldbackdoor) | High
+
+## TTP - Tactics, Techniques, Procedures
+
+_Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK techniques used within GoldBackdoor. This data is unique as it uses our predictive model for actor profiling.
+
+ID | Technique | Weakness | Description | Confidence
+-- | --------- | -------- | ----------- | ----------
+1 | T1505 | CWE-89 | SQL Injection | High
+
+## IOA - Indicator of Attack
+
+These _indicators of attack_ (IOA) list the potential fragments used for technical activities like reconnaissance, exploitation, privilege escalation, and exfiltration during GoldBackdoor. This data is unique as it uses our predictive model for actor profiling.
+
+ID | Type | Indicator | Confidence
+-- | ---- | --------- | ----------
+1 | File | `/dashboard.php` | High
+2 | Argument | `category` | Medium
 
 ## References
 

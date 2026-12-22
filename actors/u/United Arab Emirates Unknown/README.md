@@ -524,8 +524,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1505 | CWE-89 | SQL Injection | High
-2 | T1608.002 | CWE-434 | Incomplete Identification of Uploaded File Variables | High
+1 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+2 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+3 | T1068 | CWE-264 | Execution with Unnecessary Privileges | High
+4 | ... | ... | ... | ...
+
+There are 4 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -533,8 +537,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/view/teacher_profile.php` | High
-2 | Argument | `index` | Low
+1 | File | `/admin/changeimage.php` | High
+2 | File | `/admin/edit-subjects-detail.php` | High
+3 | File | `/callrec/userAddAction.do` | High
+4 | ... | ... | ...
+
+There are 16 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

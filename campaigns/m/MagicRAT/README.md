@@ -44,7 +44,7 @@ ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-21, CWE-22 | Path Traversal | High
 2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059 | CWE-88, CWE-94 | Argument Injection | High
+3 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
 4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 5 | ... | ... | ... | ...
 
@@ -57,45 +57,56 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `.htaccess` | Medium
-2 | File | `/admin/loginc.php` | High
-3 | File | `/admin/students/view_student.php` | High
-4 | File | `/Applications/Calculator.app/Contents/MacOS/Calculator` | High
-5 | File | `/auth/userkey/logout.php` | High
-6 | File | `/cgi-bin/` | Medium
-7 | File | `/cgi-bin/luci` | High
-8 | File | `/common/info.cgi` | High
-9 | File | `/config.cgi?webmin` | High
-10 | File | `/data/inc/images.php` | High
-11 | File | `/dev/block/mmcblk0rpmb` | High
-12 | File | `/edit` | Low
-13 | File | `/equipment/get_Information` | High
-14 | File | `/etc/passwd` | Medium
-15 | File | `/etc/stunnel.key` | High
-16 | File | `/etc/sysconfig/btrfsmaintenance` | High
-17 | File | `/framework/modules/notfound/controllers/notfoundController.php` | High
-18 | File | `/gadgets/definitions/uptime.CapacityWhatIfGadget/getmetrics.php` | High
-19 | File | `/hospital/hms/admin/manage-doctors.php` | High
-20 | File | `/job-details` | Medium
-21 | File | `/mib.db` | Low
-22 | File | `/page/add` | Medium
-23 | File | `/register.php` | High
-24 | File | `/spip.php` | Medium
-25 | File | `/squashfs-root/www/HNAP1/control/SetWizardConfig.php` | High
-26 | File | `/system-info/health` | High
-27 | File | `/tmp/s48lose.tmp` | High
-28 | File | `/tmp/xbindkeysrc-tmp` | High
-29 | File | `/uncpath/` | Medium
-30 | File | `/usr/local` | Medium
-31 | File | `/var/log/nginx` | High
-32 | File | `/var/run/jboss-eap/` | High
-33 | File | `admin-ajax.php` | High
-34 | File | `admin.jcomments.php` | High
-35 | File | `admin.php` | Medium
-36 | File | `admin/?n=language&c=language_general&a=doSearchParameter` | High
-37 | File | `admin/?n=user&c=admin_user&a=doGetUserInfo` | High
-38 | ... | ... | ...
+2 | File | `/add-book.php` | High
+3 | File | `/addcompany.php` | High
+4 | File | `/admin-inbox.php` | High
+5 | File | `/admin/add-doctor.php` | High
+6 | File | `/admin/add-normal-ticket.php` | High
+7 | File | `/admin/adminprofile.php` | High
+8 | File | `/admin/candidates_add.php` | High
+9 | File | `/admin/core/update_student.php` | High
+10 | File | `/admin/delete-row.php` | High
+11 | File | `/admin/email_setup.php` | High
+12 | File | `/admin/forget-password.php` | High
+13 | File | `/admin/home/index.html` | High
+14 | File | `/admin/loginc.php` | High
+15 | File | `/admin/manage-category.php` | High
+16 | File | `/admin/member_save.php` | High
+17 | File | `/admin/operations/booking.php` | High
+18 | File | `/admin/students/view_student.php` | High
+19 | File | `/admin/tags/save` | High
+20 | File | `/admin/topic/list` | High
+21 | File | `/ajax.php?action=save_schedule` | High
+22 | File | `/Applications/Calculator.app/Contents/MacOS/Calculator` | High
+23 | File | `/appointment.php` | High
+24 | File | `/auth/userkey/logout.php` | High
+25 | File | `/bill/add_bill.php` | High
+26 | File | `/branch.php` | Medium
+27 | File | `/business/common/sms/sendsms.jsp` | High
+28 | File | `/cgi-bin/` | Medium
+29 | File | `/cgi-bin/luci` | High
+30 | File | `/clientdetails/admin/index.php` | High
+31 | File | `/common/info.cgi` | High
+32 | File | `/config.cgi?webmin` | High
+33 | File | `/contact.php` | Medium
+34 | File | `/data/inc/images.php` | High
+35 | File | `/dev/block/mmcblk0rpmb` | High
+36 | File | `/edit` | Low
+37 | File | `/edit-phlebotomist.php` | High
+38 | File | `/equipment/get_Information` | High
+39 | File | `/etc/passwd` | Medium
+40 | File | `/etc/stunnel.key` | High
+41 | File | `/etc/sysconfig/btrfsmaintenance` | High
+42 | File | `/forgot_passfarmer.php` | High
+43 | File | `/framework/modules/notfound/controllers/notfoundController.php` | High
+44 | File | `/gadgets/definitions/uptime.CapacityWhatIfGadget/getmetrics.php` | High
+45 | File | `/hospital/hms/admin/manage-doctors.php` | High
+46 | File | `/index.php` | Medium
+47 | File | `/index.php/team_members/save_profile_image/` | High
+48 | File | `/index.php?articleadmin/getallcon` | High
+49 | ... | ... | ...
 
-There are 326 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 424 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

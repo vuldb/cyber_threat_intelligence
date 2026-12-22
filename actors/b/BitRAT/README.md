@@ -8,7 +8,7 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with BitRAT:
 
-* [US](https://vuldb.com/country/us)
+* [RS](https://vuldb.com/country/rs)
 * [RU](https://vuldb.com/country/ru)
 
 ## IOC - Indicator of Compromise
@@ -135,17 +135,7 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1221 | CWE-1336 | Improper Neutralization of Special Elements Used in a Template Engine | High
-2 | T1592 | CWE-200 | Invocation of Process Using Visible Sensitive Information | High
-
-## IOA - Indicator of Attack
-
-These _indicators of attack_ (IOA) list the potential fragments used for technical activities like reconnaissance, exploitation, privilege escalation, and exfiltration by BitRAT. This data is unique as it uses our predictive model for actor profiling.
-
-ID | Type | Indicator | Confidence
--- | ---- | --------- | ----------
-1 | File | `Wiki.js` | Low
-2 | Argument | `Password` | Medium
+1 | T1059 | CWE-94 | Argument Injection | High
 
 ## References
 

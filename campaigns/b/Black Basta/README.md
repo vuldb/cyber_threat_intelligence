@@ -8,8 +8,8 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Black Basta:
 
-* [US](https://vuldb.com/country/us)
 * [CN](https://vuldb.com/country/cn)
+* [US](https://vuldb.com/country/us)
 * [GB](https://vuldb.com/country/gb)
 * ...
 
@@ -87,7 +87,7 @@ ID | Technique | Weakness | Description | Confidence
 4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 5 | ... | ... | ... | ...
 
-There are 18 more TTP items available. Please use our online service to access the data.
+There are 16 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -102,39 +102,39 @@ ID | Type | Indicator | Confidence
 5 | File | `/admin/categories/save` | High
 6 | File | `/admin/contact-us.php` | High
 7 | File | `/admin/delete_user.php` | High
-8 | File | `/admin/index.php` | High
-9 | File | `/admin/newsletterdel.php` | High
-10 | File | `/admin/positions.php` | High
-11 | File | `/admin/receipt.php` | High
-12 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=0` | High
-13 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=1` | High
-14 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
-15 | File | `/Administrator/PHP/AdminEditUser.php` | High
-16 | File | `/Administrator/PHP/AdminReply.php` | High
-17 | File | `/adv_mac_filter.php` | High
-18 | File | `/ajax.php?action=login` | High
-19 | File | `/ajax/getBasicInfo.php` | High
-20 | File | `/api/files/recipepictures/` | High
-21 | File | `/app/register.php?action=reg` | High
-22 | File | `/authentication.cgi` | High
-23 | File | `/boaform/formSamba` | High
-24 | File | `/boafrm/formDdns` | High
-25 | File | `/boafrm/formTracerouteDiagnosticRun` | High
-26 | File | `/boafrm/formVpnConfigSetup` | High
-27 | File | `/cgi-bin/cstecgi.cgi` | High
-28 | File | `/clientdetails/admin/regester.php` | High
-29 | File | `/detailtransac.php` | High
-30 | File | `/dev/ptpX` | Medium
-31 | File | `/editeddonor.php` | High
-32 | File | `/editprofile.php` | High
-33 | File | `/foreigner-search.php` | High
-34 | File | `/FrontEnd/Albums.php` | High
-35 | File | `/function.php` | High
-36 | File | `/gallery/api/status/` | High
-37 | File | `/goform/AdvSetLanip` | High
+8 | File | `/admin/fetch_product_details.php` | High
+9 | File | `/admin/index.php` | High
+10 | File | `/admin/newsletterdel.php` | High
+11 | File | `/admin/positions.php` | High
+12 | File | `/admin/project/update/2` | High
+13 | File | `/admin/receipt.php` | High
+14 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=0` | High
+15 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=1` | High
+16 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
+17 | File | `/Administrator/PHP/AdminEditUser.php` | High
+18 | File | `/Administrator/PHP/AdminReply.php` | High
+19 | File | `/adplanet/PlanetUser` | High
+20 | File | `/adv_mac_filter.php` | High
+21 | File | `/ajax.php?action=login` | High
+22 | File | `/api/files/recipepictures/` | High
+23 | File | `/app/register.php?action=reg` | High
+24 | File | `/authentication.cgi` | High
+25 | File | `/boaform/formSamba` | High
+26 | File | `/boafrm/formDdns` | High
+27 | File | `/boafrm/formTracerouteDiagnosticRun` | High
+28 | File | `/boafrm/formVpnConfigSetup` | High
+29 | File | `/cgi-bin/cstecgi.cgi` | High
+30 | File | `/detailtransac.php` | High
+31 | File | `/dev/ptpX` | Medium
+32 | File | `/editeddonor.php` | High
+33 | File | `/editprofile.php` | High
+34 | File | `/foreigner-search.php` | High
+35 | File | `/FrontEnd/Albums.php` | High
+36 | File | `/function.php` | High
+37 | File | `/gallery/api/status/` | High
 38 | ... | ... | ...
 
-There are 326 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 330 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

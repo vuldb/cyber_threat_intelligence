@@ -43,7 +43,7 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-24, CWE-35, CWE-36, CWE-37 | Path Traversal | High
+1 | T1006 | CWE-22, CWE-24, CWE-36, CWE-37 | Path Traversal | High
 2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 4 | T1059 | CWE-94 | Argument Injection | High
@@ -151,10 +151,9 @@ ID | Type | Indicator | Confidence
 91 | File | `/boafrm/formNtp` | High
 92 | File | `/boafrm/formParentControl` | High
 93 | File | `/boafrm/formPingDiagnosticRun` | High
-94 | File | `/boafrm/formPinManageSetup` | High
-95 | ... | ... | ...
+94 | ... | ... | ...
 
-There are 837 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 831 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

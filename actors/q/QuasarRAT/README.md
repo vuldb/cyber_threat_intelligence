@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [NL](https://vuldb.com/country/nl)
 * ...
 
-There are 8 more country items available. Please use our online service to access the data.
+There are 9 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -39,9 +39,11 @@ ID | IP address | Hostname | Campaign | Confidence
 16 | [45.141.215.235](https://vuldb.com/ip/45.141.215.235) | - | - | High
 17 | [45.141.233.196](https://vuldb.com/ip/45.141.233.196) | - | - | High
 18 | [45.150.34.192](https://vuldb.com/ip/45.150.34.192) | - | - | High
-19 | ... | ... | ... | ...
+19 | [46.105.34.222](https://vuldb.com/ip/46.105.34.222) | ip222.ip-46-105-34.eu | - | High
+20 | [54.153.99.197](https://vuldb.com/ip/54.153.99.197) | ec2-54-153-99-197.us-west-1.compute.amazonaws.com | - | Medium
+21 | ... | ... | ... | ...
 
-There are 74 more IOC items available. Please use our online service to access the data.
+There are 79 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -151,7 +153,7 @@ ID | Type | Indicator | Confidence
 85 | File | `/check_user.php` | High
 86 | ... | ... | ...
 
-There are 754 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 757 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -228,6 +230,13 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://urlhaus.abuse.ch/url/3865964/
 * https://urlhaus.abuse.ch/url/3876924/
 * https://urlhaus.abuse.ch/url/3877805/
+* https://urlhaus.abuse.ch/url/3880815/
+* https://urlhaus.abuse.ch/url/3884442/
+* https://urlhaus.abuse.ch/url/3885188/
+* https://urlhaus.abuse.ch/url/3892882/
+* https://urlhaus.abuse.ch/url/3898111/
+* https://urlhaus.abuse.ch/url/3899923/
+* https://urlhaus.abuse.ch/url/3926034/
 * https://www.proofpoint.com/us/blog/threat-insight/onenote-documents-increasingly-used-to-deliver-malware
 
 ## Literature

@@ -30,14 +30,14 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [46.149.73.57](https://vuldb.com/ip/46.149.73.57) | v738388.hosted-by-vdsina.com | [APT28](https://vuldb.com/actor/apt28) | High
-2 | [46.149.73.60](https://vuldb.com/ip/46.149.73.60) | v707302.hosted-by-vdsina.com | [APT28](https://vuldb.com/actor/apt28) | High
-3 | [46.149.73.219](https://vuldb.com/ip/46.149.73.219) | v741349.hosted-by-vdsina.com | [APT28](https://vuldb.com/actor/apt28) | High
-4 | [46.149.77.24](https://vuldb.com/ip/46.149.77.24) | v721073.hosted-by-vdsina.com | [APT28](https://vuldb.com/actor/apt28) | High
-5 | [77.91.96.205](https://vuldb.com/ip/77.91.96.205) | - | [APT28](https://vuldb.com/actor/apt28) | High
+1 | [2.27.5.23](https://vuldb.com/ip/2.27.5.23) | - | [Amatera](https://vuldb.com/actor/amatera) | High
+2 | [46.149.73.57](https://vuldb.com/ip/46.149.73.57) | v738388.hosted-by-vdsina.com | [APT28](https://vuldb.com/actor/apt28) | High
+3 | [46.149.73.60](https://vuldb.com/ip/46.149.73.60) | v707302.hosted-by-vdsina.com | [APT28](https://vuldb.com/actor/apt28) | High
+4 | [46.149.73.219](https://vuldb.com/ip/46.149.73.219) | v741349.hosted-by-vdsina.com | [APT28](https://vuldb.com/actor/apt28) | High
+5 | [46.149.77.24](https://vuldb.com/ip/46.149.77.24) | v721073.hosted-by-vdsina.com | [APT28](https://vuldb.com/actor/apt28) | High
 6 | ... | ... | ... | ...
 
-There are 18 more IOC items available. Please use our online service to access the data.
+There are 19 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -92,6 +92,7 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://bazaar.abuse.ch/sample/ecf674e913f5fd7429886d419978470bb2f0d7832225dc51d98aa79c5f62c3d5/
 * https://bazaar.abuse.ch/sample/fc0679e7f8653a35bb725adfd54fa7a58db8b1d10ef0231c65907db622075b58/
 * https://cookie.engineer/weblog/articles/malware-insights-macos-phexia-campaign.html
+* https://telegra.ph/Executing-modules-as-scripts-06-16
 * https://threatfox.abuse.ch
 * https://urlhaus.abuse.ch/url/3743490/
 * https://urlhaus.abuse.ch/url/3743599/

@@ -8,7 +8,9 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with CraxsRAT:
 
+* [IR](https://vuldb.com/country/ir)
 * [DE](https://vuldb.com/country/de)
+* [US](https://vuldb.com/country/us)
 
 ## IOC - Indicator of Compromise
 
@@ -17,6 +19,7 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
 1 | [91.92.33.183](https://vuldb.com/ip/91.92.33.183) | - | - | High
+2 | [151.243.126.22](https://vuldb.com/ip/151.243.126.22) | - | - | High
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -26,6 +29,17 @@ ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1059 | CWE-94 | Argument Injection | High
 2 | T1202 | CWE-78 | Command Shell in Externally Accessible Directory | High
+3 | T1505 | CWE-89 | SQL Injection | High
+
+## IOA - Indicator of Attack
+
+These _indicators of attack_ (IOA) list the potential fragments used for technical activities like reconnaissance, exploitation, privilege escalation, and exfiltration by CraxsRAT. This data is unique as it uses our predictive model for actor profiling.
+
+ID | Type | Indicator | Confidence
+-- | ---- | --------- | ----------
+1 | Library | `lib/ajaxHandlers/ajaxAddTemplate.php` | High
+2 | Argument | `fileName` | Medium
+3 | Argument | `wpdb->prepare` | High
 
 ## References
 

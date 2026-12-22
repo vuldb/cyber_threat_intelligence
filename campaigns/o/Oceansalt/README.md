@@ -58,9 +58,10 @@ ID | Type | Indicator | Confidence
 1 | File | `/api/upload` | Medium
 2 | File | `/auth_files/photo/` | High
 3 | File | `/curd/index/delfile` | High
-4 | ... | ... | ...
+4 | File | `/goform/exeCommand` | High
+5 | ... | ... | ...
 
-There are 25 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 26 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

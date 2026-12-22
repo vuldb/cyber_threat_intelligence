@@ -111,21 +111,21 @@ ID | Type | Indicator | Confidence
 47 | File | `/boafrm/formFilter` | High
 48 | File | `/booklist.php` | High
 49 | File | `/bsms_ci/index.php/book` | High
-50 | File | `/cgi-bin/cstecgi.cgi` | High
-51 | File | `/cgi-bin/downloadFile.cgi` | High
-52 | File | `/cgi-bin/hd_config.cgi` | High
-53 | File | `/cgi-bin/mainfunction.cgi/apmcfgupload` | High
-54 | File | `/cgi-bin/photocenter_mgr.cgi` | High
-55 | File | `/cgi-bin/wapopen` | High
-56 | File | `/classes/Master.php` | High
-57 | File | `/classes/Master.php?f=delete_category` | High
-58 | File | `/classes/Master.php?f=log_employee` | High
-59 | File | `/classes/Master.php?f=save_medicine` | High
-60 | File | `/classes/Master.php?f=save_package` | High
-61 | File | `/classes/SystemSettings.php?f=update_settings` | High
+50 | File | `/cgi-bin` | Medium
+51 | File | `/cgi-bin/cstecgi.cgi` | High
+52 | File | `/cgi-bin/downloadFile.cgi` | High
+53 | File | `/cgi-bin/hd_config.cgi` | High
+54 | File | `/cgi-bin/mainfunction.cgi/apmcfgupload` | High
+55 | File | `/cgi-bin/photocenter_mgr.cgi` | High
+56 | File | `/cgi-bin/wapopen` | High
+57 | File | `/classes/Master.php` | High
+58 | File | `/classes/Master.php?f=delete_category` | High
+59 | File | `/classes/Master.php?f=log_employee` | High
+60 | File | `/classes/Master.php?f=save_medicine` | High
+61 | File | `/classes/Master.php?f=save_package` | High
 62 | ... | ... | ...
 
-There are 540 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 542 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

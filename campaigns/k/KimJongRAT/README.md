@@ -1,16 +1,16 @@
 # KimJongRAT - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the campaign known as _KimJongRAT_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the campaign known as _KimJongRAT_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor](https://vuldb.com/?actor)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with KimJongRAT:
 
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* [GB](https://vuldb.com/?country.gb)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [GB](https://vuldb.com/country/gb)
 * ...
 
 There are 3 more country items available. Please use our online service to access the data.
@@ -21,7 +21,7 @@ These _actors_ are associated with KimJongRAT or other actors linked to the camp
 
 ID | Actor | Confidence
 -- | ----- | ----------
-1 | [Kimsuky](https://vuldb.com/?actor.kimsuky) | High
+1 | [Kimsuky](https://vuldb.com/actor/kimsuky) | High
 
 ## IOC - Indicator of Compromise
 
@@ -29,9 +29,9 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [27.102.113.20](https://vuldb.com/?ip.27.102.113.20) | - | [Kimsuky](https://vuldb.com/?actor.kimsuky) | High
-2 | [27.102.113.107](https://vuldb.com/?ip.27.102.113.107) | kuphal.virtualstaff4u.com | [Kimsuky](https://vuldb.com/?actor.kimsuky) | High
-3 | [27.102.113.170](https://vuldb.com/?ip.27.102.113.170) | - | [Kimsuky](https://vuldb.com/?actor.kimsuky) | High
+1 | [27.102.113.20](https://vuldb.com/ip/27.102.113.20) | - | [Kimsuky](https://vuldb.com/actor/kimsuky) | High
+2 | [27.102.113.107](https://vuldb.com/ip/27.102.113.107) | kuphal.virtualstaff4u.com | [Kimsuky](https://vuldb.com/actor/kimsuky) | High
+3 | [27.102.113.170](https://vuldb.com/ip/27.102.113.170) | - | [Kimsuky](https://vuldb.com/actor/kimsuky) | High
 4 | ... | ... | ... | ...
 
 There are 6 more IOC items available. Please use our online service to access the data.
@@ -60,13 +60,14 @@ ID | Type | Indicator | Confidence
 3 | File | `/app/index/controller/Common.php` | High
 4 | File | `/appsuite` | Medium
 5 | File | `/cgi-bin/login.cgi` | High
-6 | File | `/login.html` | Medium
-7 | File | `/mgmt/tm/util/bash` | High
-8 | File | `/new` | Low
-9 | File | `/owa/auth/logon.aspx` | High
-10 | ... | ... | ...
+6 | File | `/config/api/v1/reboot` | High
+7 | File | `/device.rsp?opt=sys&cmd=___S_O_S_T_R_E_A_MAX___` | High
+8 | File | `/login.html` | Medium
+9 | File | `/mgmt/tm/util/bash` | High
+10 | File | `/new` | Low
+11 | ... | ... | ...
 
-There are 79 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 83 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -78,9 +79,9 @@ The following list contains _external sources_ which discuss the campaign and th
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

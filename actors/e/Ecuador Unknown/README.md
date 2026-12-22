@@ -10,6 +10,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [EC](https://vuldb.com/country/ec)
 * [US](https://vuldb.com/country/us)
+* [MX](https://vuldb.com/country/mx)
 
 ## IOC - Indicator of Compromise
 
@@ -198,8 +199,9 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1202 | CWE-77 | Command Shell in Externally Accessible Directory | High
-2 | T1592 | CWE-200 | Invocation of Process Using Visible Sensitive Information | High
+1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+2 | T1110.001 | CWE-798 | Hard-coded Credentials | High
+3 | T1202 | CWE-77 | Command Shell in Externally Accessible Directory | High
 
 ## IOA - Indicator of Attack
 
@@ -208,7 +210,7 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/html/ad/adconexaooffice365/request/testaConexaoOffice365.php` | High
-2 | File | `ui/dynamic/unsecured.html` | High
+2 | File | `login-form.php` | High
 3 | Argument | `nmconexao` | Medium
 4 | ... | ... | ...
 

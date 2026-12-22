@@ -1,16 +1,16 @@
 # Zebra2104 - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Zebra2104](https://vuldb.com/?actor.zebra2104). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Zebra2104](https://vuldb.com/actor/zebra2104). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.zebra2104](https://vuldb.com/?actor.zebra2104)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/zebra2104](https://vuldb.com/actor/zebra2104)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Zebra2104:
 
-* [CF](https://vuldb.com/?country.cf)
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
+* [CF](https://vuldb.com/country/cf)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
 * ...
 
 There are 5 more country items available. Please use our online service to access the data.
@@ -21,9 +21,9 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [87.120.37.119](https://vuldb.com/?ip.87.120.37.119) | - | - | High
-2 | [87.120.37.120](https://vuldb.com/?ip.87.120.37.120) | - | - | High
-3 | [91.92.109.174](https://vuldb.com/?ip.91.92.109.174) | - | - | High
+1 | [87.120.37.119](https://vuldb.com/ip/87.120.37.119) | - | - | High
+2 | [87.120.37.120](https://vuldb.com/ip/87.120.37.120) | - | - | High
+3 | [91.92.109.174](https://vuldb.com/ip/91.92.109.174) | - | - | High
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -45,15 +45,16 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/admin/cms/material/add` | High
-2 | File | `/etc/gsissh/sshd_config` | High
-3 | File | `/goform/SafeClientFilter` | High
-4 | File | `/includes/lib/tree.php` | High
-5 | File | `/index.php` | Medium
-6 | File | `/objects/getImage.php` | High
-7 | File | `/secret_coder.sql` | High
-8 | ... | ... | ...
+2 | File | `/admin/index.php` | High
+3 | File | `/cgi-bin/cstecgi.cgi` | High
+4 | File | `/cgi-bin/firewall.cgi` | High
+5 | File | `/etc/gsissh/sshd_config` | High
+6 | File | `/goform/SafeClientFilter` | High
+7 | File | `/goform/SafeMacFilter` | High
+8 | File | `/includes/lib/tree.php` | High
+9 | ... | ... | ...
 
-There are 55 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 67 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -65,9 +66,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

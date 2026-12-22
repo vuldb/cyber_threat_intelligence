@@ -4,12 +4,6 @@ These _indicators_ were reported, collected, and generated during the [VulDB CTI
 
 _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/recordbreaker](https://vuldb.com/actor/recordbreaker)
 
-## Countries
-
-These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with RecordBreaker:
-
-* [US](https://vuldb.com/country/us)
-
 ## IOC - Indicator of Compromise
 
 These _indicators of compromise_ (IOC) indicate associated network resources which are known to be part of research and attack activities of RecordBreaker.
@@ -265,14 +259,6 @@ ID | IP address | Hostname | Campaign | Confidence
 247 | ... | ... | ... | ...
 
 There are 985 more IOC items available. Please use our online service to access the data.
-
-## TTP - Tactics, Techniques, Procedures
-
-_Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK techniques used by _RecordBreaker_. This data is unique as it uses our predictive model for actor profiling.
-
-ID | Technique | Weakness | Description | Confidence
--- | --------- | -------- | ----------- | ----------
-1 | T1059 | CWE-94 | Argument Injection | High
 
 ## References
 

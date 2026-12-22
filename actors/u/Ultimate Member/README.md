@@ -1,16 +1,16 @@
 # Ultimate Member - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Ultimate Member](https://vuldb.com/?actor.ultimate_member). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Ultimate Member](https://vuldb.com/actor/ultimate_member). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.ultimate_member](https://vuldb.com/?actor.ultimate_member)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/ultimate_member](https://vuldb.com/actor/ultimate_member)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Ultimate Member:
 
-* [CN](https://vuldb.com/?country.cn)
-* [US](https://vuldb.com/?country.us)
-* [GB](https://vuldb.com/?country.gb)
+* [CN](https://vuldb.com/country/cn)
+* [US](https://vuldb.com/country/us)
+* [IL](https://vuldb.com/country/il)
 * ...
 
 There are 20 more country items available. Please use our online service to access the data.
@@ -21,9 +21,9 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [13.115.254.242](https://vuldb.com/?ip.13.115.254.242) | ec2-13-115-254-242.ap-northeast-1.compute.amazonaws.com | - | Medium
-2 | [18.183.89.3](https://vuldb.com/?ip.18.183.89.3) | ec2-18-183-89-3.ap-northeast-1.compute.amazonaws.com | - | Medium
-3 | [43.207.157.215](https://vuldb.com/?ip.43.207.157.215) | ec2-43-207-157-215.ap-northeast-1.compute.amazonaws.com | - | Medium
+1 | [13.115.254.242](https://vuldb.com/ip/13.115.254.242) | ec2-13-115-254-242.ap-northeast-1.compute.amazonaws.com | - | Medium
+2 | [18.183.89.3](https://vuldb.com/ip/18.183.89.3) | ec2-18-183-89-3.ap-northeast-1.compute.amazonaws.com | - | Medium
+3 | [43.207.157.215](https://vuldb.com/ip/43.207.157.215) | ec2-43-207-157-215.ap-northeast-1.compute.amazonaws.com | - | Medium
 4 | ... | ... | ... | ...
 
 There are 14 more IOC items available. Please use our online service to access the data.
@@ -62,48 +62,50 @@ ID | Type | Indicator | Confidence
 11 | File | `/admin/admin_user.php` | High
 12 | File | `/admin/ajax.php?action=delete_recruitment_status` | High
 13 | File | `/admin/category_row.php` | High
-14 | File | `/admin/index2.html` | High
-15 | File | `/admin/pages/list` | High
-16 | File | `/admin/project/update/2` | High
-17 | File | `/admin/upload/img` | High
-18 | File | `/adminapi/system/crud` | High
-19 | File | `/api.php?method=protectedMethod` | High
-20 | File | `/api/authentication/login` | High
-21 | File | `/api/baskets/{name}` | High
-22 | File | `/api/jolokia org.jolokia.http.HttpRequestHandler#handlePostRequest` | High
-23 | File | `/api/v1/contenttype` | High
-24 | File | `/api/wechat/app_auth` | High
-25 | File | `/api2/html/` | Medium
-26 | File | `/app/api/controller/default/Sqlite.php` | High
-27 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-28 | File | `/bin/boa` | Medium
-29 | File | `/bin/login` | Medium
-30 | File | `/books` | Low
-31 | File | `/cas/logout` | Medium
-32 | File | `/cgi-bin/account_mgr.cgi?cmd=cgi_user_add` | High
-33 | File | `/cgi-bin/logo_extra_upload.cgi` | High
-34 | File | `/cgi-bin/mesh.cgi?page=upgrade` | High
-35 | File | `/cgi-bin/nas_sharing.cgi` | High
-36 | File | `/cgi-bin/supervisor/CloudSetup.cgi` | High
-37 | File | `/cgi-bin/wlogin.cgi` | High
-38 | File | `/ckeditor/samples/old/ajax.html` | High
-39 | File | `/classes/Master.php` | High
-40 | File | `/classes/Master.php?f=delete_category` | High
-41 | File | `/classes/Master.php?f=delete_item` | High
-42 | File | `/classes/Master.php?f=delete_service` | High
-43 | File | `/classes/Master.php?f=save_service` | High
-44 | File | `/config/getuser` | High
-45 | File | `/contact.php` | Medium
-46 | File | `/controller/OnlinePreviewController.java` | High
-47 | File | `/controller/publishHotel.php&amp` | High
-48 | File | `/controllers/api/user.php` | High
-49 | File | `/dayrui/My/Config/Install.txt` | High
-50 | File | `/debug/pprof` | Medium
-51 | File | `/designer/add/layout` | High
-52 | File | `/dialog/select_media.php` | High
-53 | ... | ... | ...
+14 | File | `/admin/index.php` | High
+15 | File | `/admin/index2.html` | High
+16 | File | `/admin/pages/list` | High
+17 | File | `/admin/project/update/2` | High
+18 | File | `/admin/upload/img` | High
+19 | File | `/adminapi/system/crud` | High
+20 | File | `/api.php?method=protectedMethod` | High
+21 | File | `/api/authentication/login` | High
+22 | File | `/api/baskets/{name}` | High
+23 | File | `/api/jolokia org.jolokia.http.HttpRequestHandler#handlePostRequest` | High
+24 | File | `/api/v1/contenttype` | High
+25 | File | `/api/wechat/app_auth` | High
+26 | File | `/api2/html/` | Medium
+27 | File | `/app/api/controller/default/Sqlite.php` | High
+28 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+29 | File | `/backup.pl` | Medium
+30 | File | `/bin/boa` | Medium
+31 | File | `/bin/login` | Medium
+32 | File | `/boaform/admin/formLogin` | High
+33 | File | `/books` | Low
+34 | File | `/cas/logout` | Medium
+35 | File | `/cgi-bin/account_mgr.cgi?cmd=cgi_user_add` | High
+36 | File | `/cgi-bin/logo_extra_upload.cgi` | High
+37 | File | `/cgi-bin/mesh.cgi?page=upgrade` | High
+38 | File | `/cgi-bin/nas_sharing.cgi` | High
+39 | File | `/cgi-bin/supervisor/CloudSetup.cgi` | High
+40 | File | `/cgi-bin/wlogin.cgi` | High
+41 | File | `/ckeditor/samples/old/ajax.html` | High
+42 | File | `/classes/Master.php` | High
+43 | File | `/classes/Master.php?f=delete_category` | High
+44 | File | `/classes/Master.php?f=delete_item` | High
+45 | File | `/classes/Master.php?f=delete_service` | High
+46 | File | `/classes/Master.php?f=save_service` | High
+47 | File | `/config/getuser` | High
+48 | File | `/contact.php` | Medium
+49 | File | `/controller/OnlinePreviewController.java` | High
+50 | File | `/controller/publishHotel.php&amp` | High
+51 | File | `/controllers/api/user.php` | High
+52 | File | `/dayrui/My/Config/Install.txt` | High
+53 | File | `/debug/pprof` | Medium
+54 | File | `/designer/add/layout` | High
+55 | ... | ... | ...
 
-There are 463 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 478 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -115,9 +117,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

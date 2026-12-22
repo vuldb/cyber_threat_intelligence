@@ -4404,12 +4404,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-2 | T1068 | CWE-264 | Execution with Unnecessary Privileges | High
-3 | T1202 | CWE-77 | Command Shell in Externally Accessible Directory | High
+1 | T1006 | CWE-22 | Path Traversal | High
+2 | T1059 | CWE-94 | Argument Injection | High
+3 | T1068 | CWE-250, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
 4 | ... | ... | ... | ...
 
-There are 1 more TTP items available. Please use our online service to access the data.
+There are 6 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -4417,12 +4417,17 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/cgi-bin/cstecgi.cgi` | High
-2 | File | `/mcp` | Low
-3 | File | `/pprof/heap` | Medium
-4 | ... | ... | ...
+1 | File | `/base/api/v1.0/systemSettings/db_migrate_setting/` | High
+2 | File | `/bin/httpd` | Medium
+3 | File | `/console` | Medium
+4 | File | `/EXCU_SHELL` | Medium
+5 | File | `/omnidocs/GetWebApiConfiguration` | High
+6 | File | `/omnidocs/WebApiRequestRedirection` | High
+7 | File | `/php_action/changePassword.php` | High
+8 | File | `/php_action/createBrand.php` | High
+9 | ... | ... | ...
 
-There are 10 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 64 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

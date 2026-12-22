@@ -1,19 +1,19 @@
 # ISFB - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [ISFB](https://vuldb.com/?actor.isfb). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [ISFB](https://vuldb.com/actor/isfb). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.isfb](https://vuldb.com/?actor.isfb)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/isfb](https://vuldb.com/actor/isfb)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with ISFB:
 
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* [GB](https://vuldb.com/?country.gb)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [RU](https://vuldb.com/country/ru)
 * ...
 
-There are 3 more country items available. Please use our online service to access the data.
+There are 5 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -21,93 +21,93 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.34.176.235](https://vuldb.com/?ip.5.34.176.235) | vds1139947.hosted-by-itldc.com | - | High
-2 | [5.34.182.123](https://vuldb.com/?ip.5.34.182.123) | moar.ua | - | High
-3 | [5.42.199.38](https://vuldb.com/?ip.5.42.199.38) | - | - | High
-4 | [5.44.45.83](https://vuldb.com/?ip.5.44.45.83) | vds125054.mgnhost.com | - | High
-5 | [5.44.45.204](https://vuldb.com/?ip.5.44.45.204) | vds124408.mgn-host.ru | - | High
-6 | [5.44.45.249](https://vuldb.com/?ip.5.44.45.249) | squall.werld.ru | - | High
-7 | [15.204.49.218](https://vuldb.com/?ip.15.204.49.218) | mail.mvhcudfzcgtssf.cf | - | High
-8 | [23.95.0.100](https://vuldb.com/?ip.23.95.0.100) | 23-95-0-100-host.colocrossing.com | - | High
-9 | [23.106.124.232](https://vuldb.com/?ip.23.106.124.232) | - | - | High
-10 | [23.227.202.77](https://vuldb.com/?ip.23.227.202.77) | 23-227-202-77.static.hvvc.us | - | High
-11 | [23.227.203.221](https://vuldb.com/?ip.23.227.203.221) | 23-227-203-221.static.hvvc.us | - | High
-12 | [31.41.44.23](https://vuldb.com/?ip.31.41.44.23) | arman.example.com | - | High
-13 | [31.41.44.27](https://vuldb.com/?ip.31.41.44.27) | awkdjaiwjdkawfhhae.example.com | - | High
-14 | [31.41.44.36](https://vuldb.com/?ip.31.41.44.36) | free.cishost.ru | - | High
-15 | [31.41.44.47](https://vuldb.com/?ip.31.41.44.47) | free.cishost.ru | - | High
-16 | [31.41.44.48](https://vuldb.com/?ip.31.41.44.48) | free.cishost.ru | - | High
-17 | [31.41.44.51](https://vuldb.com/?ip.31.41.44.51) | free.cishost.ru | - | High
-18 | [31.41.44.63](https://vuldb.com/?ip.31.41.44.63) | free.cishost.ru | - | High
-19 | [31.41.44.76](https://vuldb.com/?ip.31.41.44.76) | visionsphotographic.com | - | High
-20 | [31.41.44.85](https://vuldb.com/?ip.31.41.44.85) | free.cishost.ru | - | High
-21 | [31.41.44.87](https://vuldb.com/?ip.31.41.44.87) | free.cishost.ru | - | High
-22 | [31.41.44.90](https://vuldb.com/?ip.31.41.44.90) | free.cishost.ru | - | High
-23 | [31.41.44.92](https://vuldb.com/?ip.31.41.44.92) | free.cishost.ru | - | High
-24 | [31.41.44.106](https://vuldb.com/?ip.31.41.44.106) | free.cishost.ru | - | High
-25 | [31.41.44.107](https://vuldb.com/?ip.31.41.44.107) | free.cishost.ru | - | High
-26 | [31.41.44.108](https://vuldb.com/?ip.31.41.44.108) | free.cishost.ru | - | High
-27 | [31.41.44.109](https://vuldb.com/?ip.31.41.44.109) | free.cishost.ru | - | High
-28 | [31.41.44.110](https://vuldb.com/?ip.31.41.44.110) | kectis.com | - | High
-29 | [31.41.44.111](https://vuldb.com/?ip.31.41.44.111) | free.cishost.ru | - | High
-30 | [31.41.44.117](https://vuldb.com/?ip.31.41.44.117) | free.cishost.ru | - | High
-31 | [31.41.44.122](https://vuldb.com/?ip.31.41.44.122) | free.cishost.ru | - | High
-32 | [31.41.44.153](https://vuldb.com/?ip.31.41.44.153) | free.cishost.ru | - | High
-33 | [31.41.44.154](https://vuldb.com/?ip.31.41.44.154) | free.cishost.ru | - | High
-34 | [31.41.44.156](https://vuldb.com/?ip.31.41.44.156) | free.cishost.ru | - | High
-35 | [31.41.44.158](https://vuldb.com/?ip.31.41.44.158) | free.cishost.ru | - | High
-36 | [31.41.44.179](https://vuldb.com/?ip.31.41.44.179) | free.cishost.ru | - | High
-37 | [31.41.44.184](https://vuldb.com/?ip.31.41.44.184) | free.cishost.ru | - | High
-38 | [31.41.44.185](https://vuldb.com/?ip.31.41.44.185) | free.cishost.ru | - | High
-39 | [31.148.99.169](https://vuldb.com/?ip.31.148.99.169) | - | - | High
-40 | [31.172.83.231](https://vuldb.com/?ip.31.172.83.231) | good-nm36.ateamlevel.net | - | High
-41 | [31.207.46.10](https://vuldb.com/?ip.31.207.46.10) | xogiante.com | - | High
-42 | [31.207.46.12](https://vuldb.com/?ip.31.207.46.12) | - | - | High
-43 | [31.207.46.125](https://vuldb.com/?ip.31.207.46.125) | - | - | High
-44 | [31.214.157.31](https://vuldb.com/?ip.31.214.157.31) | vm12150.ru | - | High
-45 | [31.214.157.160](https://vuldb.com/?ip.31.214.157.160) | elijah-nascent.specbowel.net | - | High
-46 | [37.10.71.114](https://vuldb.com/?ip.37.10.71.114) | - | - | High
-47 | [37.46.130.155](https://vuldb.com/?ip.37.46.130.155) | sunchronize00work032.ispvds.com | - | High
-48 | [37.120.206.70](https://vuldb.com/?ip.37.120.206.70) | - | - | High
-49 | [37.120.206.119](https://vuldb.com/?ip.37.120.206.119) | - | - | High
-50 | [37.120.222.138](https://vuldb.com/?ip.37.120.222.138) | - | - | High
-51 | [37.120.222.178](https://vuldb.com/?ip.37.120.222.178) | - | - | High
-52 | [37.120.222.188](https://vuldb.com/?ip.37.120.222.188) | - | - | High
-53 | [37.120.239.178](https://vuldb.com/?ip.37.120.239.178) | - | - | High
-54 | [45.9.20.245](https://vuldb.com/?ip.45.9.20.245) | - | - | High
-55 | [45.11.180.140](https://vuldb.com/?ip.45.11.180.140) | boab-exchange.stuffbent.net | - | High
-56 | [45.11.180.178](https://vuldb.com/?ip.45.11.180.178) | pleased-process.eitherbar.com | - | High
-57 | [45.11.181.28](https://vuldb.com/?ip.45.11.181.28) | sourengine.com | - | High
-58 | [45.11.181.122](https://vuldb.com/?ip.45.11.181.122) | - | - | High
-59 | [45.11.182.30](https://vuldb.com/?ip.45.11.182.30) | - | - | High
-60 | [45.11.182.165](https://vuldb.com/?ip.45.11.182.165) | - | - | High
-61 | [45.11.182.208](https://vuldb.com/?ip.45.11.182.208) | - | - | High
-62 | [45.11.183.24](https://vuldb.com/?ip.45.11.183.24) | - | - | High
-63 | [45.67.230.16](https://vuldb.com/?ip.45.67.230.16) | vm1300397.stark-industries.solutions | - | High
-64 | [45.89.67.190](https://vuldb.com/?ip.45.89.67.190) | 13ipv6.ok | - | High
-65 | [45.89.189.6](https://vuldb.com/?ip.45.89.189.6) | vds125341.mgnhost.com | - | High
-66 | [45.89.189.7](https://vuldb.com/?ip.45.89.189.7) | vds123455.mgn-host.ru | - | High
-67 | [45.89.230.121](https://vuldb.com/?ip.45.89.230.121) | - | - | High
-68 | [45.90.57.19](https://vuldb.com/?ip.45.90.57.19) | kuzina.val.pserver.ru | - | High
-69 | [45.90.58.37](https://vuldb.com/?ip.45.90.58.37) | vps.hostry.com | - | High
-70 | [45.130.147.89](https://vuldb.com/?ip.45.130.147.89) | lao89.nengtanyun.cn | - | High
-71 | [45.130.151.190](https://vuldb.com/?ip.45.130.151.190) | 526204.msk-kvm.ru | - | High
-72 | [45.130.151.191](https://vuldb.com/?ip.45.130.151.191) | godaddy.com | - | High
-73 | [45.130.151.195](https://vuldb.com/?ip.45.130.151.195) | 533873.msk-kvm.ru | - | High
-74 | [45.130.151.199](https://vuldb.com/?ip.45.130.151.199) | 515904.msk-kvm.ru | - | High
-75 | [45.140.167.95](https://vuldb.com/?ip.45.140.167.95) | - | - | High
-76 | [45.147.200.47](https://vuldb.com/?ip.45.147.200.47) | mail.ofsekck.cn | - | High
-77 | [45.153.230.139](https://vuldb.com/?ip.45.153.230.139) | vm247045.pq.hosting | - | High
-78 | [45.155.249.47](https://vuldb.com/?ip.45.155.249.47) | - | - | High
-79 | [45.155.249.49](https://vuldb.com/?ip.45.155.249.49) | - | - | High
-80 | [45.155.249.65](https://vuldb.com/?ip.45.155.249.65) | - | - | High
-81 | [45.155.249.66](https://vuldb.com/?ip.45.155.249.66) | - | - | High
-82 | [45.155.249.91](https://vuldb.com/?ip.45.155.249.91) | - | - | High
-83 | [45.155.249.94](https://vuldb.com/?ip.45.155.249.94) | - | - | High
-84 | [45.155.249.129](https://vuldb.com/?ip.45.155.249.129) | - | - | High
-85 | [45.155.249.170](https://vuldb.com/?ip.45.155.249.170) | - | - | High
-86 | [45.155.249.172](https://vuldb.com/?ip.45.155.249.172) | - | - | High
-87 | [45.155.249.200](https://vuldb.com/?ip.45.155.249.200) | - | - | High
+1 | [5.34.176.235](https://vuldb.com/ip/5.34.176.235) | vds1139947.hosted-by-itldc.com | - | High
+2 | [5.34.182.123](https://vuldb.com/ip/5.34.182.123) | moar.ua | - | High
+3 | [5.42.199.38](https://vuldb.com/ip/5.42.199.38) | - | - | High
+4 | [5.44.45.83](https://vuldb.com/ip/5.44.45.83) | vds125054.mgnhost.com | - | High
+5 | [5.44.45.204](https://vuldb.com/ip/5.44.45.204) | vds124408.mgn-host.ru | - | High
+6 | [5.44.45.249](https://vuldb.com/ip/5.44.45.249) | squall.werld.ru | - | High
+7 | [15.204.49.218](https://vuldb.com/ip/15.204.49.218) | mail.mvhcudfzcgtssf.cf | - | High
+8 | [23.95.0.100](https://vuldb.com/ip/23.95.0.100) | 23-95-0-100-host.colocrossing.com | - | High
+9 | [23.106.124.232](https://vuldb.com/ip/23.106.124.232) | - | - | High
+10 | [23.227.202.77](https://vuldb.com/ip/23.227.202.77) | 23-227-202-77.static.hvvc.us | - | High
+11 | [23.227.203.221](https://vuldb.com/ip/23.227.203.221) | 23-227-203-221.static.hvvc.us | - | High
+12 | [31.41.44.23](https://vuldb.com/ip/31.41.44.23) | arman.example.com | - | High
+13 | [31.41.44.27](https://vuldb.com/ip/31.41.44.27) | awkdjaiwjdkawfhhae.example.com | - | High
+14 | [31.41.44.36](https://vuldb.com/ip/31.41.44.36) | free.cishost.ru | - | High
+15 | [31.41.44.47](https://vuldb.com/ip/31.41.44.47) | free.cishost.ru | - | High
+16 | [31.41.44.48](https://vuldb.com/ip/31.41.44.48) | free.cishost.ru | - | High
+17 | [31.41.44.51](https://vuldb.com/ip/31.41.44.51) | free.cishost.ru | - | High
+18 | [31.41.44.63](https://vuldb.com/ip/31.41.44.63) | free.cishost.ru | - | High
+19 | [31.41.44.76](https://vuldb.com/ip/31.41.44.76) | visionsphotographic.com | - | High
+20 | [31.41.44.85](https://vuldb.com/ip/31.41.44.85) | free.cishost.ru | - | High
+21 | [31.41.44.87](https://vuldb.com/ip/31.41.44.87) | free.cishost.ru | - | High
+22 | [31.41.44.90](https://vuldb.com/ip/31.41.44.90) | free.cishost.ru | - | High
+23 | [31.41.44.92](https://vuldb.com/ip/31.41.44.92) | free.cishost.ru | - | High
+24 | [31.41.44.106](https://vuldb.com/ip/31.41.44.106) | free.cishost.ru | - | High
+25 | [31.41.44.107](https://vuldb.com/ip/31.41.44.107) | free.cishost.ru | - | High
+26 | [31.41.44.108](https://vuldb.com/ip/31.41.44.108) | free.cishost.ru | - | High
+27 | [31.41.44.109](https://vuldb.com/ip/31.41.44.109) | free.cishost.ru | - | High
+28 | [31.41.44.110](https://vuldb.com/ip/31.41.44.110) | kectis.com | - | High
+29 | [31.41.44.111](https://vuldb.com/ip/31.41.44.111) | free.cishost.ru | - | High
+30 | [31.41.44.117](https://vuldb.com/ip/31.41.44.117) | free.cishost.ru | - | High
+31 | [31.41.44.122](https://vuldb.com/ip/31.41.44.122) | free.cishost.ru | - | High
+32 | [31.41.44.153](https://vuldb.com/ip/31.41.44.153) | free.cishost.ru | - | High
+33 | [31.41.44.154](https://vuldb.com/ip/31.41.44.154) | free.cishost.ru | - | High
+34 | [31.41.44.156](https://vuldb.com/ip/31.41.44.156) | free.cishost.ru | - | High
+35 | [31.41.44.158](https://vuldb.com/ip/31.41.44.158) | free.cishost.ru | - | High
+36 | [31.41.44.179](https://vuldb.com/ip/31.41.44.179) | free.cishost.ru | - | High
+37 | [31.41.44.184](https://vuldb.com/ip/31.41.44.184) | free.cishost.ru | - | High
+38 | [31.41.44.185](https://vuldb.com/ip/31.41.44.185) | free.cishost.ru | - | High
+39 | [31.148.99.169](https://vuldb.com/ip/31.148.99.169) | - | - | High
+40 | [31.172.83.231](https://vuldb.com/ip/31.172.83.231) | good-nm36.ateamlevel.net | - | High
+41 | [31.207.46.10](https://vuldb.com/ip/31.207.46.10) | xogiante.com | - | High
+42 | [31.207.46.12](https://vuldb.com/ip/31.207.46.12) | - | - | High
+43 | [31.207.46.125](https://vuldb.com/ip/31.207.46.125) | - | - | High
+44 | [31.214.157.31](https://vuldb.com/ip/31.214.157.31) | vm12150.ru | - | High
+45 | [31.214.157.160](https://vuldb.com/ip/31.214.157.160) | elijah-nascent.specbowel.net | - | High
+46 | [37.10.71.114](https://vuldb.com/ip/37.10.71.114) | - | - | High
+47 | [37.46.130.155](https://vuldb.com/ip/37.46.130.155) | sunchronize00work032.ispvds.com | - | High
+48 | [37.120.206.70](https://vuldb.com/ip/37.120.206.70) | - | - | High
+49 | [37.120.206.119](https://vuldb.com/ip/37.120.206.119) | - | - | High
+50 | [37.120.222.138](https://vuldb.com/ip/37.120.222.138) | - | - | High
+51 | [37.120.222.178](https://vuldb.com/ip/37.120.222.178) | - | - | High
+52 | [37.120.222.188](https://vuldb.com/ip/37.120.222.188) | - | - | High
+53 | [37.120.239.178](https://vuldb.com/ip/37.120.239.178) | - | - | High
+54 | [45.9.20.245](https://vuldb.com/ip/45.9.20.245) | - | - | High
+55 | [45.11.180.140](https://vuldb.com/ip/45.11.180.140) | boab-exchange.stuffbent.net | - | High
+56 | [45.11.180.178](https://vuldb.com/ip/45.11.180.178) | pleased-process.eitherbar.com | - | High
+57 | [45.11.181.28](https://vuldb.com/ip/45.11.181.28) | sourengine.com | - | High
+58 | [45.11.181.122](https://vuldb.com/ip/45.11.181.122) | - | - | High
+59 | [45.11.182.30](https://vuldb.com/ip/45.11.182.30) | - | - | High
+60 | [45.11.182.165](https://vuldb.com/ip/45.11.182.165) | - | - | High
+61 | [45.11.182.208](https://vuldb.com/ip/45.11.182.208) | - | - | High
+62 | [45.11.183.24](https://vuldb.com/ip/45.11.183.24) | - | - | High
+63 | [45.67.230.16](https://vuldb.com/ip/45.67.230.16) | vm1300397.stark-industries.solutions | - | High
+64 | [45.89.67.190](https://vuldb.com/ip/45.89.67.190) | 13ipv6.ok | - | High
+65 | [45.89.189.6](https://vuldb.com/ip/45.89.189.6) | vds125341.mgnhost.com | - | High
+66 | [45.89.189.7](https://vuldb.com/ip/45.89.189.7) | vds123455.mgn-host.ru | - | High
+67 | [45.89.230.121](https://vuldb.com/ip/45.89.230.121) | - | - | High
+68 | [45.90.57.19](https://vuldb.com/ip/45.90.57.19) | kuzina.val.pserver.ru | - | High
+69 | [45.90.58.37](https://vuldb.com/ip/45.90.58.37) | vps.hostry.com | - | High
+70 | [45.130.147.89](https://vuldb.com/ip/45.130.147.89) | lao89.nengtanyun.cn | - | High
+71 | [45.130.151.190](https://vuldb.com/ip/45.130.151.190) | 526204.msk-kvm.ru | - | High
+72 | [45.130.151.191](https://vuldb.com/ip/45.130.151.191) | godaddy.com | - | High
+73 | [45.130.151.195](https://vuldb.com/ip/45.130.151.195) | 533873.msk-kvm.ru | - | High
+74 | [45.130.151.199](https://vuldb.com/ip/45.130.151.199) | 515904.msk-kvm.ru | - | High
+75 | [45.140.167.95](https://vuldb.com/ip/45.140.167.95) | - | - | High
+76 | [45.147.200.47](https://vuldb.com/ip/45.147.200.47) | mail.ofsekck.cn | - | High
+77 | [45.153.230.139](https://vuldb.com/ip/45.153.230.139) | vm247045.pq.hosting | - | High
+78 | [45.155.249.47](https://vuldb.com/ip/45.155.249.47) | - | - | High
+79 | [45.155.249.49](https://vuldb.com/ip/45.155.249.49) | - | - | High
+80 | [45.155.249.65](https://vuldb.com/ip/45.155.249.65) | - | - | High
+81 | [45.155.249.66](https://vuldb.com/ip/45.155.249.66) | - | - | High
+82 | [45.155.249.91](https://vuldb.com/ip/45.155.249.91) | - | - | High
+83 | [45.155.249.94](https://vuldb.com/ip/45.155.249.94) | - | - | High
+84 | [45.155.249.129](https://vuldb.com/ip/45.155.249.129) | - | - | High
+85 | [45.155.249.170](https://vuldb.com/ip/45.155.249.170) | - | - | High
+86 | [45.155.249.172](https://vuldb.com/ip/45.155.249.172) | - | - | High
+87 | [45.155.249.200](https://vuldb.com/ip/45.155.249.200) | - | - | High
 88 | ... | ... | ... | ...
 
 There are 347 more IOC items available. Please use our online service to access the data.
@@ -118,12 +118,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-425 | Path Traversal | High
-2 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-3 | T1202 | CWE-77, CWE-78 | Command Shell in Externally Accessible Directory | High
+1 | T1006 | CWE-22, CWE-425 | Path Traversal | High
+2 | T1059 | CWE-94 | Argument Injection | High
+3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 4 | ... | ... | ... | ...
 
-There are 4 more TTP items available. Please use our online service to access the data.
+There are 8 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -134,9 +134,10 @@ ID | Type | Indicator | Confidence
 1 | File | `/auth_files/photo/` | High
 2 | File | `/cgi-bin/mainfunction.cgi/apmcfgupload` | High
 3 | File | `/goform/SetVirtualServerCfg` | High
-4 | ... | ... | ...
+4 | File | `/patient.php` | Medium
+5 | ... | ... | ...
 
-There are 21 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 31 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -218,9 +219,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

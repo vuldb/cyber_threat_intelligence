@@ -4,6 +4,12 @@ These _indicators_ were reported, collected, and generated during the [VulDB CTI
 
 _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
+## Countries
+
+These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Kazakhstan:
+
+* [KZ](https://vuldb.com/country/kz)
+
 ## Actors
 
 These _actors_ are associated with Kazakhstan or other actors linked to the campaign.
@@ -267,6 +273,26 @@ ID | IP address | Hostname | Actor | Confidence
 245 | ... | ... | ... | ...
 
 There are 975 more IOC items available. Please use our online service to access the data.
+
+## TTP - Tactics, Techniques, Procedures
+
+_Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK techniques used within Kazakhstan. This data is unique as it uses our predictive model for actor profiling.
+
+ID | Technique | Weakness | Description | Confidence
+-- | --------- | -------- | ----------- | ----------
+1 | T1006 | CWE-22 | Path Traversal | High
+2 | T1059 | CWE-1321 | Argument Injection | High
+3 | T1592 | CWE-200 | Invocation of Process Using Visible Sensitive Information | High
+
+## IOA - Indicator of Attack
+
+These _indicators of attack_ (IOA) list the potential fragments used for technical activities like reconnaissance, exploitation, privilege escalation, and exfiltration during Kazakhstan. This data is unique as it uses our predictive model for actor profiling.
+
+ID | Type | Indicator | Confidence
+-- | ---- | --------- | ----------
+1 | File | `/dllog.cgi` | Medium
+2 | File | `core/classes/db_backup.php` | High
+3 | File | `svgdotjs/svg.js` | High
 
 ## References
 

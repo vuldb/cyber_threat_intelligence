@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [CN](https://vuldb.com/country/cn)
 * ...
 
-There are 18 more country items available. Please use our online service to access the data.
+There are 13 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -94,14 +94,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-21, CWE-22, CWE-23, CWE-27, CWE-28, CWE-425 | Path Traversal | High
+1 | T1006 | CWE-21, CWE-22, CWE-23, CWE-27, CWE-425 | Path Traversal | High
 2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 3 | T1059 | CWE-88, CWE-94 | Argument Injection | High
-4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-5 | T1068 | CWE-264, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
-6 | ... | ... | ... | ...
+4 | ... | ... | ... | ...
 
-There are 18 more TTP items available. Please use our online service to access the data.
+There are 14 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -117,40 +115,25 @@ ID | Type | Indicator | Confidence
 6 | File | `/add-admin.php` | High
 7 | File | `/add-table.php` | High
 8 | File | `/admin#themes` | High
-9 | File | `/admin/?page=categories/view_category` | High
-10 | File | `/admin/add-doctor.php` | High
-11 | File | `/admin/admin_login.php` | High
-12 | File | `/admin/ajax.php?action=login` | High
-13 | File | `/admin/bookList?page=1&limit=10` | High
-14 | File | `/admin/case-type` | High
-15 | File | `/admin/contact-us.php` | High
-16 | File | `/admin/create_product.php` | High
-17 | File | `/admin/edit_manufacturer.php` | High
-18 | File | `/admin/index.php` | High
-19 | File | `/admin/ind_backstage.php` | High
-20 | File | `/admin/login.php` | High
-21 | File | `/admin/manage-services.php` | High
-22 | File | `/admin/menu.php` | High
-23 | File | `/admin/robot.php` | High
-24 | File | `/admin/SysModule/upload/ajaxmodel/upload/uploadfilepath/sysmodule_1` | High
-25 | File | `/admin/users.php` | High
-26 | File | `/ajax.php` | Medium
-27 | File | `/ajax.php?action=delete_tenant` | High
-28 | File | `/api/controllers/merchant/shop/PosterController.php` | High
-29 | File | `/api/system/other` | High
-30 | File | `/app/platform/controllers/ResetpwdController.php` | High
-31 | File | `/AttendanceMonitoring/report/index.php` | High
-32 | File | `/authMonitCallcenter` | High
-33 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-34 | File | `/backend/admin/his_admin_register_patient.php` | High
-35 | File | `/backend/register.php` | High
-36 | File | `/bin/boa` | Medium
-37 | File | `/bloodrequest.php` | High
-38 | File | `/boafrm/formFilter` | High
-39 | File | `/booklist.php` | High
-40 | ... | ... | ...
+9 | File | `/admin/add-doctor.php` | High
+10 | File | `/admin/admin_login.php` | High
+11 | File | `/admin/ajax.php?action=login` | High
+12 | File | `/admin/bookList?page=1&limit=10` | High
+13 | File | `/admin/case-type` | High
+14 | File | `/admin/contact-us.php` | High
+15 | File | `/admin/create_product.php` | High
+16 | File | `/admin/index.php` | High
+17 | File | `/admin/ind_backstage.php` | High
+18 | File | `/admin/manage-services.php` | High
+19 | File | `/admin/menu.php` | High
+20 | File | `/api/system/other` | High
+21 | File | `/app/platform/controllers/ResetpwdController.php` | High
+22 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+23 | File | `/backend/admin/his_admin_register_patient.php` | High
+24 | File | `/bin/boa` | Medium
+25 | ... | ... | ...
 
-There are 346 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 208 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

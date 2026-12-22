@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [CN](https://vuldb.com/country/cn)
 * ...
 
-There are 9 more country items available. Please use our online service to access the data.
+There are 10 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -100,9 +100,10 @@ ID | Type | Indicator | Confidence
 50 | File | `/APR/signup.php` | High
 51 | File | `/boafrm/formFilter` | High
 52 | File | `/cgi-bin/cstecgi.cgi` | High
-53 | ... | ... | ...
+53 | File | `/cgi-bin/touchlist_sync.cgi` | High
+54 | ... | ... | ...
 
-There are 459 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 466 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

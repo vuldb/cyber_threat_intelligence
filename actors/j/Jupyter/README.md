@@ -10,10 +10,10 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [US](https://vuldb.com/country/us)
 * [CA](https://vuldb.com/country/ca)
-* [DE](https://vuldb.com/country/de)
+* [CN](https://vuldb.com/country/cn)
 * ...
 
-There are 8 more country items available. Please use our online service to access the data.
+There are 7 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -43,7 +43,7 @@ ID | Technique | Weakness | Description | Confidence
 5 | T1068 | CWE-264, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
 6 | ... | ... | ... | ...
 
-There are 18 more TTP items available. Please use our online service to access the data.
+There are 19 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -51,22 +51,22 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/actuator` | Medium
-2 | File | `/addProduct.php` | High
-3 | File | `/add_librarian.php` | High
-4 | File | `/admin/` | Low
-5 | File | `/admin/activity.php` | High
-6 | File | `/admin/add-subadmins.php` | High
-7 | File | `/Admin/additems.php` | High
-8 | File | `/admin/add_area.php` | High
-9 | File | `/admin/add_payroll.php` | High
-10 | File | `/admin/cms/material/add` | High
-11 | File | `/Admin/delete-fee.php` | High
-12 | File | `/admin/delete_activity.php` | High
-13 | File | `/admin/editsite.php` | High
-14 | File | `/admin/edit_activity_query.php` | High
-15 | File | `/admin/expenses.php` | High
-16 | File | `/admin/invoices.php` | High
+1 | File | `/acls` | Low
+2 | File | `/actuator` | Medium
+3 | File | `/addProduct.php` | High
+4 | File | `/add_librarian.php` | High
+5 | File | `/admin/` | Low
+6 | File | `/admin/activity.php` | High
+7 | File | `/admin/add-subadmins.php` | High
+8 | File | `/Admin/additems.php` | High
+9 | File | `/admin/add_area.php` | High
+10 | File | `/admin/add_payroll.php` | High
+11 | File | `/admin/cms/material/add` | High
+12 | File | `/Admin/delete-fee.php` | High
+13 | File | `/admin/delete_activity.php` | High
+14 | File | `/admin/editsite.php` | High
+15 | File | `/admin/edit_activity_query.php` | High
+16 | File | `/admin/expenses.php` | High
 17 | File | `/admin/login.php` | High
 18 | File | `/admin/login_query.php` | High
 19 | File | `/admin/modules/lesson/index.php` | High
@@ -79,38 +79,38 @@ ID | Type | Indicator | Confidence
 26 | File | `/administrator/addcategory.php` | High
 27 | File | `/Administrator/PHP/AdminAddUser.php` | High
 28 | File | `/Administrator/PHP/AdminViewSongs.php` | High
-29 | File | `/adminLogin.php` | High
-30 | File | `/admin_delete.php` | High
-31 | File | `/ajax.php?action=login` | High
-32 | File | `/api/GylOperator/UpdatePasswordBatch` | High
-33 | File | `/api/jobs` | Medium
-34 | File | `/app/checkout/delete.php` | High
-35 | File | `/app/checkout/update.php` | High
-36 | File | `/app/complaint.php` | High
-37 | File | `/app/Jobs/Util/Import.php` | High
-38 | File | `/app/register.php?action=reg` | High
-39 | File | `/base/safe_setting/` | High
-40 | File | `/binutils/debug.c` | High
-41 | File | `/blog/bContent/save` | High
-42 | File | `/boafrm/formWsc` | High
-43 | File | `/cart/update/attr` | High
-44 | File | `/cgi-bin/cstecgi.cgi` | High
-45 | File | `/cgi-bin/imode_alldata.php` | High
-46 | File | `/contact_us.php` | High
-47 | File | `/controller/api/hotelList.php` | High
-48 | File | `/controller/api/Room.php` | High
-49 | File | `/customer_details.php` | High
-50 | File | `/data/pbootcms.db` | High
-51 | File | `/dayrui/Fcms/Init.php` | High
-52 | File | `/dev-api/common/upload` | High
-53 | File | `/device.rsp?opt=sys&cmd=___S_O_S_T_R_E_A_MAX___` | High
-54 | File | `/editproduct.php` | High
-55 | File | `/edtlbls.php` | Medium
-56 | File | `/enroll.php` | Medium
-57 | File | `/form137.php` | Medium
+29 | File | `/admin_delete.php` | High
+30 | File | `/ajax.php?action=login` | High
+31 | File | `/api/GylOperator/UpdatePasswordBatch` | High
+32 | File | `/api/jobs` | Medium
+33 | File | `/app/checkout/delete.php` | High
+34 | File | `/app/checkout/update.php` | High
+35 | File | `/app/complaint.php` | High
+36 | File | `/app/Jobs/Util/Import.php` | High
+37 | File | `/app/register.php?action=reg` | High
+38 | File | `/base/safe_setting/` | High
+39 | File | `/blog/bContent/save` | High
+40 | File | `/boafrm/formWsc` | High
+41 | File | `/cart/update/attr` | High
+42 | File | `/cgi-bin/cstecgi.cgi` | High
+43 | File | `/cgi-bin/imode_alldata.php` | High
+44 | File | `/contact_us.php` | High
+45 | File | `/controller/api/hotelList.php` | High
+46 | File | `/controller/api/Room.php` | High
+47 | File | `/customer_details.php` | High
+48 | File | `/data/pbootcms.db` | High
+49 | File | `/dayrui/Fcms/Init.php` | High
+50 | File | `/dev-api/common/upload` | High
+51 | File | `/device.rsp?opt=sys&cmd=___S_O_S_T_R_E_A_MAX___` | High
+52 | File | `/editproduct.php` | High
+53 | File | `/edtlbls.php` | Medium
+54 | File | `/enroll.php` | Medium
+55 | File | `/form137.php` | Medium
+56 | File | `/fort/login/edit_pwd_mall` | High
+57 | File | `/fort/trust/version/common/common.jsp` | High
 58 | ... | ... | ...
 
-There are 507 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 504 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

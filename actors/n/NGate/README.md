@@ -12,22 +12,23 @@ ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
 1 | [91.222.136.153](https://vuldb.com/ip/91.222.136.153) | web7.default-host.net | - | High
 2 | [104.21.7.213](https://vuldb.com/ip/104.21.7.213) | - | - | High
-3 | [172.187.98.211](https://vuldb.com/ip/172.187.98.211) | - | - | High
+3 | [104.21.91.170](https://vuldb.com/ip/104.21.91.170) | - | - | High
 4 | ... | ... | ... | ...
 
-There are 2 more IOC items available. Please use our online service to access the data.
+There are 4 more IOC items available. Please use our online service to access the data.
 
 ## References
 
 The following list contains _external sources_ which discuss the actor and the associated activities:
 
+* https://rhisac.org/threat-intelligence/new-ngate-variant-in-trojanized-nfc-payment-app/
 * https://www.welivesecurity.com/en/eset-research/ngate-android-malware-relays-nfc-traffic-to-steal-cash/
 
 ## Literature
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License

@@ -59,7 +59,7 @@ ID | Technique | Weakness | Description | Confidence
 5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 6 | ... | ... | ... | ...
 
-There are 18 more TTP items available. Please use our online service to access the data.
+There are 19 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -150,9 +150,10 @@ ID | Type | Indicator | Confidence
 81 | File | `/cgi-bin/imode_alldata.php` | High
 82 | File | `/cgi-bin/login.cgi` | High
 83 | File | `/cgi-bin/nas_sharing.cgi` | High
-84 | ... | ... | ...
+84 | File | `/cgi-bin/supervisor/CloudSetup.cgi` | High
+85 | ... | ... | ...
 
-There are 745 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 753 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

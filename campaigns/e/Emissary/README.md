@@ -1,16 +1,16 @@
 # Emissary - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the campaign known as _Emissary_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the campaign known as _Emissary_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor](https://vuldb.com/?actor)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Emissary:
 
-* [US](https://vuldb.com/?country.us)
-* [ES](https://vuldb.com/?country.es)
-* [CN](https://vuldb.com/?country.cn)
+* [US](https://vuldb.com/country/us)
+* [ES](https://vuldb.com/country/es)
+* [CN](https://vuldb.com/country/cn)
 * ...
 
 There are 5 more country items available. Please use our online service to access the data.
@@ -21,9 +21,9 @@ These _actors_ are associated with Emissary or other actors linked to the campai
 
 ID | Actor | Confidence
 -- | ----- | ----------
-1 | [Emissary](https://vuldb.com/?actor.emissary) | High
-2 | [Lotus Blossom](https://vuldb.com/?actor.lotus_blossom) | High
-3 | [TG-3390](https://vuldb.com/?actor.tg-3390) | High
+1 | [Emissary](https://vuldb.com/actor/emissary) | High
+2 | [Lotus Blossom](https://vuldb.com/actor/lotus_blossom) | High
+3 | [TG-3390](https://vuldb.com/actor/tg-3390) | High
 
 ## IOC - Indicator of Compromise
 
@@ -31,10 +31,10 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [101.55.33.92](https://vuldb.com/?ip.101.55.33.92) | - | [Lotus Blossom](https://vuldb.com/?actor.lotus_blossom) | High
-2 | [101.55.33.95](https://vuldb.com/?ip.101.55.33.95) | - | [Lotus Blossom](https://vuldb.com/?actor.lotus_blossom) | High
-3 | [101.55.121.79](https://vuldb.com/?ip.101.55.121.79) | - | [Lotus Blossom](https://vuldb.com/?actor.lotus_blossom) | High
-4 | [103.59.144.183](https://vuldb.com/?ip.103.59.144.183) | - | [TG-3390](https://vuldb.com/?actor.tg-3390) | High
+1 | [101.55.33.92](https://vuldb.com/ip/101.55.33.92) | - | [Lotus Blossom](https://vuldb.com/actor/lotus_blossom) | High
+2 | [101.55.33.95](https://vuldb.com/ip/101.55.33.95) | - | [Lotus Blossom](https://vuldb.com/actor/lotus_blossom) | High
+3 | [101.55.121.79](https://vuldb.com/ip/101.55.121.79) | - | [Lotus Blossom](https://vuldb.com/actor/lotus_blossom) | High
+4 | [103.59.144.183](https://vuldb.com/ip/103.59.144.183) | - | [TG-3390](https://vuldb.com/actor/tg-3390) | High
 5 | ... | ... | ... | ...
 
 There are 14 more IOC items available. Please use our online service to access the data.
@@ -92,9 +92,9 @@ The following list contains _external sources_ which discuss the campaign and th
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

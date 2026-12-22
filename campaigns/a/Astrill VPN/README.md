@@ -8,12 +8,12 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Astrill VPN:
 
-* [US](https://vuldb.com/country/us)
 * [CN](https://vuldb.com/country/cn)
+* [US](https://vuldb.com/country/us)
 * [HK](https://vuldb.com/country/hk)
 * ...
 
-There are 10 more country items available. Please use our online service to access the data.
+There are 13 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -529,12 +529,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-22 | Path Traversal | High
-2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059 | CWE-94 | Argument Injection | High
-4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-5 | ... | ... | ... | ...
+2 | T1059 | CWE-94 | Argument Injection | High
+3 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+4 | ... | ... | ... | ...
 
-There are 14 more TTP items available. Please use our online service to access the data.
+There are 7 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -542,27 +541,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/370project/process/eprocess.php` | High
-2 | File | `/admin-cp/setting/system/general` | High
-3 | File | `/admin/check_studid.php` | High
-4 | File | `/admin/core/import_users.php` | High
-5 | File | `/api/gateway/restart` | High
-6 | File | `/api/upload.php` | High
-7 | File | `/api/v1/serve/awel/flow/import` | High
-8 | File | `/app/controller/share.class.php` | High
-9 | File | `/app/controller/systemMember.class.php` | High
-10 | File | `/app/controller/systemRole.class.php` | High
-11 | File | `/app/exam/controller/exams.master.php` | High
-12 | File | `/boafrm/formTracerouteDiagnosticRun` | High
-13 | File | `/cgi-bin/cstecgi.cgi` | High
-14 | File | `/cgi-bin/internet.cgi` | High
-15 | File | `/cgi-bin/login.cgi` | High
-16 | File | `/cgi-bin/sessions/get-temp-file` | High
-17 | File | `/dev/code/common/diplomat/manage.php` | High
-18 | File | `/employees.php` | High
-19 | ... | ... | ...
+1 | File | `/common/upload` | High
+2 | File | `/tequilapi/config/user` | High
+3 | File | `/wp-content/uploads/de_fb_uploads` | High
+4 | ... | ... | ...
 
-There are 158 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 14 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

@@ -10,10 +10,10 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [US](https://vuldb.com/country/us)
 * [RU](https://vuldb.com/country/ru)
-* [RE](https://vuldb.com/country/re)
+* [RO](https://vuldb.com/country/ro)
 * ...
 
-There are 10 more country items available. Please use our online service to access the data.
+There are 11 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -68,7 +68,7 @@ ID | Type | Indicator | Confidence
 9 | File | `/modules/tasks/summary.inc.php` | High
 10 | ... | ... | ...
 
-There are 74 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 76 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

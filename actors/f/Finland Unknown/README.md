@@ -2237,9 +2237,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1068 | CWE-284 | Execution with Unnecessary Privileges | High
-2 | T1204.001 | CWE-601 | Open Redirect | High
+1 | T1006 | CWE-22 | Path Traversal | High
+2 | T1068 | CWE-269 | Execution with Unnecessary Privileges | High
 3 | T1505 | CWE-89 | SQL Injection | High
+4 | ... | ... | ... | ...
+
+There are 1 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -2247,12 +2250,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/admin/add-animals.php` | High
-2 | File | `/admin/ajax.php?action=delete_cart` | High
-3 | File | `/cgi-bin/cstecgi.cgi` | High
+1 | File | `/Account/login.php` | High
+2 | File | `/api/connections` | High
+3 | File | `/goform/formSetSystemSettings` | High
 4 | ... | ... | ...
 
-There are 5 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 9 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

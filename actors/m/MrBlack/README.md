@@ -1,19 +1,19 @@
 # MrBlack - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [MrBlack](https://vuldb.com/?actor.mrblack). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [MrBlack](https://vuldb.com/actor/mrblack). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.mrblack](https://vuldb.com/?actor.mrblack)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/mrblack](https://vuldb.com/actor/mrblack)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with MrBlack:
 
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* [ES](https://vuldb.com/?country.es)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [ES](https://vuldb.com/country/es)
 * ...
 
-There are 7 more country items available. Please use our online service to access the data.
+There are 8 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -21,9 +21,9 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [101.33.238.116](https://vuldb.com/?ip.101.33.238.116) | - | - | High
-2 | [119.91.92.254](https://vuldb.com/?ip.119.91.92.254) | - | - | High
-3 | [154.38.107.204](https://vuldb.com/?ip.154.38.107.204) | - | - | High
+1 | [101.33.238.116](https://vuldb.com/ip/101.33.238.116) | - | - | High
+2 | [119.91.92.254](https://vuldb.com/ip/119.91.92.254) | - | - | High
+3 | [154.38.107.204](https://vuldb.com/ip/154.38.107.204) | - | - | High
 4 | ... | ... | ... | ...
 
 There are 5 more IOC items available. Please use our online service to access the data.
@@ -68,38 +68,38 @@ ID | Type | Indicator | Confidence
 16 | File | `/directRouter.rfc` | High
 17 | File | `/discuss/uploadMdPic` | High
 18 | File | `/edit_contestant.php` | High
-19 | File | `/forgetpassword.php` | High
-20 | File | `/goform/Diagnosis` | High
-21 | File | `/HNAP1` | Low
-22 | File | `/index.php` | Medium
-23 | File | `/insurance/clientStatus.php` | High
-24 | File | `/jart/prj3/solve_direct/main.jart` | High
-25 | File | `/linkedcontent/listfiles.php` | High
-26 | File | `/module/admin_notifiers/rules.php` | High
-27 | File | `/rapi/read_url` | High
-28 | File | `/service-list` | High
-29 | File | `/supervisor/procesa_carga.php` | High
-30 | File | `/system/cms/content/page` | High
-31 | File | `/test/cookie/` | High
-32 | File | `/timeline2.php` | High
-33 | File | `/tmp/foo2zjs` | Medium
-34 | File | `/tmp/kamailio_fifo` | High
-35 | File | `/update_account.php` | High
-36 | File | `/usr/bin/tddp` | High
-37 | File | `add.php` | Low
-38 | File | `AddNewProduct.php` | High
-39 | File | `addtocart.asp` | High
-40 | File | `add_edit_event.php` | High
-41 | File | `admin.php` | Medium
-42 | File | `admin/graph_trend.php` | High
-43 | File | `admin/manage-comments.php` | High
-44 | File | `admin/moduleinterface.php` | High
-45 | File | `adminpanel/modules/pro/inc/ajax.php` | High
-46 | File | `admin\db\DoSql.php` | High
-47 | File | `admin_class.php` | High
+19 | File | `/filter2.php` | Medium
+20 | File | `/forgetpassword.php` | High
+21 | File | `/goform/Diagnosis` | High
+22 | File | `/HNAP1` | Low
+23 | File | `/index.php` | Medium
+24 | File | `/insurance/clientStatus.php` | High
+25 | File | `/jart/prj3/solve_direct/main.jart` | High
+26 | File | `/linkedcontent/listfiles.php` | High
+27 | File | `/module/admin_notifiers/rules.php` | High
+28 | File | `/rapi/read_url` | High
+29 | File | `/service-list` | High
+30 | File | `/supervisor/procesa_carga.php` | High
+31 | File | `/system/cms/content/page` | High
+32 | File | `/test/cookie/` | High
+33 | File | `/timeline2.php` | High
+34 | File | `/tmp/foo2zjs` | Medium
+35 | File | `/tmp/kamailio_fifo` | High
+36 | File | `/update_account.php` | High
+37 | File | `/usr/bin/tddp` | High
+38 | File | `add.php` | Low
+39 | File | `AddNewProduct.php` | High
+40 | File | `addtocart.asp` | High
+41 | File | `add_edit_event.php` | High
+42 | File | `admin.php` | Medium
+43 | File | `admin/graph_trend.php` | High
+44 | File | `admin/manage-comments.php` | High
+45 | File | `admin/moduleinterface.php` | High
+46 | File | `adminpanel/modules/pro/inc/ajax.php` | High
+47 | File | `admin\db\DoSql.php` | High
 48 | ... | ... | ...
 
-There are 418 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 420 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -117,9 +117,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

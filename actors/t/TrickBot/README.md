@@ -16,8 +16,12 @@ The following _campaigns_ are known and can be associated with TrickBot:
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with TrickBot:
 
+* [CO](https://vuldb.com/country/co)
+* [CN](https://vuldb.com/country/cn)
 * [ID](https://vuldb.com/country/id)
-* [NP](https://vuldb.com/country/np)
+* ...
+
+There are 1 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -485,7 +489,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1505 | CWE-89 | SQL Injection | High
+1 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+2 | T1078.001 | CWE-259 | Use of Hard-coded Password | High
+3 | T1505 | CWE-89 | SQL Injection | High
+4 | ... | ... | ... | ...
+
+There are 1 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -493,8 +502,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/index.php` | Medium
-2 | Argument | `curTime` | Low
+1 | File | `/ajax.php?action=delete_payment` | High
+2 | File | `/index.php` | Medium
+3 | File | `subscribe_thread.php` | High
+4 | ... | ... | ...
+
+There are 4 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

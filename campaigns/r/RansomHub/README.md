@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [CN](https://vuldb.com/country/cn)
 * ...
 
-There are 4 more country items available. Please use our online service to access the data.
+There are 6 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -55,14 +55,14 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-21, CWE-22, CWE-23, CWE-24 | Path Traversal | High
-2 | T1040 | CWE-294 | Authentication Bypass by Capture-replay | High
+1 | T1006 | CWE-22, CWE-23, CWE-24 | Path Traversal | High
+2 | T1040 | CWE-294, CWE-319 | Authentication Bypass by Capture-replay | High
 3 | T1055 | CWE-74, CWE-643 | Improper Neutralization of Data within XPath Expressions | High
 4 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
 5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 6 | ... | ... | ... | ...
 
-There are 22 more TTP items available. Please use our online service to access the data.
+There are 21 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -89,70 +89,69 @@ ID | Type | Indicator | Confidence
 17 | File | `/admin/admin-profile.php` | High
 18 | File | `/admin/app/product.php` | High
 19 | File | `/admin/application-bwdates-reports-details.php` | High
-20 | File | `/admin/article/article-edit-run.php` | High
-21 | File | `/admin/clientview.php` | High
-22 | File | `/admin/company/controller.php` | High
-23 | File | `/admin/del_feedback.php` | High
-24 | File | `/admin/edit-accepted-appointment.php` | High
-25 | File | `/admin/edit-admin.php` | High
-26 | File | `/admin/edit-services.php` | High
-27 | File | `/admin/file_manage_view` | High
-28 | File | `/admin/index.php` | High
-29 | File | `/admin/invoice.php` | High
-30 | File | `/admin/list_localuser.php` | High
-31 | File | `/admin/login.php` | High
-32 | File | `/admin/maintenance/brand.php` | High
-33 | File | `/admin/makehtml_freelist_action.php` | High
-34 | File | `/admin/manage-pages.php` | High
-35 | File | `/admin/manage-users.php` | High
-36 | File | `/admin/media.php?action=upload&sid=0` | High
-37 | File | `/admin/pages/student-print.php` | High
-38 | File | `/admin/profile.php` | High
-39 | File | `/admin/regester.php` | High
-40 | File | `/admin/search-vehicle.php` | High
-41 | File | `/admin/student.php` | High
-42 | File | `/admin/suppliers/view_details.php` | High
-43 | File | `/admin/sys_sql_query.php` | High
-44 | File | `/admin/vacancy/index.php` | High
-45 | File | `/admins/{adminId}` | High
-46 | File | `/admin_route/inc_service_credits.php` | High
-47 | File | `/api.php` | Medium
-48 | File | `/api/dept` | Medium
-49 | File | `/api/jolokia org.jolokia.http.HttpRequestHandler#handlePostRequest` | High
-50 | File | `/api/runscript` | High
-51 | File | `/api/sys/login` | High
-52 | File | `/api/sys/set_passwd` | High
-53 | File | `/api/v1/public-chatflows/id` | High
-54 | File | `/api/v1/terminal/sessions/?limit=1` | High
-55 | File | `/app/admin/controller/Upload.php` | High
-56 | File | `/app/api/controller/default/Sqlite.php` | High
-57 | File | `/app/middleware/TokenVerify.php` | High
-58 | File | `/application/index/controller/Databasesource.php` | High
-59 | File | `/application/index/controller/File.php` | High
-60 | File | `/application/index/controller/Icon.php` | High
-61 | File | `/application/index/controller/Screen.php` | High
-62 | File | `/application/index/controller/Unity.php` | High
-63 | File | `/application/pay/controller/Api.php` | High
-64 | File | `/application/plugins/controller/Upload.php` | High
-65 | File | `/application/websocket/controller/Setting.php` | High
-66 | File | `/apply/index.php` | High
-67 | File | `/apps/login_auth.php` | High
-68 | File | `/apps/system/api/user.go` | High
-69 | File | `/assets/php/upload.php` | High
-70 | File | `/auth/auth.php?user=1` | High
-71 | File | `/b2b-supermarket/shopping-cart` | High
-72 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-73 | File | `/backend/admin/his_admin_register_patient.php` | High
-74 | File | `/bin/boa` | Medium
-75 | File | `/blog/blog.php` | High
-76 | File | `/boafrm/formFilter` | High
-77 | File | `/boafrm/formMapDelDevice` | High
-78 | File | `/building/backmgr/urlpage/mobileurl/configfile/jx2_config.ini` | High
-79 | File | `/cancel.php` | Medium
-80 | File | `/cas/logout` | Medium
-81 | ... | ... | ...
+20 | File | `/admin/clientview.php` | High
+21 | File | `/admin/company/controller.php` | High
+22 | File | `/admin/del_feedback.php` | High
+23 | File | `/admin/edit-accepted-appointment.php` | High
+24 | File | `/admin/edit-admin.php` | High
+25 | File | `/admin/edit-services.php` | High
+26 | File | `/admin/file_manage_view` | High
+27 | File | `/admin/index.php` | High
+28 | File | `/admin/invoice.php` | High
+29 | File | `/admin/list_localuser.php` | High
+30 | File | `/admin/login.php` | High
+31 | File | `/admin/maintenance/brand.php` | High
+32 | File | `/admin/makehtml_freelist_action.php` | High
+33 | File | `/admin/manage-pages.php` | High
+34 | File | `/admin/manage-users.php` | High
+35 | File | `/admin/media.php?action=upload&sid=0` | High
+36 | File | `/admin/pages/student-print.php` | High
+37 | File | `/admin/profile.php` | High
+38 | File | `/admin/regester.php` | High
+39 | File | `/admin/search-vehicle.php` | High
+40 | File | `/admin/student.php` | High
+41 | File | `/admin/suppliers/view_details.php` | High
+42 | File | `/admin/sys_sql_query.php` | High
+43 | File | `/admin/vacancy/index.php` | High
+44 | File | `/admins/{adminId}` | High
+45 | File | `/admin_route/inc_service_credits.php` | High
+46 | File | `/api.php` | Medium
+47 | File | `/api/dept` | Medium
+48 | File | `/api/jolokia org.jolokia.http.HttpRequestHandler#handlePostRequest` | High
+49 | File | `/api/sys/login` | High
+50 | File | `/api/sys/set_passwd` | High
+51 | File | `/api/v1/public-chatflows/id` | High
+52 | File | `/app/admin/controller/Upload.php` | High
+53 | File | `/app/api/controller/default/Sqlite.php` | High
+54 | File | `/app/middleware/TokenVerify.php` | High
+55 | File | `/application/index/controller/Databasesource.php` | High
+56 | File | `/application/index/controller/File.php` | High
+57 | File | `/application/index/controller/Icon.php` | High
+58 | File | `/application/index/controller/Screen.php` | High
+59 | File | `/application/index/controller/Unity.php` | High
+60 | File | `/application/pay/controller/Api.php` | High
+61 | File | `/application/plugins/controller/Upload.php` | High
+62 | File | `/application/websocket/controller/Setting.php` | High
+63 | File | `/apply/index.php` | High
+64 | File | `/apps/login_auth.php` | High
+65 | File | `/apps/system/api/user.go` | High
+66 | File | `/assets/php/upload.php` | High
+67 | File | `/auth/auth.php?user=1` | High
+68 | File | `/b2b-supermarket/shopping-cart` | High
+69 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+70 | File | `/backend/admin/his_admin_register_patient.php` | High
+71 | File | `/bin/boa` | Medium
+72 | File | `/blog/blog.php` | High
+73 | File | `/boafrm/formFilter` | High
+74 | File | `/boafrm/formMapDelDevice` | High
+75 | File | `/building/backmgr/urlpage/mobileurl/configfile/jx2_config.ini` | High
+76 | File | `/cancel.php` | Medium
+77 | File | `/cas/logout` | Medium
+78 | File | `/category.php` | High
+79 | File | `/cgi` | Low
+80 | ... | ... | ...
 
-There are 710 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 700 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

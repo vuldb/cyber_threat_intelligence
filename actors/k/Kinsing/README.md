@@ -24,7 +24,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [CN](https://vuldb.com/country/cn)
 * ...
 
-There are 5 more country items available. Please use our online service to access the data.
+There are 7 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -37,31 +37,32 @@ ID | IP address | Hostname | Campaign | Confidence
 3 | [5.34.183.14](https://vuldb.com/ip/5.34.183.14) | vds-904894.hosted-by-itldc.com | - | High
 4 | [5.34.183.145](https://vuldb.com/ip/5.34.183.145) | a.sadeghi | - | High
 5 | [5.35.101.62](https://vuldb.com/ip/5.35.101.62) | hosted-by.ruweb.net | CVE-2023-32315 | High
-6 | [31.184.240.34](https://vuldb.com/ip/31.184.240.34) | 106863.web.hosting-russia.ru | CVE-2023-32315 | High
-7 | [31.210.20.181](https://vuldb.com/ip/31.210.20.181) | - | Log4Shell | High
-8 | [34.81.218.76](https://vuldb.com/ip/34.81.218.76) | 76.218.81.34.bc.googleusercontent.com | Log4Shell | Medium
-9 | [42.112.28.216](https://vuldb.com/ip/42.112.28.216) | midp.highlatrol.com | Log4Shell | High
-10 | [45.10.88.102](https://vuldb.com/ip/45.10.88.102) | 45.10.88.102.cl.darnytsia.net | - | High
-11 | [45.10.88.124](https://vuldb.com/ip/45.10.88.124) | - | - | High
-12 | [45.15.158.124](https://vuldb.com/ip/45.15.158.124) | - | - | High
-13 | [45.67.230.68](https://vuldb.com/ip/45.67.230.68) | vm330138.pq.hosting | - | High
-14 | [45.95.169.118](https://vuldb.com/ip/45.95.169.118) | zb64.antoniagavve.live | - | High
-15 | [45.129.2.107](https://vuldb.com/ip/45.129.2.107) | - | Log4Shell | High
-16 | [45.137.151.106](https://vuldb.com/ip/45.137.151.106) | - | Log4Shell | High
-17 | [45.137.155.55](https://vuldb.com/ip/45.137.155.55) | vm360194.pq.hosting | Log4Shell | High
-18 | [45.142.214.48](https://vuldb.com/ip/45.142.214.48) | server.com | Log4Shell | High
-19 | [45.147.201.186](https://vuldb.com/ip/45.147.201.186) | - | - | High
-20 | [45.153.231.22](https://vuldb.com/ip/45.153.231.22) | electacasper.example.com | - | High
-21 | [45.156.23.210](https://vuldb.com/ip/45.156.23.210) | - | Log4Shell | High
-22 | [46.17.43.156](https://vuldb.com/ip/46.17.43.156) | - | CVE-2023-46604 | High
-23 | [51.222.154.100](https://vuldb.com/ip/51.222.154.100) | ns577710.ip-51-222-154.net | CVE-2023-32315 | High
-24 | [62.76.41.46](https://vuldb.com/ip/62.76.41.46) | 392.mighost.ru | Log4Shell | High
-25 | [62.113.113.60](https://vuldb.com/ip/62.113.113.60) | v2065801.hosted-by-vdsina.ru | CVE-2022-36804 | High
-26 | [62.113.115.166](https://vuldb.com/ip/62.113.115.166) | v2296482.hosted-by-vdsina.ru | CVE-2022-36804 | High
-27 | [65.21.151.9](https://vuldb.com/ip/65.21.151.9) | static.9.151.21.65.clients.your-server.de | CVE-2023-32315 | High
-28 | ... | ... | ... | ...
+6 | [23.254.195.48](https://vuldb.com/ip/23.254.195.48) | - | - | High
+7 | [31.184.240.34](https://vuldb.com/ip/31.184.240.34) | 106863.web.hosting-russia.ru | CVE-2023-32315 | High
+8 | [31.210.20.181](https://vuldb.com/ip/31.210.20.181) | - | Log4Shell | High
+9 | [34.81.218.76](https://vuldb.com/ip/34.81.218.76) | 76.218.81.34.bc.googleusercontent.com | Log4Shell | Medium
+10 | [42.112.28.216](https://vuldb.com/ip/42.112.28.216) | midp.highlatrol.com | Log4Shell | High
+11 | [45.10.88.102](https://vuldb.com/ip/45.10.88.102) | 45.10.88.102.cl.darnytsia.net | - | High
+12 | [45.10.88.124](https://vuldb.com/ip/45.10.88.124) | - | - | High
+13 | [45.15.158.124](https://vuldb.com/ip/45.15.158.124) | - | - | High
+14 | [45.67.230.68](https://vuldb.com/ip/45.67.230.68) | vm330138.pq.hosting | - | High
+15 | [45.95.169.118](https://vuldb.com/ip/45.95.169.118) | zb64.antoniagavve.live | - | High
+16 | [45.129.2.107](https://vuldb.com/ip/45.129.2.107) | - | Log4Shell | High
+17 | [45.137.151.106](https://vuldb.com/ip/45.137.151.106) | - | Log4Shell | High
+18 | [45.137.155.55](https://vuldb.com/ip/45.137.155.55) | vm360194.pq.hosting | Log4Shell | High
+19 | [45.142.214.48](https://vuldb.com/ip/45.142.214.48) | server.com | Log4Shell | High
+20 | [45.147.201.186](https://vuldb.com/ip/45.147.201.186) | - | - | High
+21 | [45.153.231.22](https://vuldb.com/ip/45.153.231.22) | electacasper.example.com | - | High
+22 | [45.156.23.210](https://vuldb.com/ip/45.156.23.210) | - | Log4Shell | High
+23 | [46.17.43.156](https://vuldb.com/ip/46.17.43.156) | - | CVE-2023-46604 | High
+24 | [51.222.154.100](https://vuldb.com/ip/51.222.154.100) | ns577710.ip-51-222-154.net | CVE-2023-32315 | High
+25 | [62.76.41.46](https://vuldb.com/ip/62.76.41.46) | 392.mighost.ru | Log4Shell | High
+26 | [62.113.113.60](https://vuldb.com/ip/62.113.113.60) | v2065801.hosted-by-vdsina.ru | CVE-2022-36804 | High
+27 | [62.113.115.166](https://vuldb.com/ip/62.113.115.166) | v2296482.hosted-by-vdsina.ru | CVE-2022-36804 | High
+28 | [65.21.151.9](https://vuldb.com/ip/65.21.151.9) | static.9.151.21.65.clients.your-server.de | CVE-2023-32315 | High
+29 | ... | ... | ... | ...
 
-There are 109 more IOC items available. Please use our online service to access the data.
+There are 112 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -83,13 +84,13 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `/add_librarian.php` | High
-2 | File | `/api/baskets/{name}` | High
+2 | File | `/aim/storage/query.py` | High
 3 | File | `/application/index/controller/Databasesource.php` | High
 4 | File | `/cgi-bin/nas_sharing.cgi` | High
 5 | File | `/forum1.php` | Medium
 6 | ... | ... | ...
 
-There are 37 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 38 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -115,6 +116,7 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://urlhaus.abuse.ch/url/3758771/
 * https://urlhaus.abuse.ch/url/3792567/
 * https://urlhaus.abuse.ch/url/3856308/
+* https://urlhaus.abuse.ch/url/3944343/
 * https://www.trendmicro.com/content/dam/trendmicro/global/en/research/21/l/patch-now-apache-log4j-vulnerability-called-log4shell-being-actively-exploited/IOCs-PatchNow-Log4Shell-Vulnerability.txt
 * https://www.trustwave.com/en-us/resources/blogs/spiderlabs-blog/honeypot-recon-enterprise-applications-honeypot-unveiling-findings-from-six-worldwide-locations/
 * https://www.vulncheck.com/blog/return-of-the-kinsing

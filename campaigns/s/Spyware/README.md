@@ -1,16 +1,16 @@
 # Spyware - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the campaign known as _Spyware_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the campaign known as _Spyware_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor](https://vuldb.com/?actor)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Spyware:
 
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* [AU](https://vuldb.com/?country.au)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [AU](https://vuldb.com/country/au)
 * ...
 
 There are 11 more country items available. Please use our online service to access the data.
@@ -21,7 +21,7 @@ These _actors_ are associated with Spyware or other actors linked to the campaig
 
 ID | Actor | Confidence
 -- | ----- | ----------
-1 | [India Police](https://vuldb.com/?actor.india_police) | High
+1 | [India Police](https://vuldb.com/actor/india_police) | High
 
 ## IOC - Indicator of Compromise
 
@@ -29,15 +29,15 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [5.1.82.106](https://vuldb.com/?ip.5.1.82.106) | 5-1-82-106.static.creoline.net | [India Police](https://vuldb.com/?actor.india_police) | High
-2 | [8.5.1.33](https://vuldb.com/?ip.8.5.1.33) | - | [India Police](https://vuldb.com/?actor.india_police) | High
-3 | [8.5.1.49](https://vuldb.com/?ip.8.5.1.49) | - | [India Police](https://vuldb.com/?actor.india_police) | High
-4 | [34.246.254.156](https://vuldb.com/?ip.34.246.254.156) | ec2-34-246-254-156.eu-west-1.compute.amazonaws.com | [India Police](https://vuldb.com/?actor.india_police) | Medium
-5 | [36.86.63.182](https://vuldb.com/?ip.36.86.63.182) | - | [India Police](https://vuldb.com/?actor.india_police) | High
-6 | [52.4.209.250](https://vuldb.com/?ip.52.4.209.250) | ec2-52-4-209-250.compute-1.amazonaws.com | [India Police](https://vuldb.com/?actor.india_police) | Medium
-7 | [54.210.47.225](https://vuldb.com/?ip.54.210.47.225) | ec2-54-210-47-225.compute-1.amazonaws.com | [India Police](https://vuldb.com/?actor.india_police) | Medium
-8 | [64.15.205.100](https://vuldb.com/?ip.64.15.205.100) | - | [India Police](https://vuldb.com/?actor.india_police) | High
-9 | [64.15.205.101](https://vuldb.com/?ip.64.15.205.101) | - | [India Police](https://vuldb.com/?actor.india_police) | High
+1 | [5.1.82.106](https://vuldb.com/ip/5.1.82.106) | 5-1-82-106.static.creoline.net | [India Police](https://vuldb.com/actor/india_police) | High
+2 | [8.5.1.33](https://vuldb.com/ip/8.5.1.33) | - | [India Police](https://vuldb.com/actor/india_police) | High
+3 | [8.5.1.49](https://vuldb.com/ip/8.5.1.49) | - | [India Police](https://vuldb.com/actor/india_police) | High
+4 | [34.246.254.156](https://vuldb.com/ip/34.246.254.156) | ec2-34-246-254-156.eu-west-1.compute.amazonaws.com | [India Police](https://vuldb.com/actor/india_police) | Medium
+5 | [36.86.63.182](https://vuldb.com/ip/36.86.63.182) | - | [India Police](https://vuldb.com/actor/india_police) | High
+6 | [52.4.209.250](https://vuldb.com/ip/52.4.209.250) | ec2-52-4-209-250.compute-1.amazonaws.com | [India Police](https://vuldb.com/actor/india_police) | Medium
+7 | [54.210.47.225](https://vuldb.com/ip/54.210.47.225) | ec2-54-210-47-225.compute-1.amazonaws.com | [India Police](https://vuldb.com/actor/india_police) | Medium
+8 | [64.15.205.100](https://vuldb.com/ip/64.15.205.100) | - | [India Police](https://vuldb.com/actor/india_police) | High
+9 | [64.15.205.101](https://vuldb.com/ip/64.15.205.101) | - | [India Police](https://vuldb.com/actor/india_police) | High
 10 | ... | ... | ... | ...
 
 There are 35 more IOC items available. Please use our online service to access the data.
@@ -86,9 +86,9 @@ The following list contains _external sources_ which discuss the campaign and th
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

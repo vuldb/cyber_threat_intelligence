@@ -4,6 +4,12 @@ These _indicators_ were reported, collected, and generated during the [VulDB CTI
 
 _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
+## Countries
+
+These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with YamaBot:
+
+* [CH](https://vuldb.com/country/ch)
+
 ## Actors
 
 These _actors_ are associated with YamaBot or other actors linked to the campaign.
@@ -19,6 +25,25 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
 1 | [213.180.180.154](https://vuldb.com/ip/213.180.180.154) | 154.180.180.213.static.wline.lns.sme.cust.swisscom.ch | [Lazarus](https://vuldb.com/actor/lazarus) | High
+
+## TTP - Tactics, Techniques, Procedures
+
+_Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK techniques used within YamaBot. This data is unique as it uses our predictive model for actor profiling.
+
+ID | Technique | Weakness | Description | Confidence
+-- | --------- | -------- | ----------- | ----------
+1 | T1059 | CWE-94 | Argument Injection | High
+2 | T1608.002 | CWE-434 | Incomplete Identification of Uploaded File Variables | High
+
+## IOA - Indicator of Attack
+
+These _indicators of attack_ (IOA) list the potential fragments used for technical activities like reconnaissance, exploitation, privilege escalation, and exfiltration during YamaBot. This data is unique as it uses our predictive model for actor profiling.
+
+ID | Type | Indicator | Confidence
+-- | ---- | --------- | ----------
+1 | File | `modsys/console/admin.php` | High
+2 | File | `server/controller/userController.js` | High
+3 | Argument | `text` | Low
 
 ## References
 

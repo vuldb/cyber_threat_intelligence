@@ -38,9 +38,10 @@ ID | IP address | Hostname | Campaign | Confidence
 9 | [45.88.186.54](https://vuldb.com/ip/45.88.186.54) | - | - | High
 10 | [45.88.186.67](https://vuldb.com/ip/45.88.186.67) | - | - | High
 11 | [45.138.16.87](https://vuldb.com/ip/45.138.16.87) | 45.138.16.87.powered.by.rdp.sh | - | High
-12 | ... | ... | ... | ...
+12 | [45.141.233.108](https://vuldb.com/ip/45.141.233.108) | - | - | High
+13 | ... | ... | ... | ...
 
-There are 44 more IOC items available. Please use our online service to access the data.
+There are 49 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -109,89 +110,89 @@ ID | Type | Indicator | Confidence
 44 | File | `/Admin/delete-fee.php` | High
 45 | File | `/admin/delete_file.php` | High
 46 | File | `/admin/delete_s3.php` | High
-47 | File | `/admin/delete_s6.php` | High
-48 | File | `/admin/delete_user.php` | High
-49 | File | `/admin/edit-art-product-detail.php?editid=2` | High
-50 | File | `/admin/edit-category.php` | High
-51 | File | `/admin/edit-teacher-detail.php` | High
-52 | File | `/admin/edit-user.php` | High
-53 | File | `/admin/edit_account.php` | High
-54 | File | `/admin/edit_expenses.php` | High
-55 | File | `/admin/edit_room.php` | High
-56 | File | `/admin/edit_student_query.php` | High
-57 | File | `/admin/extend/list.html` | High
-58 | File | `/admin/includes/edit_post.php` | High
-59 | File | `/admin/index.php` | High
-60 | File | `/admin/index.php?page=user-profile` | High
-61 | File | `/Admin/login.php` | High
-62 | File | `/admin/login.php` | High
-63 | File | `/admin/manage-admins.php` | High
-64 | File | `/admin/manage-foreigners-ticket.php` | High
-65 | File | `/admin/manage_movie.php` | High
-66 | File | `/admin/mechanics/manage_mechanic.php` | High
-67 | File | `/admin/menu.php` | High
-68 | File | `/admin/modules/room/index.php` | High
-69 | File | `/admin/navbar.php` | High
-70 | File | `/admin/network/diag_traceroute` | High
-71 | File | `/admin/new-autoortaxi-entry-form.php` | High
-72 | File | `/admin/operation/user.php` | High
-73 | File | `/admin/patients/view_history.php` | High
-74 | File | `/admin/product.php` | High
-75 | File | `/admin/profile.php` | High
-76 | File | `/admin/registration.php` | High
-77 | File | `/admin/replymsg.php` | High
-78 | File | `/admin/rooms.php` | High
-79 | File | `/admin/save_student.php` | High
-80 | File | `/admin/search-report-details.php` | High
-81 | File | `/admin/search.php` | High
-82 | File | `/admin/search_student.php` | High
-83 | File | `/admin/send_message.php` | High
-84 | File | `/admin/students/manage_academic.php` | High
-85 | File | `/admin/tags/save` | High
-86 | File | `/admin/teacher-attendance.php` | High
-87 | File | `/admin/transaction/deposit` | High
-88 | File | `/admin/update-progress.php` | High
-89 | File | `/admin/update_main_topic_img.php?topic_id=529` | High
-90 | File | `/admin/update_s3.php` | High
-91 | File | `/admin/update_s6.php` | High
-92 | File | `/admin/update_s7.php` | High
-93 | File | `/admin/user-bookings.php` | High
-94 | File | `/admin/user/index.php?view=edit` | High
-95 | File | `/admin/user/user-move-run.php` | High
-96 | File | `/admin/wangkan_list.php` | High
-97 | File | `/admin/yesterday-reg-users.php` | High
-98 | File | `/admin79f2ec220c7e.php?c=api&m=demo&name=mobile` | High
-99 | File | `/Adminadd.php` | High
-100 | File | `/adminapi/system/file/openfile` | High
-101 | File | `/Admindelete.php` | High
-102 | File | `/administrator/addcategory.php` | High
-103 | File | `/Administrator/PHP/AdminUpdateUser.php` | High
-104 | File | `/adminPage/conf/check` | High
-105 | File | `/ajax.php?action=calculate_payroll` | High
-106 | File | `/ajax.php?action=delete_supplier` | High
-107 | File | `/ajax.php?action=login` | High
-108 | File | `/ajax.php?action=save_payroll` | High
-109 | File | `/ajax.php?action=save_plan` | High
-110 | File | `/ajax.php?action=save_product` | High
-111 | File | `/ajax.php?action=save_sales` | High
-112 | File | `/ajax.php?action=save_type` | High
-113 | File | `/ajax.php?Ajax=GetModal_Sensor_Graph` | High
-114 | File | `/ajax/php/leaf_search.php` | High
-115 | File | `/alphaware/summary.php` | High
-116 | File | `/api/admin/common/download/templates` | High
-117 | File | `/api/esps` | Medium
-118 | File | `/api/File/downloadFile` | High
-119 | File | `/api/files/recipepictures/` | High
-120 | File | `/api/jobs` | Medium
-121 | File | `/api/login/auth` | High
-122 | File | `/api/settings` | High
-123 | File | `/api/sys/login` | High
-124 | File | `/api/v1/status-page/:url` | High
-125 | File | `/api/wizard/getCapability` | High
-126 | File | `/api/wizard/getNetworkStatus` | High
+47 | File | `/admin/delete_user.php` | High
+48 | File | `/admin/edit-art-product-detail.php?editid=2` | High
+49 | File | `/admin/edit-category.php` | High
+50 | File | `/admin/edit-teacher-detail.php` | High
+51 | File | `/admin/edit-user.php` | High
+52 | File | `/admin/edit_account.php` | High
+53 | File | `/admin/edit_expenses.php` | High
+54 | File | `/admin/edit_room.php` | High
+55 | File | `/admin/edit_student_query.php` | High
+56 | File | `/admin/extend/list.html` | High
+57 | File | `/admin/includes/edit_post.php` | High
+58 | File | `/admin/index.php` | High
+59 | File | `/admin/index.php?page=user-profile` | High
+60 | File | `/Admin/login.php` | High
+61 | File | `/admin/login.php` | High
+62 | File | `/admin/manage-admins.php` | High
+63 | File | `/admin/manage-foreigners-ticket.php` | High
+64 | File | `/admin/manage_movie.php` | High
+65 | File | `/admin/mechanics/manage_mechanic.php` | High
+66 | File | `/admin/menu.php` | High
+67 | File | `/admin/modules/room/index.php` | High
+68 | File | `/admin/navbar.php` | High
+69 | File | `/admin/network/diag_traceroute` | High
+70 | File | `/admin/new-autoortaxi-entry-form.php` | High
+71 | File | `/admin/operation/user.php` | High
+72 | File | `/admin/patients/view_history.php` | High
+73 | File | `/admin/product.php` | High
+74 | File | `/admin/profile.php` | High
+75 | File | `/admin/registration.php` | High
+76 | File | `/admin/replymsg.php` | High
+77 | File | `/admin/rooms.php` | High
+78 | File | `/admin/save_student.php` | High
+79 | File | `/admin/search-report-details.php` | High
+80 | File | `/admin/search.php` | High
+81 | File | `/admin/search_student.php` | High
+82 | File | `/admin/send_message.php` | High
+83 | File | `/admin/students/manage_academic.php` | High
+84 | File | `/admin/teacher-attendance.php` | High
+85 | File | `/admin/transaction/deposit` | High
+86 | File | `/admin/update-progress.php` | High
+87 | File | `/admin/update_main_topic_img.php?topic_id=529` | High
+88 | File | `/admin/update_s3.php` | High
+89 | File | `/admin/update_s6.php` | High
+90 | File | `/admin/update_s7.php` | High
+91 | File | `/admin/user-bookings.php` | High
+92 | File | `/admin/user/index.php?view=edit` | High
+93 | File | `/admin/user/user-move-run.php` | High
+94 | File | `/admin/wangkan_list.php` | High
+95 | File | `/admin/yesterday-reg-users.php` | High
+96 | File | `/admin79f2ec220c7e.php?c=api&m=demo&name=mobile` | High
+97 | File | `/Adminadd.php` | High
+98 | File | `/adminapi/system/file/openfile` | High
+99 | File | `/Admindelete.php` | High
+100 | File | `/administrator/addcategory.php` | High
+101 | File | `/Administrator/PHP/AdminUpdateUser.php` | High
+102 | File | `/adminPage/conf/check` | High
+103 | File | `/ajax.php?action=calculate_payroll` | High
+104 | File | `/ajax.php?action=delete_supplier` | High
+105 | File | `/ajax.php?action=login` | High
+106 | File | `/ajax.php?action=save_payroll` | High
+107 | File | `/ajax.php?action=save_plan` | High
+108 | File | `/ajax.php?action=save_product` | High
+109 | File | `/ajax.php?action=save_sales` | High
+110 | File | `/ajax.php?action=save_type` | High
+111 | File | `/ajax.php?Ajax=GetModal_Sensor_Graph` | High
+112 | File | `/ajax/php/leaf_search.php` | High
+113 | File | `/alphaware/summary.php` | High
+114 | File | `/api/admin/common/download/templates` | High
+115 | File | `/api/esps` | Medium
+116 | File | `/api/File/downloadFile` | High
+117 | File | `/api/files/recipepictures/` | High
+118 | File | `/api/jobs` | Medium
+119 | File | `/api/login/auth` | High
+120 | File | `/api/settings` | High
+121 | File | `/api/sys/login` | High
+122 | File | `/api/v1/status-page/:url` | High
+123 | File | `/api/wizard/getCapability` | High
+124 | File | `/api/wizard/getNetworkStatus` | High
+125 | File | `/api/wizard/setLanguage` | High
+126 | File | `/app/api/controller/collect.php` | High
 127 | ... | ... | ...
 
-There are 1128 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 1124 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -245,6 +246,12 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://urlhaus.abuse.ch/url/3812992/
 * https://urlhaus.abuse.ch/url/3814787/
 * https://urlhaus.abuse.ch/url/3874718/
+* https://urlhaus.abuse.ch/url/3894321/
+* https://urlhaus.abuse.ch/url/3894322/
+* https://urlhaus.abuse.ch/url/3918375/
+* https://urlhaus.abuse.ch/url/3920998/
+* https://urlhaus.abuse.ch/url/3924958/
+* https://urlhaus.abuse.ch/url/4041577/
 * https://www.microsoft.com/en-us/security/blog/2026/05/26/poisoned-search-results-gpu-mining-cryptojacking-campaign-abusing-screenconnect-microsoft-net-utilities/
 
 ## Literature

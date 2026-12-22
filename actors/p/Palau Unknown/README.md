@@ -9,11 +9,11 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Palau Unknown:
 
 * [US](https://vuldb.com/country/us)
+* [TR](https://vuldb.com/country/tr)
 * [GB](https://vuldb.com/country/gb)
-* [CF](https://vuldb.com/country/cf)
 * ...
 
-There are 28 more country items available. Please use our online service to access the data.
+There are 27 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -70,71 +70,74 @@ ID | Type | Indicator | Confidence
 13 | File | `/admin#themes` | High
 14 | File | `/admin-cp/logs/email` | High
 15 | File | `/admin-profile.php` | High
-16 | File | `/admin/accepted-appointment.php` | High
-17 | File | `/admin/add-doctor.php` | High
-18 | File | `/admin/add_category.php` | High
-19 | File | `/admin/admin_login.php` | High
-20 | File | `/admin/ajax.php?action=login` | High
-21 | File | `/Admin/assets/backend/seller/add_seller.php` | High
-22 | File | `/admin/bookList?page=1&limit=10` | High
-23 | File | `/admin/case-type` | High
-24 | File | `/admin/category/view_category.php` | High
-25 | File | `/Admin/changepassword.php` | High
-26 | File | `/admin/checklogin.php` | High
-27 | File | `/admin/contact-us.php` | High
-28 | File | `/admin/Create_category.php` | High
-29 | File | `/admin/create_product.php` | High
-30 | File | `/admin/delete_activity.php` | High
-31 | File | `/admin/delete_expenses.php` | High
-32 | File | `/admin/delete_file.php` | High
-33 | File | `/admin/edit-customer-detailed.php` | High
-34 | File | `/admin/edit-doctor.php` | High
-35 | File | `/admin/edit_manufacturer.php` | High
-36 | File | `/admin/index.php` | High
-37 | File | `/admin/ind_backstage.php` | High
-38 | File | `/admin/login.php` | High
-39 | File | `/admin/manage-admins.php` | High
-40 | File | `/admin/manage-art-medium.php` | High
-41 | File | `/admin/manage-services.php` | High
-42 | File | `/admin/manage-subadmins.php` | High
-43 | File | `/admin/manage-users.php` | High
-44 | File | `/admin/manage_user.php` | High
-45 | File | `/admin/menu.php` | High
-46 | File | `/admin/modules/course/index.php` | High
-47 | File | `/admin/modules/subject/edit.php` | High
-48 | File | `/admin/modules/subject/index.php` | High
-49 | File | `/admin/reset-password.php` | High
-50 | File | `/admin/search.php` | High
-51 | File | `/admin/subject/controller.php` | High
-52 | File | `/admin/SysModule/upload/ajaxmodel/upload/uploadfilepath/sysmodule_1` | High
-53 | File | `/admin/system/structure/getdirectorydata/web/baseinfo/companyManage` | High
-54 | File | `/admin/update_student.php` | High
-55 | File | `/admin/user/user-move-run.php` | High
-56 | File | `/admin/view-appointment.php` | High
-57 | File | `/admin/view-member-report.php` | High
-58 | File | `/admindetail.php?action=edit` | High
-59 | File | `/Administrator/PHP/AdminUpdateCategory.php` | High
-60 | File | `/adv_mac_filter.php` | High
-61 | File | `/ajax.php?action=delete_tenant` | High
-62 | File | `/ajax.php?action=save_course` | High
-63 | File | `/ajax.php?action=save_ticket` | High
-64 | File | `/ajax_city.php` | High
-65 | File | `/api/controllers/merchant/shop/PosterController.php` | High
-66 | File | `/api/employees` | High
-67 | File | `/api/jobs` | Medium
-68 | File | `/api/store_integral/order/detail/:uni` | High
-69 | File | `/api/system/other` | High
-70 | File | `/app/platform/controllers/ResetpwdController.php` | High
-71 | File | `/application/pay/controller/Index.php` | High
-72 | File | `/application/user/controller/Index.php` | High
-73 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-74 | File | `/backend/admin/his_admin_register_patient.php` | High
-75 | File | `/bin/boa` | Medium
-76 | File | `/bloodrequest.php` | High
-77 | File | `/boafrm/formFilter` | High
-78 | ... | ... | ...
+16 | File | `/admin.php/update/getFile.html` | High
+17 | File | `/admin/accepted-appointment.php` | High
+18 | File | `/admin/add-doctor.php` | High
+19 | File | `/admin/add_category.php` | High
+20 | File | `/admin/admin_login.php` | High
+21 | File | `/admin/ajax.php?action=login` | High
+22 | File | `/Admin/assets/backend/seller/add_seller.php` | High
+23 | File | `/admin/assets/plugins/DataTables/media/unit_testing/templates/dom_data_th.php` | High
+24 | File | `/admin/bill.php` | High
+25 | File | `/admin/bookList?page=1&limit=10` | High
+26 | File | `/admin/case-type` | High
+27 | File | `/admin/category/view_category.php` | High
+28 | File | `/Admin/changepassword.php` | High
+29 | File | `/admin/checklogin.php` | High
+30 | File | `/admin/contact-us.php` | High
+31 | File | `/admin/Create_category.php` | High
+32 | File | `/admin/create_product.php` | High
+33 | File | `/admin/delete_activity.php` | High
+34 | File | `/admin/delete_expenses.php` | High
+35 | File | `/admin/delete_file.php` | High
+36 | File | `/admin/edit-customer-detailed.php` | High
+37 | File | `/admin/edit-doctor.php` | High
+38 | File | `/admin/get_price.php` | High
+39 | File | `/admin/index.php` | High
+40 | File | `/admin/ind_backstage.php` | High
+41 | File | `/admin/keyWord_deal.php?mudi=add` | High
+42 | File | `/admin/login.php` | High
+43 | File | `/admin/manage-admins.php` | High
+44 | File | `/admin/manage-art-medium.php` | High
+45 | File | `/admin/manage-services.php` | High
+46 | File | `/admin/manage-subadmins.php` | High
+47 | File | `/admin/manage-users.php` | High
+48 | File | `/admin/manage_user.php` | High
+49 | File | `/admin/menu.php` | High
+50 | File | `/admin/modules/course/index.php` | High
+51 | File | `/admin/modules/subject/edit.php` | High
+52 | File | `/admin/modules/subject/index.php` | High
+53 | File | `/admin/reset-password.php` | High
+54 | File | `/admin/search.php` | High
+55 | File | `/admin/subject/controller.php` | High
+56 | File | `/admin/system/structure/getdirectorydata/web/baseinfo/companyManage` | High
+57 | File | `/admin/update_student.php` | High
+58 | File | `/admin/user/user-move-run.php` | High
+59 | File | `/admin/view-appointment.php` | High
+60 | File | `/admin/view-member-report.php` | High
+61 | File | `/admindetail.php?action=edit` | High
+62 | File | `/Administrator/PHP/AdminUpdateCategory.php` | High
+63 | File | `/adv_mac_filter.php` | High
+64 | File | `/ajax.php?action=delete_tenant` | High
+65 | File | `/ajax.php?action=save_course` | High
+66 | File | `/ajax.php?action=save_ticket` | High
+67 | File | `/ajax_city.php` | High
+68 | File | `/api/employees` | High
+69 | File | `/api/jobs` | Medium
+70 | File | `/api/store_integral/order/detail/:uni` | High
+71 | File | `/api/system/other` | High
+72 | File | `/app/platform/controllers/ResetpwdController.php` | High
+73 | File | `/application/pay/controller/Index.php` | High
+74 | File | `/application/user/controller/Index.php` | High
+75 | File | `/apps/acs-commons/content/page-compare.html` | High
+76 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+77 | File | `/backend/admin/his_admin_register_patient.php` | High
+78 | File | `/bin/boa` | Medium
+79 | File | `/bloodrequest.php` | High
+80 | File | `/boafrm/formFilter` | High
+81 | ... | ... | ...
 
-There are 685 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 712 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

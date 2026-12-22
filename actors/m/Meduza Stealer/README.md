@@ -1,14 +1,15 @@
 # Meduza Stealer - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Meduza Stealer](https://vuldb.com/?actor.meduza_stealer). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Meduza Stealer](https://vuldb.com/actor/meduza_stealer). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.meduza_stealer](https://vuldb.com/?actor.meduza_stealer)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/meduza_stealer](https://vuldb.com/actor/meduza_stealer)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Meduza Stealer:
 
-* [LA](https://vuldb.com/?country.la)
+* [MY](https://vuldb.com/country/my)
+* [LA](https://vuldb.com/country/la)
 
 ## IOC - Indicator of Compromise
 
@@ -16,71 +17,71 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [2.56.109.134](https://vuldb.com/?ip.2.56.109.134) | - | - | High
-2 | [5.42.72.7](https://vuldb.com/?ip.5.42.72.7) | disillusioned-letter.aeza.network | - | High
-3 | [5.42.72.48](https://vuldb.com/?ip.5.42.72.48) | affable-team.aeza.one | - | High
-4 | [5.42.73.150](https://vuldb.com/?ip.5.42.73.150) | Serverfortest.aeza.network | - | High
-5 | [5.42.73.251](https://vuldb.com/?ip.5.42.73.251) | RGF2aWQgQm9yaXNv.aeza.one | - | High
-6 | [5.42.77.121](https://vuldb.com/?ip.5.42.77.121) | repulsive-blow.aeza.network | - | High
-7 | [5.42.78.61](https://vuldb.com/?ip.5.42.78.61) | waggish-aftermath.aeza.network | - | High
-8 | [5.42.94.65](https://vuldb.com/?ip.5.42.94.65) | shrewd-sleet.aeza.network | - | High
-9 | [5.42.99.0](https://vuldb.com/?ip.5.42.99.0) | - | - | High
-10 | [5.42.101.184](https://vuldb.com/?ip.5.42.101.184) | frightening-mask.aeza.network | - | High
-11 | [5.42.101.189](https://vuldb.com/?ip.5.42.101.189) | handsome-grip.aeza.network | - | High
-12 | [5.42.102.43](https://vuldb.com/?ip.5.42.102.43) | horse-yellow.aeza.network | - | High
-13 | [5.42.103.11](https://vuldb.com/?ip.5.42.103.11) | nauseating-punishment.aeza.network | - | High
-14 | [5.42.103.173](https://vuldb.com/?ip.5.42.103.173) | swanky-rose.aeza.network | - | High
-15 | [5.42.106.42](https://vuldb.com/?ip.5.42.106.42) | merry-minute.aeza.network | - | High
-16 | [5.42.106.164](https://vuldb.com/?ip.5.42.106.164) | 5-42-106-164.colomna.net | - | High
-17 | [5.42.107.78](https://vuldb.com/?ip.5.42.107.78) | balmy-bird.aeza.network | - | High
-18 | [5.42.107.163](https://vuldb.com/?ip.5.42.107.163) | clean-trick.aeza.network | - | High
-19 | [5.154.181.87](https://vuldb.com/?ip.5.154.181.87) | 757217-vds-yevhen.dorozhnyi.gmhost.pp.ua | - | High
-20 | [5.182.86.32](https://vuldb.com/?ip.5.182.86.32) | general-scarecrow.aeza.network | - | High
-21 | [5.182.86.194](https://vuldb.com/?ip.5.182.86.194) | colorful-lake.aeza.network | - | High
-22 | [5.182.86.229](https://vuldb.com/?ip.5.182.86.229) | early-writer.aeza.network | - | High
-23 | [5.182.87.27](https://vuldb.com/?ip.5.182.87.27) | 0M.aeza.network | - | High
-24 | [5.182.87.130](https://vuldb.com/?ip.5.182.87.130) | TestCrypt.aeza.network | - | High
-25 | [5.182.87.145](https://vuldb.com/?ip.5.182.87.145) | careless-scarecrow.aeza.network | - | High
-26 | [5.182.87.160](https://vuldb.com/?ip.5.182.87.160) | DVD.aeza.network | - | High
-27 | [5.182.87.173](https://vuldb.com/?ip.5.182.87.173) | lewd-word.aeza.network | - | High
-28 | [5.182.87.218](https://vuldb.com/?ip.5.182.87.218) | dark-icicle.aeza.network | - | High
-29 | [5.252.118.50](https://vuldb.com/?ip.5.252.118.50) | pushy-pig.aeza.network | - | High
-30 | [5.252.155.28](https://vuldb.com/?ip.5.252.155.28) | - | - | High
-31 | [8.217.23.144](https://vuldb.com/?ip.8.217.23.144) | - | - | High
-32 | [14.0.37.128](https://vuldb.com/?ip.14.0.37.128) | - | - | High
-33 | [20.0.25.177](https://vuldb.com/?ip.20.0.25.177) | - | - | High
-34 | [31.177.108.30](https://vuldb.com/?ip.31.177.108.30) | - | - | High
-35 | [31.177.110.52](https://vuldb.com/?ip.31.177.110.52) | - | - | High
-36 | [31.220.4.134](https://vuldb.com/?ip.31.220.4.134) | - | - | High
-37 | [37.27.104.29](https://vuldb.com/?ip.37.27.104.29) | 37-27-104-29.ptr | - | High
-38 | [37.110.19.55](https://vuldb.com/?ip.37.110.19.55) | broadband-37-110-19-55.ip.moscow.rt.ru | - | High
-39 | [37.221.93.9](https://vuldb.com/?ip.37.221.93.9) | 9.93.221.37.in-addr.arpa | - | High
-40 | [38.22.104.179](https://vuldb.com/?ip.38.22.104.179) | - | - | High
-41 | [45.15.157.116](https://vuldb.com/?ip.45.15.157.116) | spiffy-sponge.aeza.network | - | High
-42 | [45.15.158.144](https://vuldb.com/?ip.45.15.158.144) | disillusioned-eyes.aeza.network | - | High
-43 | [45.15.159.130](https://vuldb.com/?ip.45.15.159.130) | mundane-spade.aeza.network | - | High
-44 | [45.59.120.155](https://vuldb.com/?ip.45.59.120.155) | 155.120.59.45.static.cloudzy.com | - | High
-45 | [45.66.228.64](https://vuldb.com/?ip.45.66.228.64) | - | - | High
-46 | [45.74.19.107](https://vuldb.com/?ip.45.74.19.107) | - | - | High
-47 | [45.88.91.239](https://vuldb.com/?ip.45.88.91.239) | - | - | High
-48 | [45.91.94.210](https://vuldb.com/?ip.45.91.94.210) | - | - | High
-49 | [45.93.20.15](https://vuldb.com/?ip.45.93.20.15) | - | - | High
-50 | [45.93.20.67](https://vuldb.com/?ip.45.93.20.67) | - | - | High
-51 | [45.93.20.207](https://vuldb.com/?ip.45.93.20.207) | - | - | High
-52 | [45.120.177.167](https://vuldb.com/?ip.45.120.177.167) | vpsmike123.example.com | - | High
-53 | [45.130.145.152](https://vuldb.com/?ip.45.130.145.152) | - | - | High
-54 | [45.136.50.73](https://vuldb.com/?ip.45.136.50.73) | - | - | High
-55 | [45.136.196.76](https://vuldb.com/?ip.45.136.196.76) | - | - | High
-56 | [45.138.16.132](https://vuldb.com/?ip.45.138.16.132) | - | - | High
-57 | [45.138.74.228](https://vuldb.com/?ip.45.138.74.228) | shy-laborer.aeza.one | - | High
-58 | [45.141.215.44](https://vuldb.com/?ip.45.141.215.44) | - | - | High
-59 | [45.141.215.173](https://vuldb.com/?ip.45.141.215.173) | - | - | High
-60 | [45.150.64.135](https://vuldb.com/?ip.45.150.64.135) | vm2407211.stark-industries.solutions | - | High
-61 | [45.150.65.121](https://vuldb.com/?ip.45.150.65.121) | vm1757649.stark-industries.solutions | - | High
-62 | [46.34.51.181](https://vuldb.com/?ip.46.34.51.181) | - | - | High
-63 | [46.226.164.150](https://vuldb.com/?ip.46.226.164.150) | - | - | High
-64 | [46.226.165.237](https://vuldb.com/?ip.46.226.165.237) | KedyDexter.aeza.network | - | High
-65 | [46.226.166.200](https://vuldb.com/?ip.46.226.166.200) | - | - | High
+1 | [2.56.109.134](https://vuldb.com/ip/2.56.109.134) | - | - | High
+2 | [5.42.72.7](https://vuldb.com/ip/5.42.72.7) | disillusioned-letter.aeza.network | - | High
+3 | [5.42.72.48](https://vuldb.com/ip/5.42.72.48) | affable-team.aeza.one | - | High
+4 | [5.42.73.150](https://vuldb.com/ip/5.42.73.150) | Serverfortest.aeza.network | - | High
+5 | [5.42.73.251](https://vuldb.com/ip/5.42.73.251) | RGF2aWQgQm9yaXNv.aeza.one | - | High
+6 | [5.42.77.121](https://vuldb.com/ip/5.42.77.121) | repulsive-blow.aeza.network | - | High
+7 | [5.42.78.61](https://vuldb.com/ip/5.42.78.61) | waggish-aftermath.aeza.network | - | High
+8 | [5.42.94.65](https://vuldb.com/ip/5.42.94.65) | shrewd-sleet.aeza.network | - | High
+9 | [5.42.99.0](https://vuldb.com/ip/5.42.99.0) | - | - | High
+10 | [5.42.101.184](https://vuldb.com/ip/5.42.101.184) | frightening-mask.aeza.network | - | High
+11 | [5.42.101.189](https://vuldb.com/ip/5.42.101.189) | handsome-grip.aeza.network | - | High
+12 | [5.42.102.43](https://vuldb.com/ip/5.42.102.43) | horse-yellow.aeza.network | - | High
+13 | [5.42.103.11](https://vuldb.com/ip/5.42.103.11) | nauseating-punishment.aeza.network | - | High
+14 | [5.42.103.173](https://vuldb.com/ip/5.42.103.173) | swanky-rose.aeza.network | - | High
+15 | [5.42.106.42](https://vuldb.com/ip/5.42.106.42) | merry-minute.aeza.network | - | High
+16 | [5.42.106.164](https://vuldb.com/ip/5.42.106.164) | 5-42-106-164.colomna.net | - | High
+17 | [5.42.107.78](https://vuldb.com/ip/5.42.107.78) | balmy-bird.aeza.network | - | High
+18 | [5.42.107.163](https://vuldb.com/ip/5.42.107.163) | clean-trick.aeza.network | - | High
+19 | [5.154.181.87](https://vuldb.com/ip/5.154.181.87) | 757217-vds-yevhen.dorozhnyi.gmhost.pp.ua | - | High
+20 | [5.182.86.32](https://vuldb.com/ip/5.182.86.32) | general-scarecrow.aeza.network | - | High
+21 | [5.182.86.194](https://vuldb.com/ip/5.182.86.194) | colorful-lake.aeza.network | - | High
+22 | [5.182.86.229](https://vuldb.com/ip/5.182.86.229) | early-writer.aeza.network | - | High
+23 | [5.182.87.27](https://vuldb.com/ip/5.182.87.27) | 0M.aeza.network | - | High
+24 | [5.182.87.130](https://vuldb.com/ip/5.182.87.130) | TestCrypt.aeza.network | - | High
+25 | [5.182.87.145](https://vuldb.com/ip/5.182.87.145) | careless-scarecrow.aeza.network | - | High
+26 | [5.182.87.160](https://vuldb.com/ip/5.182.87.160) | DVD.aeza.network | - | High
+27 | [5.182.87.173](https://vuldb.com/ip/5.182.87.173) | lewd-word.aeza.network | - | High
+28 | [5.182.87.218](https://vuldb.com/ip/5.182.87.218) | dark-icicle.aeza.network | - | High
+29 | [5.252.118.50](https://vuldb.com/ip/5.252.118.50) | pushy-pig.aeza.network | - | High
+30 | [5.252.155.28](https://vuldb.com/ip/5.252.155.28) | - | - | High
+31 | [8.217.23.144](https://vuldb.com/ip/8.217.23.144) | - | - | High
+32 | [14.0.37.128](https://vuldb.com/ip/14.0.37.128) | - | - | High
+33 | [20.0.25.177](https://vuldb.com/ip/20.0.25.177) | - | - | High
+34 | [31.177.108.30](https://vuldb.com/ip/31.177.108.30) | - | - | High
+35 | [31.177.110.52](https://vuldb.com/ip/31.177.110.52) | - | - | High
+36 | [31.220.4.134](https://vuldb.com/ip/31.220.4.134) | - | - | High
+37 | [37.27.104.29](https://vuldb.com/ip/37.27.104.29) | 37-27-104-29.ptr | - | High
+38 | [37.110.19.55](https://vuldb.com/ip/37.110.19.55) | broadband-37-110-19-55.ip.moscow.rt.ru | - | High
+39 | [37.221.93.9](https://vuldb.com/ip/37.221.93.9) | 9.93.221.37.in-addr.arpa | - | High
+40 | [38.22.104.179](https://vuldb.com/ip/38.22.104.179) | - | - | High
+41 | [45.15.157.116](https://vuldb.com/ip/45.15.157.116) | spiffy-sponge.aeza.network | - | High
+42 | [45.15.158.144](https://vuldb.com/ip/45.15.158.144) | disillusioned-eyes.aeza.network | - | High
+43 | [45.15.159.130](https://vuldb.com/ip/45.15.159.130) | mundane-spade.aeza.network | - | High
+44 | [45.59.120.155](https://vuldb.com/ip/45.59.120.155) | 155.120.59.45.static.cloudzy.com | - | High
+45 | [45.66.228.64](https://vuldb.com/ip/45.66.228.64) | - | - | High
+46 | [45.74.19.107](https://vuldb.com/ip/45.74.19.107) | - | - | High
+47 | [45.88.91.239](https://vuldb.com/ip/45.88.91.239) | - | - | High
+48 | [45.91.94.210](https://vuldb.com/ip/45.91.94.210) | - | - | High
+49 | [45.93.20.15](https://vuldb.com/ip/45.93.20.15) | - | - | High
+50 | [45.93.20.67](https://vuldb.com/ip/45.93.20.67) | - | - | High
+51 | [45.93.20.207](https://vuldb.com/ip/45.93.20.207) | - | - | High
+52 | [45.120.177.167](https://vuldb.com/ip/45.120.177.167) | vpsmike123.example.com | - | High
+53 | [45.130.145.152](https://vuldb.com/ip/45.130.145.152) | - | - | High
+54 | [45.136.50.73](https://vuldb.com/ip/45.136.50.73) | - | - | High
+55 | [45.136.196.76](https://vuldb.com/ip/45.136.196.76) | - | - | High
+56 | [45.138.16.132](https://vuldb.com/ip/45.138.16.132) | - | - | High
+57 | [45.138.74.228](https://vuldb.com/ip/45.138.74.228) | shy-laborer.aeza.one | - | High
+58 | [45.141.215.44](https://vuldb.com/ip/45.141.215.44) | - | - | High
+59 | [45.141.215.173](https://vuldb.com/ip/45.141.215.173) | - | - | High
+60 | [45.150.64.135](https://vuldb.com/ip/45.150.64.135) | vm2407211.stark-industries.solutions | - | High
+61 | [45.150.65.121](https://vuldb.com/ip/45.150.65.121) | vm1757649.stark-industries.solutions | - | High
+62 | [46.34.51.181](https://vuldb.com/ip/46.34.51.181) | - | - | High
+63 | [46.226.164.150](https://vuldb.com/ip/46.226.164.150) | - | - | High
+64 | [46.226.165.237](https://vuldb.com/ip/46.226.165.237) | KedyDexter.aeza.network | - | High
+65 | [46.226.166.200](https://vuldb.com/ip/46.226.166.200) | - | - | High
 66 | ... | ... | ... | ...
 
 There are 260 more IOC items available. Please use our online service to access the data.
@@ -91,12 +92,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1059 | CWE-94 | Argument Injection | High
-2 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-3 | T1110.001 | CWE-798 | Hard-coded Credentials | High
+1 | T1006 | CWE-22 | Path Traversal | High
+2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+3 | T1059 | CWE-94 | Argument Injection | High
 4 | ... | ... | ... | ...
 
-There are 3 more TTP items available. Please use our online service to access the data.
+There are 11 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -104,12 +105,93 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/admin_topic.php?action=delall` | High
-2 | File | `/bitrix/admin/ldap_server_edit.php` | High
-3 | File | `/h/rest` | Low
-4 | ... | ... | ...
+1 | File | `/.well-known/oauth-authorization-server` | High
+2 | File | `/?page=user` | Medium
+3 | File | `/action.php` | Medium
+4 | File | `/add-new-officer.php` | High
+5 | File | `/add-office.php` | High
+6 | File | `/addCandidate.php` | High
+7 | File | `/addmem.php` | Medium
+8 | File | `/addProduct.php` | High
+9 | File | `/addrecord.php` | High
+10 | File | `/add_librarian.php` | High
+11 | File | `/add_member.php` | High
+12 | File | `/add_query_reserve.php` | High
+13 | File | `/add_to_cart` | Medium
+14 | File | `/admin.php` | Medium
+15 | File | `/admin.php?id=inbox` | High
+16 | File | `/admin/` | Low
+17 | File | `/admin/?page=city` | High
+18 | File | `/admin/?page=establishment` | High
+19 | File | `/admin/?page=people` | High
+20 | File | `/admin/?page=state` | High
+21 | File | `/admin/?page=system_info` | High
+22 | File | `/admin/?page=user` | High
+23 | File | `/admin/?page=zone` | High
+24 | File | `/admin/add-module.php` | High
+25 | File | `/Admin/additems.php` | High
+26 | File | `/admin/add_account.php` | High
+27 | File | `/admin/add_admin.php` | High
+28 | File | `/admin/add_area.php` | High
+29 | File | `/admin/add_category.php` | High
+30 | File | `/admin/add_distributor.php` | High
+31 | File | `/admin/add_payroll.php` | High
+32 | File | `/admin/add_product.php` | High
+33 | File | `/admin/add_retailer.php` | High
+34 | File | `/admin/add_unit.php` | High
+35 | File | `/admin/admin_feature.php` | High
+36 | File | `/admin/admin_football.php` | High
+37 | File | `/admin/admin_index.php` | High
+38 | File | `/admin/admin_product.ph` | High
+39 | File | `/admin/admin_running.php` | High
+40 | File | `/admin/app/login_crud.php` | High
+41 | File | `/admin/archives_add.php` | High
+42 | File | `/admin/articles/add` | High
+43 | File | `/admin/blog/comment/create` | High
+44 | File | `/admin/bwdates-reports-details.php` | High
+45 | File | `/Admin/changepassword.php` | High
+46 | File | `/admin/checklogin.php` | High
+47 | File | `/admin/cms/category/addtitle` | High
+48 | File | `/admin/cms/material/add` | High
+49 | File | `/Admin/Controller/CustomController.class.php` | High
+50 | File | `/admin/customer-list.php` | High
+51 | File | `/admin/deletemanager.php` | High
+52 | File | `/admin/deletemanagerclinic.php` | High
+53 | File | `/admin/delete_student.php` | High
+54 | File | `/admin/delete_user.php` | High
+55 | File | `/admin/editsite.php` | High
+56 | File | `/admin/edit_account.php` | High
+57 | File | `/admin/edit_admin_query.php` | High
+58 | File | `/admin/file_manager/export` | High
+59 | File | `/admin/freelist_main.php` | High
+60 | File | `/admin/index.php` | High
+61 | File | `/admin/index.php/advtext/add` | High
+62 | File | `/admin/index.php/datafile/delfile` | High
+63 | File | `/admin/index.php/datafile/download` | High
+64 | File | `/admin/invoiceprint.php` | High
+65 | File | `/admin/login.php` | High
+66 | File | `/admin/login_query.php` | High
+67 | File | `/admin/newsletterdel.php` | High
+68 | File | `/admin/products/index.php?view=add` | High
+69 | File | `/admin/products/index.php?view=edit` | High
+70 | File | `/admin/quesadd.php` | High
+71 | File | `/admin/receipt.php` | High
+72 | File | `/admin/reservation.php` | High
+73 | File | `/admin/reset-password.php` | High
+74 | File | `/admin/roombook.php` | High
+75 | File | `/admin/roomdel.php` | High
+76 | File | `/admin/save_student.php` | High
+77 | File | `/admin/save_user.php` | High
+78 | File | `/admin/search-invoices.php` | High
+79 | File | `/admin/search.php` | High
+80 | File | `/admin/search1.php` | High
+81 | File | `/admin/siteconfig.php` | High
+82 | File | `/admin/spec_add.php` | High
+83 | File | `/admin/stateadd.php` | High
+84 | File | `/admin/templets_one_edit.php` | High
+85 | ... | ... | ...
 
-There are 11 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 745 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -364,9 +446,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

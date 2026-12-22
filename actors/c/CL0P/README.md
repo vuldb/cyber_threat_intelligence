@@ -15,11 +15,11 @@ The following _campaigns_ are known and can be associated with Cl0p:
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Cl0p:
 
 * [US](https://vuldb.com/country/us)
-* [MO](https://vuldb.com/country/mo)
 * [IO](https://vuldb.com/country/io)
+* [NL](https://vuldb.com/country/nl)
 * ...
 
-There are 16 more country items available. Please use our online service to access the data.
+There are 12 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -36,7 +36,7 @@ ID | IP address | Hostname | Campaign | Confidence
 7 | [45.182.189.226](https://vuldb.com/ip/45.182.189.226) | - | CVE-2024-55956 | High
 8 | ... | ... | ... | ...
 
-There are 28 more IOC items available. Please use our online service to access the data.
+There are 29 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -44,12 +44,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-21, CWE-22, CWE-36, CWE-425 | Path Traversal | High
+1 | T1006 | CWE-22, CWE-36, CWE-425 | Path Traversal | High
 2 | T1040 | CWE-294 | Authentication Bypass by Capture-replay | High
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 4 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
 5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-6 | T1068 | CWE-250, CWE-264, CWE-266, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
+6 | T1068 | CWE-250, CWE-264, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
 7 | ... | ... | ... | ...
 
 There are 24 more TTP items available. Please use our online service to access the data.
@@ -75,44 +75,45 @@ ID | Type | Indicator | Confidence
 13 | File | `/admin/quizquestion.php` | High
 14 | File | `/admin/report/index.php` | High
 15 | File | `/admin/search-appointment.php` | High
-16 | File | `/admin/sql` | Medium
-17 | File | `/admin/subcategory.php` | High
-18 | File | `/admin/tag.php` | High
-19 | File | `/app/api/controller/caiji.php` | High
-20 | File | `/boafrm/formFirewallAdv` | High
-21 | File | `/buscar_integrada.php` | High
-22 | File | `/catalog/admin/categories.php?cPath=&action=new_product` | High
-23 | File | `/cgi-bin/cstecgi.cgi` | High
-24 | File | `/cgi-bin/mbox-config?method=SET&section=ntp_timezone` | High
-25 | File | `/cgi-bin/user/Config.cgi` | High
-26 | File | `/cgi-bin/wireless.cgi` | High
-27 | File | `/cgi-bin/wlogin.cgi` | High
-28 | File | `/classes/Master.php` | High
-29 | File | `/classes/Users.php` | High
-30 | File | `/common/info.cgi` | High
-31 | File | `/config/php.ini` | High
-32 | File | `/controller/FileController.java` | High
-33 | File | `/crm/crmapi/erp/tabdetail_moduleSave_dxkp.php` | High
-34 | File | `/dm/dispatch/user/add` | High
-35 | File | `/endpoint/add-calorie.php` | High
-36 | File | `/etc/passwd` | Medium
-37 | File | `/expcatedit.php` | High
-38 | File | `/forum/away.php` | High
-39 | File | `/gofrom/setwanType` | High
-40 | File | `/htdocs/cgibin` | High
-41 | File | `/index.php` | Medium
-42 | File | `/index.php?module=users_alerts/users_alerts` | High
-43 | File | `/items/view_item.php` | High
-44 | File | `/knomi/analyze` | High
-45 | File | `/manage_supplier.php` | High
+16 | File | `/admin/subcategory.php` | High
+17 | File | `/admin/tag.php` | High
+18 | File | `/app/api/controller/caiji.php` | High
+19 | File | `/boafrm/formFirewallAdv` | High
+20 | File | `/buscar_integrada.php` | High
+21 | File | `/cgi-bin/cstecgi.cgi` | High
+22 | File | `/cgi-bin/mbox-config?method=SET&section=ntp_timezone` | High
+23 | File | `/cgi-bin/wireless.cgi` | High
+24 | File | `/cgi-bin/wlogin.cgi` | High
+25 | File | `/classes/Master.php` | High
+26 | File | `/classes/Users.php` | High
+27 | File | `/config/php.ini` | High
+28 | File | `/controller/FileController.java` | High
+29 | File | `/crm/crmapi/erp/tabdetail_moduleSave_dxkp.php` | High
+30 | File | `/dm/dispatch/user/add` | High
+31 | File | `/dus/shopliste/index.php` | High
+32 | File | `/endpoint/add-calorie.php` | High
+33 | File | `/etc/path` | Medium
+34 | File | `/expcatedit.php` | High
+35 | File | `/gofrom/setwanType` | High
+36 | File | `/index.php` | Medium
+37 | File | `/index.php?module=users_alerts/users_alerts` | High
+38 | File | `/items/view_item.php` | High
+39 | File | `/manage_supplier.php` | High
+40 | File | `/myprofile.php` | High
+41 | File | `/nagiosql/admin/checkcommands.php` | High
+42 | File | `/oauth/idp/.well-known/openid-configuration` | High
+43 | File | `/omps/seller` | Medium
+44 | File | `/otrs/index.pl` | High
+45 | File | `/pda/workflow/check_seal.php` | High
 46 | ... | ... | ...
 
-There are 395 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 397 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
 The following list contains _external sources_ which discuss the actor and the associated activities:
 
+* https://circleid.com/posts/a-look-back-at-the-top-10-ransomware-of-2025
 * https://www.cybereason.com/blog/cve-2024-55956-cleo-vulnerability
 * https://www.cyfirma.com/research/cl0p-ransomware-latest-attacks/
 
@@ -120,7 +121,7 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License

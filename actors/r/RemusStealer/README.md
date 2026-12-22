@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [FR](https://vuldb.com/country/fr)
 * ...
 
-There are 9 more country items available. Please use our online service to access the data.
+There are 12 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -21,12 +21,13 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.252.155.72](https://vuldb.com/ip/5.252.155.72) | - | - | High
-2 | [62.60.226.159](https://vuldb.com/ip/62.60.226.159) | - | - | High
-3 | [91.92.242.236](https://vuldb.com/ip/91.92.242.236) | - | - | High
-4 | ... | ... | ... | ...
+1 | [2.27.61.69](https://vuldb.com/ip/2.27.61.69) | - | - | High
+2 | [5.252.155.72](https://vuldb.com/ip/5.252.155.72) | - | - | High
+3 | [31.77.168.180](https://vuldb.com/ip/31.77.168.180) | kvm-8816.hosted-by.qwins.co | - | High
+4 | [45.13.186.37](https://vuldb.com/ip/45.13.186.37) | - | - | High
+5 | ... | ... | ... | ...
 
-There are 3 more IOC items available. Please use our online service to access the data.
+There are 17 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -52,15 +53,16 @@ ID | Type | Indicator | Confidence
 3 | File | `/admin/reg.php` | High
 4 | File | `/category.php` | High
 5 | File | `/cgi-bin/delete_CA` | High
-6 | File | `/Config/SaveUploadedHotspotLogoFile` | High
-7 | File | `/download` | Medium
-8 | File | `/get_getnetworkconf.cgi` | High
-9 | File | `/GponForm/device_Form?script/` | High
-10 | File | `/includes/rrdtool.inc.php` | High
-11 | File | `/index.php` | Medium
-12 | ... | ... | ...
+6 | File | `/comfy/utils.py` | High
+7 | File | `/Config/SaveUploadedHotspotLogoFile` | High
+8 | File | `/download` | Medium
+9 | File | `/get_getnetworkconf.cgi` | High
+10 | File | `/GponForm/device_Form?script/` | High
+11 | File | `/includes/rrdtool.inc.php` | High
+12 | File | `/index.php` | Medium
+13 | ... | ... | ...
 
-There are 95 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 105 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -71,6 +73,21 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://urlhaus.abuse.ch/url/3866711/
 * https://urlhaus.abuse.ch/url/3867749/
 * https://urlhaus.abuse.ch/url/3868226/
+* https://urlhaus.abuse.ch/url/3880805/
+* https://urlhaus.abuse.ch/url/3880809/
+* https://urlhaus.abuse.ch/url/3885370/
+* https://urlhaus.abuse.ch/url/3885792/
+* https://urlhaus.abuse.ch/url/3899918/
+* https://urlhaus.abuse.ch/url/3904049/
+* https://urlhaus.abuse.ch/url/3905990/
+* https://urlhaus.abuse.ch/url/3908466/
+* https://urlhaus.abuse.ch/url/3910184/
+* https://urlhaus.abuse.ch/url/3924356/
+* https://urlhaus.abuse.ch/url/3926029/
+* https://urlhaus.abuse.ch/url/3928687/
+* https://urlhaus.abuse.ch/url/3951804/
+* https://urlhaus.abuse.ch/url/4049535/
+* https://urlhaus.abuse.ch/url/4060006/
 
 ## Literature
 

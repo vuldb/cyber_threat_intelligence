@@ -10,10 +10,10 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [US](https://vuldb.com/country/us)
 * [AU](https://vuldb.com/country/au)
-* [GB](https://vuldb.com/country/gb)
+* [GA](https://vuldb.com/country/ga)
 * ...
 
-There are 19 more country items available. Please use our online service to access the data.
+There are 21 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -61,54 +61,59 @@ ID | Type | Indicator | Confidence
 1 | File | `%PROGRAMFILES(X86)%\Steam` | High
 2 | File | `/aboutus.php` | Medium
 3 | File | `/activate_hook.php` | High
-4 | File | `/admin-profile.php` | High
-5 | File | `/admin/` | Low
-6 | File | `/admin/ajax.php?action=save_settings` | High
-7 | File | `/admin/booking-search.php` | High
-8 | File | `/admin/candidates_edit.php` | High
-9 | File | `/Admin/changepassword.php` | High
-10 | File | `/admin/config_Anticrack.php` | High
-11 | File | `/admin/index.php` | High
-12 | File | `/admin/manage_academic.php` | High
-13 | File | `/admin/singlelogin.php?submit=1` | High
-14 | File | `/admin/upload.php` | High
-15 | File | `/admin/user/user-move-run.php` | High
-16 | File | `/ajax_city.php` | High
-17 | File | `/api/baskets/{name}` | High
-18 | File | `/api/v1/dashboards/export` | High
-19 | File | `/apps/system/api/user.go` | High
-20 | File | `/backend/admin/his_admin_register_patient.php` | High
-21 | File | `/bbdms/admin/update-contactinfo.php` | High
-22 | File | `/bin/main` | Medium
-23 | File | `/blog` | Low
-24 | File | `/boaform/device_reset.cgi` | High
-25 | File | `/book_search.php` | High
-26 | File | `/car-rental-management-system/admin/view_car.php=` | High
-27 | File | `/cgi-bin/cstecgi.cgi` | High
-28 | File | `/cgi-bin/cstecgi.cgi?action=login` | High
-29 | File | `/cgi-bin/nas_sharing.cgi` | High
-30 | File | `/check_availability.php` | High
-31 | File | `/config/config.json` | High
-32 | File | `/device.rsp?opt=sys&cmd=___S_O_S_T_R_E_A_MAX___` | High
-33 | File | `/etc/hosts.deny` | High
-34 | File | `/etc/shadow` | Medium
-35 | File | `/getcfg.php` | Medium
-36 | File | `/getmaxun/maxun/blob/develop/server/src/routes/auth.ts` | High
-37 | File | `/goform/openSchedWifi` | High
-38 | File | `/goform/set_delshrpath_cfg` | High
-39 | File | `/hedwig.cgi` | Medium
-40 | File | `/HNAP1/` | Low
-41 | File | `/intranet/educar_motivo_afastamento_cad.php` | High
-42 | File | `/itbox_pi/branch_import.php?a=branch_list` | High
-43 | File | `/itbox_pi/networksafe.php?a=set` | High
-44 | File | `/lib/tools/Config.js` | High
-45 | File | `/manage_sy.php` | High
-46 | File | `/mtd` | Low
-47 | File | `/nagiosxi/admin/banner_message-ajaxhelper.php` | High
-48 | File | `/oa/setup/setup.jsp` | High
-49 | ... | ... | ...
+4 | File | `/addCandidate.php` | High
+5 | File | `/add_employee.php` | High
+6 | File | `/admin-profile.php` | High
+7 | File | `/admin/` | Low
+8 | File | `/admin/about-us.php` | High
+9 | File | `/admin/add-foreigners-ticket.php` | High
+10 | File | `/admin/ajax.php?action=save_settings` | High
+11 | File | `/admin/booking-search.php` | High
+12 | File | `/admin/candidates_edit.php` | High
+13 | File | `/Admin/changepassword.php` | High
+14 | File | `/admin/config_Anticrack.php` | High
+15 | File | `/admin/index.php` | High
+16 | File | `/admin/manage_academic.php` | High
+17 | File | `/admin/singlelogin.php?submit=1` | High
+18 | File | `/admin/system.html` | High
+19 | File | `/admin/update-progress.php` | High
+20 | File | `/admin/upload.php` | High
+21 | File | `/admin/user/user-move-run.php` | High
+22 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=0` | High
+23 | File | `/Administrator/PHP/AdminReply.php` | High
+24 | File | `/ajax_city.php` | High
+25 | File | `/ample/app/ajax/member_data.php` | High
+26 | File | `/api/` | Low
+27 | File | `/api/baskets/{name}` | High
+28 | File | `/api/v1/dashboards/export` | High
+29 | File | `/app/admin/controller/api/Plugs.php` | High
+30 | File | `/apps/system/api/user.go` | High
+31 | File | `/backend/admin/his_admin_register_patient.php` | High
+32 | File | `/bbdms/admin/update-contactinfo.php` | High
+33 | File | `/bin/main` | Medium
+34 | File | `/blog` | Low
+35 | File | `/boaform/device_reset.cgi` | High
+36 | File | `/boafrm/formBridgeVlan` | High
+37 | File | `/boafrm/formSysTel` | High
+38 | File | `/boafrm/formWanConfigSetup` | High
+39 | File | `/book_search.php` | High
+40 | File | `/car-rental-management-system/admin/view_car.php=` | High
+41 | File | `/cgi-bin/cstecgi.cgi` | High
+42 | File | `/cgi-bin/cstecgi.cgi?action=login` | High
+43 | File | `/cgi-bin/mainfunction.cgi/apmcfgupload` | High
+44 | File | `/cgi-bin/nas_sharing.cgi` | High
+45 | File | `/check_availability.php` | High
+46 | File | `/config/config.json` | High
+47 | File | `/device.rsp?opt=sys&cmd=___S_O_S_T_R_E_A_MAX___` | High
+48 | File | `/endpoint/update.php` | High
+49 | File | `/etc/hosts.deny` | High
+50 | File | `/etc/shadow` | Medium
+51 | File | `/etc_ro/shadow` | High
+52 | File | `/getcfg.php` | Medium
+53 | File | `/getmaxun/maxun/blob/develop/server/src/routes/auth.ts` | High
+54 | ... | ... | ...
 
-There are 421 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 470 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

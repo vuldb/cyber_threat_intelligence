@@ -9,8 +9,8 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with GuLoader:
 
 * [MY](https://vuldb.com/country/my)
-* [CN](https://vuldb.com/country/cn)
 * [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
 * ...
 
 There are 10 more country items available. Please use our online service to access the data.
@@ -22,7 +22,8 @@ These _actors_ are associated with GuLoader or other actors linked to the campai
 ID | Actor | Confidence
 -- | ----- | ----------
 1 | [GuLoader](https://vuldb.com/actor/guloader) | High
-2 | [Unknown](https://vuldb.com/actor/unknown) | High
+2 | [GULoader](https://vuldb.com/actor/guloader) | High
+3 | [Unknown](https://vuldb.com/actor/unknown) | High
 
 ## IOC - Indicator of Compromise
 
@@ -30,34 +31,38 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [5.2.75.164](https://vuldb.com/ip/5.2.75.164) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
-2 | [5.8.8.100](https://vuldb.com/ip/5.8.8.100) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
-3 | [5.255.110.224](https://vuldb.com/ip/5.255.110.224) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
-4 | [23.95.243.114](https://vuldb.com/ip/23.95.243.114) | 23-95-243-114-host.colocrossing.com | [GuLoader](https://vuldb.com/actor/guloader) | High
-5 | [23.254.227.202](https://vuldb.com/ip/23.254.227.202) | client-23-254-227-202.hostwindsdns.com | [GuLoader](https://vuldb.com/actor/guloader) | High
-6 | [23.254.227.205](https://vuldb.com/ip/23.254.227.205) | client-23-254-227-205.hostwindsdns.com | [GuLoader](https://vuldb.com/actor/guloader) | High
-7 | [23.254.227.214](https://vuldb.com/ip/23.254.227.214) | pornytop.com | [GuLoader](https://vuldb.com/actor/guloader) | High
-8 | [34.138.169.8](https://vuldb.com/ip/34.138.169.8) | 8.169.138.34.bc.googleusercontent.com | [GuLoader](https://vuldb.com/actor/guloader) | Medium
-9 | [37.0.8.96](https://vuldb.com/ip/37.0.8.96) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
-10 | [38.49.217.42](https://vuldb.com/ip/38.49.217.42) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
-11 | [38.242.193.23](https://vuldb.com/ip/38.242.193.23) | vmi1299973.contaboserver.net | [GuLoader](https://vuldb.com/actor/guloader) | High
-12 | [45.137.22.92](https://vuldb.com/ip/45.137.22.92) | hosted-by.rootlayer.net | [GuLoader](https://vuldb.com/actor/guloader) | High
-13 | [45.137.22.248](https://vuldb.com/ip/45.137.22.248) | hosted-by.rootlayer.net | [GuLoader](https://vuldb.com/actor/guloader) | High
-14 | [45.137.117.184](https://vuldb.com/ip/45.137.117.184) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
-15 | [45.225.135.61](https://vuldb.com/ip/45.225.135.61) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
-16 | [46.183.222.51](https://vuldb.com/ip/46.183.222.51) | ip-222-51.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
-17 | [46.183.223.21](https://vuldb.com/ip/46.183.223.21) | nat1.gratezer.com | [GuLoader](https://vuldb.com/actor/guloader) | High
-18 | [46.183.223.88](https://vuldb.com/ip/46.183.223.88) | ip-223-88.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
-19 | [64.44.168.209](https://vuldb.com/ip/64.44.168.209) | 209-168-44-64-.reverse-dns | [GuLoader](https://vuldb.com/actor/guloader) | High
-20 | [67.21.33.181](https://vuldb.com/ip/67.21.33.181) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
-21 | [75.127.7.164](https://vuldb.com/ip/75.127.7.164) | 75-127-7-164-host.colocrossing.com | [GuLoader](https://vuldb.com/actor/guloader) | High
-22 | [84.21.172.49](https://vuldb.com/ip/84.21.172.49) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
-23 | [84.38.129.77](https://vuldb.com/ip/84.38.129.77) | ip-129-77.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
-24 | [84.38.134.63](https://vuldb.com/ip/84.38.134.63) | ip-134-63.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
-25 | [84.38.134.66](https://vuldb.com/ip/84.38.134.66) | ip-134-66.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
-26 | ... | ... | ... | ...
+1 | [2.26.172.240](https://vuldb.com/ip/2.26.172.240) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
+2 | [5.2.75.164](https://vuldb.com/ip/5.2.75.164) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
+3 | [5.8.8.100](https://vuldb.com/ip/5.8.8.100) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
+4 | [5.255.110.224](https://vuldb.com/ip/5.255.110.224) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
+5 | [23.95.243.114](https://vuldb.com/ip/23.95.243.114) | 23-95-243-114-host.colocrossing.com | [GuLoader](https://vuldb.com/actor/guloader) | High
+6 | [23.254.227.202](https://vuldb.com/ip/23.254.227.202) | client-23-254-227-202.hostwindsdns.com | [GuLoader](https://vuldb.com/actor/guloader) | High
+7 | [23.254.227.205](https://vuldb.com/ip/23.254.227.205) | client-23-254-227-205.hostwindsdns.com | [GuLoader](https://vuldb.com/actor/guloader) | High
+8 | [23.254.227.214](https://vuldb.com/ip/23.254.227.214) | pornytop.com | [GuLoader](https://vuldb.com/actor/guloader) | High
+9 | [31.40.204.131](https://vuldb.com/ip/31.40.204.131) | 34200-28554.dchost.com | [GuLoader](https://vuldb.com/actor/guloader) | High
+10 | [34.138.169.8](https://vuldb.com/ip/34.138.169.8) | 8.169.138.34.bc.googleusercontent.com | [GuLoader](https://vuldb.com/actor/guloader) | Medium
+11 | [37.0.8.96](https://vuldb.com/ip/37.0.8.96) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
+12 | [38.49.217.42](https://vuldb.com/ip/38.49.217.42) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
+13 | [38.242.193.23](https://vuldb.com/ip/38.242.193.23) | vmi1299973.contaboserver.net | [GuLoader](https://vuldb.com/actor/guloader) | High
+14 | [45.137.22.92](https://vuldb.com/ip/45.137.22.92) | hosted-by.rootlayer.net | [GuLoader](https://vuldb.com/actor/guloader) | High
+15 | [45.137.22.248](https://vuldb.com/ip/45.137.22.248) | hosted-by.rootlayer.net | [GuLoader](https://vuldb.com/actor/guloader) | High
+16 | [45.137.117.184](https://vuldb.com/ip/45.137.117.184) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
+17 | [45.225.135.61](https://vuldb.com/ip/45.225.135.61) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
+18 | [46.183.222.27](https://vuldb.com/ip/46.183.222.27) | ip-222-27.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
+19 | [46.183.222.51](https://vuldb.com/ip/46.183.222.51) | ip-222-51.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
+20 | [46.183.223.21](https://vuldb.com/ip/46.183.223.21) | nat1.gratezer.com | [GuLoader](https://vuldb.com/actor/guloader) | High
+21 | [46.183.223.88](https://vuldb.com/ip/46.183.223.88) | ip-223-88.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
+22 | [46.183.223.124](https://vuldb.com/ip/46.183.223.124) | ip-223-124.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
+23 | [64.44.168.209](https://vuldb.com/ip/64.44.168.209) | 209-168-44-64-.reverse-dns | [GuLoader](https://vuldb.com/actor/guloader) | High
+24 | [67.21.33.181](https://vuldb.com/ip/67.21.33.181) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
+25 | [75.127.7.164](https://vuldb.com/ip/75.127.7.164) | 75-127-7-164-host.colocrossing.com | [GuLoader](https://vuldb.com/actor/guloader) | High
+26 | [84.21.172.49](https://vuldb.com/ip/84.21.172.49) | - | [GuLoader](https://vuldb.com/actor/guloader) | High
+27 | [84.38.129.77](https://vuldb.com/ip/84.38.129.77) | ip-129-77.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
+28 | [84.38.134.63](https://vuldb.com/ip/84.38.134.63) | ip-134-63.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
+29 | [84.38.134.66](https://vuldb.com/ip/84.38.134.66) | ip-134-66.dataclub.info | [GuLoader](https://vuldb.com/actor/guloader) | High
+30 | ... | ... | ... | ...
 
-There are 101 more IOC items available. Please use our online service to access the data.
+There are 115 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -71,7 +76,7 @@ ID | Technique | Weakness | Description | Confidence
 4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 5 | ... | ... | ... | ...
 
-There are 17 more TTP items available. Please use our online service to access the data.
+There are 16 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -132,15 +137,15 @@ ID | Type | Indicator | Confidence
 51 | File | `/admin/cms/material/add` | High
 52 | File | `/admin/contact-us.php` | High
 53 | File | `/Admin/Controller/CustomController.class.php` | High
-54 | File | `/admin/create-package.php` | High
-55 | File | `/admin/customer-list.php` | High
-56 | File | `/admin/deletemanager.php` | High
-57 | File | `/admin/deletemanagerclinic.php` | High
-58 | File | `/admin/delete_student.php` | High
-59 | File | `/admin/delete_user.php` | High
-60 | File | `/admin/editsite.php` | High
-61 | File | `/admin/edit_account.php` | High
-62 | File | `/admin/edit_admin_query.php` | High
+54 | File | `/admin/customer-list.php` | High
+55 | File | `/admin/deletemanager.php` | High
+56 | File | `/admin/deletemanagerclinic.php` | High
+57 | File | `/admin/delete_student.php` | High
+58 | File | `/admin/delete_user.php` | High
+59 | File | `/admin/editsite.php` | High
+60 | File | `/admin/edit_account.php` | High
+61 | File | `/admin/edit_admin_query.php` | High
+62 | File | `/admin/fetch_product_details.php` | High
 63 | File | `/admin/freelist_main.php` | High
 64 | File | `/admin/index.php` | High
 65 | File | `/admin/index.php/advtext/add` | High
@@ -150,9 +155,9 @@ ID | Type | Indicator | Confidence
 69 | File | `/admin/login.php` | High
 70 | File | `/admin/login_query.php` | High
 71 | File | `/admin/newsletterdel.php` | High
-72 | File | `/admin/positions.php` | High
-73 | File | `/admin/products/index.php?view=add` | High
-74 | File | `/admin/products/index.php?view=edit` | High
+72 | File | `/admin/products/index.php?view=add` | High
+73 | File | `/admin/products/index.php?view=edit` | High
+74 | File | `/admin/project/update/2` | High
 75 | File | `/admin/quesadd.php` | High
 76 | File | `/admin/receipt.php` | High
 77 | File | `/admin/reservation.php` | High
@@ -192,7 +197,7 @@ ID | Type | Indicator | Confidence
 111 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
 112 | ... | ... | ...
 
-There are 995 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 988 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -208,6 +213,7 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://asec.ahnlab.com/en/51274/
 * https://asec.ahnlab.com/en/52488/
 * https://blog.sekoia.io/webdav-as-a-service-uncovering-the-infrastructure-behind-emmenhtal-loader-distribution/
+* https://blog.sicuranext.com/one-paste-to-rule-them-all-inside-a-clickfix-etherhiding-guloader-intrusion/
 * https://github.com/sophoslabs/IoCs/blob/master/Troj_GuLoader.csv
 * https://isc.sans.edu/diary/GuLoader+or+DBatLoaderModiLoaderstyle+infection+for+Remcos+RAT/29990
 * https://research.checkpoint.com/2023/unveiling-the-shadows-the-dark-alliance-between-guloader-and-remcos/
@@ -300,6 +306,22 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://urlhaus.abuse.ch/url/3865125/
 * https://urlhaus.abuse.ch/url/3883499/
 * https://urlhaus.abuse.ch/url/3884243/
+* https://urlhaus.abuse.ch/url/3896848/
+* https://urlhaus.abuse.ch/url/3900771/
+* https://urlhaus.abuse.ch/url/3901434/
+* https://urlhaus.abuse.ch/url/3902640/
+* https://urlhaus.abuse.ch/url/3902939/
+* https://urlhaus.abuse.ch/url/3920913/
+* https://urlhaus.abuse.ch/url/3929095/
+* https://urlhaus.abuse.ch/url/3929096/
+* https://urlhaus.abuse.ch/url/4035597/
+* https://urlhaus.abuse.ch/url/4036080/
+* https://urlhaus.abuse.ch/url/4041484/
+* https://urlhaus.abuse.ch/url/4042300/
+* https://urlhaus.abuse.ch/url/4061612/
+* https://urlhaus.abuse.ch/url/4067328/
+* https://urlhaus.abuse.ch/url/4067878/
+* https://urlhaus.abuse.ch/url/4070885/
 * https://www.cadosecurity.com/blog/guloader-targeting-european-industrial-companies
 * https://www.elastic.co/security-labs/getting-gooey-with-guloader-downloader
 * https://www.malware-traffic-analysis.net/2024/08/26/index.html

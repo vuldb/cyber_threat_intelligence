@@ -9,11 +9,11 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Carbanak:
 
 * [RU](https://vuldb.com/country/ru)
-* [US](https://vuldb.com/country/us)
 * [SE](https://vuldb.com/country/se)
+* [US](https://vuldb.com/country/us)
 * ...
 
-There are 5 more country items available. Please use our online service to access the data.
+There are 3 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -81,7 +81,7 @@ ID | Technique | Weakness | Description | Confidence
 3 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
 4 | ... | ... | ... | ...
 
-There are 12 more TTP items available. Please use our online service to access the data.
+There are 11 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -95,10 +95,9 @@ ID | Type | Indicator | Confidence
 4 | File | `/admin/transaction/deposit` | High
 5 | File | `/book_search.php` | High
 6 | File | `/cgi-bin/mainfunction.cgi/apmcfgupload` | High
-7 | File | `/dashboard/admin/edit_member.php` | High
-8 | ... | ... | ...
+7 | ... | ... | ...
 
-There are 57 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 52 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

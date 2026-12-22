@@ -87,14 +87,13 @@ ID | Type | Indicator | Confidence
 22 | File | `/forms/doLogin` | High
 23 | File | `/fort/trust/version/common/common.jsp` | High
 24 | File | `/forum/away.php` | High
-25 | File | `/fuel/index.php/fuel/logs/items` | High
-26 | File | `/goform/accessControlAdd` | High
-27 | File | `/goform/aspForm` | High
-28 | File | `/goform/formTaskEdit` | High
-29 | File | `/index.php` | Medium
-30 | ... | ... | ...
+25 | File | `/goform/accessControlAdd` | High
+26 | File | `/goform/aspForm` | High
+27 | File | `/goform/formTaskEdit` | High
+28 | File | `/index.php` | Medium
+29 | ... | ... | ...
 
-There are 255 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 250 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

@@ -71,7 +71,8 @@ ID | Type | Indicator | Confidence
 13 | File | `/SysInfo1.htm` | High
 14 | File | `/sysinfo_json.cgi` | High
 15 | File | `/system/dictData/loadDictItem` | High
-16 | ... | ... | ...
+16 | File | `/system/user/modules/mod_users/controller.php` | High
+17 | ... | ... | ...
 
 There are 133 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 

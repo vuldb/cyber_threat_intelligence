@@ -49,7 +49,7 @@ ID | Technique | Weakness | Description | Confidence
 3 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
 4 | ... | ... | ... | ...
 
-There are 12 more TTP items available. Please use our online service to access the data.
+There are 13 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -57,52 +57,59 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/admin/?page=system_info/contact_info` | High
-2 | File | `/admin/?page=user/manage` | High
-3 | File | `/admin/add-new.php` | High
-4 | File | `/admin/book_add.php` | High
-5 | File | `/admin/book_row.php` | High
-6 | File | `/admin/borrow_add.php` | High
-7 | File | `/admin/category_row.php` | High
-8 | File | `/admin/cms_content.php` | High
-9 | File | `/admin/doctors.php` | High
-10 | File | `/admin/edit-doc.php` | High
-11 | File | `/admin/employee/controller.php` | High
-12 | File | `/admin/lab.php` | High
-13 | File | `/admin/login.php` | High
-14 | File | `/admin/makehtml_freelist_action.php` | High
-15 | File | `/admin/mod_room/controller.php?action=add` | High
-16 | File | `/admin/patient.php` | High
-17 | File | `/admin/return_add.php` | High
-18 | File | `/admin/sys_sql_query.php` | High
-19 | File | `/admin/user/controller.php` | High
-20 | File | `/admin/vacancy/controller.php` | High
-21 | File | `/admin/view-appointment.php` | High
-22 | File | `/admin/vote_edit.php` | High
-23 | File | `/adminPage/conf/reload` | High
-24 | File | `/adminPage/conf/saveCmd` | High
-25 | File | `/adminPage/main/upload` | High
-26 | File | `/adminPage/www/addOver` | High
-27 | File | `/adminpanel/admin/facebox_modal/updateCourse.php` | High
-28 | File | `/adminpanel/admin/facebox_modal/updateExaminee.php` | High
-29 | File | `/adminpanel/admin/query/loginExe.php` | High
-30 | File | `/api.php` | Medium
-31 | File | `/apply/index.php` | High
-32 | File | `/auth/userkey/logout.php` | High
-33 | File | `/authenticate.php` | High
-34 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-35 | File | `/backend/admin/his_admin_register_patient.php` | High
-36 | File | `/boaform/wlan_basic_set.cgi` | High
-37 | File | `/C6/Jhsoft.Web.departments/GetTreeDate.aspx` | High
-38 | File | `/cgi-bin/cstecgi.cgi` | High
-39 | File | `/classes/Master.php?f=delete_category` | High
-40 | File | `/classes/Users.php` | High
-41 | File | `/core/config-revisions` | High
-42 | File | `/device.rsp?opt=sys&cmd=___S_O_S_T_R_E_A_MAX___` | High
-43 | File | `/edoc/doctor/patient.php` | High
-44 | ... | ... | ...
+1 | File | `/add-book.php` | High
+2 | File | `/addcompany.php` | High
+3 | File | `/admin-inbox.php` | High
+4 | File | `/admin/?page=system_info/contact_info` | High
+5 | File | `/admin/?page=user/manage` | High
+6 | File | `/admin/add-doctor.php` | High
+7 | File | `/admin/add-new.php` | High
+8 | File | `/admin/add-normal-ticket.php` | High
+9 | File | `/admin/adminprofile.php` | High
+10 | File | `/admin/book_add.php` | High
+11 | File | `/admin/book_row.php` | High
+12 | File | `/admin/borrow_add.php` | High
+13 | File | `/admin/candidates_add.php` | High
+14 | File | `/admin/category_row.php` | High
+15 | File | `/admin/cms_content.php` | High
+16 | File | `/admin/core/update_student.php` | High
+17 | File | `/admin/delete-row.php` | High
+18 | File | `/admin/doctors.php` | High
+19 | File | `/admin/edit-doc.php` | High
+20 | File | `/admin/email_setup.php` | High
+21 | File | `/admin/forget-password.php` | High
+22 | File | `/admin/home/index.html` | High
+23 | File | `/admin/lab.php` | High
+24 | File | `/admin/makehtml_freelist_action.php` | High
+25 | File | `/admin/manage-category.php` | High
+26 | File | `/admin/member_save.php` | High
+27 | File | `/admin/mod_room/controller.php?action=add` | High
+28 | File | `/admin/operations/booking.php` | High
+29 | File | `/admin/patient.php` | High
+30 | File | `/admin/return_add.php` | High
+31 | File | `/admin/sys_sql_query.php` | High
+32 | File | `/admin/tags/save` | High
+33 | File | `/admin/topic/list` | High
+34 | File | `/admin/vacancy/controller.php` | High
+35 | File | `/admin/view-appointment.php` | High
+36 | File | `/admin/vote_edit.php` | High
+37 | File | `/adminPage/conf/reload` | High
+38 | File | `/adminPage/conf/saveCmd` | High
+39 | File | `/adminPage/main/upload` | High
+40 | File | `/adminPage/www/addOver` | High
+41 | File | `/adminpanel/admin/facebox_modal/updateCourse.php` | High
+42 | File | `/adminpanel/admin/facebox_modal/updateExaminee.php` | High
+43 | File | `/adminpanel/admin/query/loginExe.php` | High
+44 | File | `/ajax.php?action=save_schedule` | High
+45 | File | `/api.php` | Medium
+46 | File | `/apply/index.php` | High
+47 | File | `/appointment.php` | High
+48 | File | `/auth/userkey/logout.php` | High
+49 | File | `/authenticate.php` | High
+50 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+51 | ... | ... | ...
 
-There are 381 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 445 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

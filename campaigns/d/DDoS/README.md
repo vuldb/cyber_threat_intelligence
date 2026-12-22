@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [PL](https://vuldb.com/country/pl)
 * ...
 
-There are 16 more country items available. Please use our online service to access the data.
+There are 18 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -62,7 +62,7 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-21, CWE-22, CWE-23, CWE-35 | Path Traversal | High
+1 | T1006 | CWE-21, CWE-22, CWE-23 | Path Traversal | High
 2 | T1040 | CWE-294, CWE-319 | Authentication Bypass by Capture-replay | High
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 4 | T1059 | CWE-88, CWE-94 | Argument Injection | High
@@ -187,9 +187,10 @@ ID | Type | Indicator | Confidence
 108 | File | `/api/v1/toolbox/device/update/swap` | High
 109 | File | `/api/vanna/v2/` | High
 110 | File | `/api/wizard/networkSetup` | High
-111 | ... | ... | ...
+111 | File | `/Auth.php` | Medium
+112 | ... | ... | ...
 
-There are 988 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 992 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

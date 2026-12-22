@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [PL](https://vuldb.com/country/pl)
 * ...
 
-There are 4 more country items available. Please use our online service to access the data.
+There are 5 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -33,6 +33,9 @@ ID | IP address | Hostname | Actor | Confidence
 1 | [43.240.31.186](https://vuldb.com/ip/43.240.31.186) | - | [BTMOB RAT](https://vuldb.com/actor/btmob_rat) | High
 2 | [43.240.31.244](https://vuldb.com/ip/43.240.31.244) | - | [BTMOB RAT](https://vuldb.com/actor/btmob_rat) | High
 3 | [78.135.93.123](https://vuldb.com/ip/78.135.93.123) | - | [Unknown](https://vuldb.com/actor/unknown) | High
+4 | ... | ... | ... | ...
+
+There are 5 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -42,10 +45,10 @@ ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-22 | Path Traversal | High
 2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+3 | T1059 | CWE-94 | Argument Injection | High
 4 | ... | ... | ... | ...
 
-There are 4 more TTP items available. Please use our online service to access the data.
+There are 6 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -53,19 +56,23 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/responsiveUI/EnvelopeOpenServlet` | High
-2 | File | `/var/www/core/controller/index.php` | High
-3 | File | `drivers/tty/vt/keyboard.c` | High
+1 | File | `/add_overtime.php` | High
+2 | File | `/admin/add_topic.php?category=BBS` | High
+3 | File | `/responsiveUI/EnvelopeOpenServlet` | High
 4 | ... | ... | ...
 
-There are 7 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 17 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
 The following list contains _external sources_ which discuss the campaign and the associated activities:
 
+* https://app.any.run/tasks/f6b7858c-4d42-43a6-8c6f-f25610c27055
+* https://bazaar.abuse.ch/sample/2320b50f408471735ed7a5f4b186c406daabd40e9a10f5d7db91b40855478127/
 * https://cyble.com/blog/btmob-rat-newly-discovered-android-malware/
+* https://tajapps.com/research/btmob.html
 * https://threatfox.abuse.ch
+* https://www.virustotal.com/gui/file/fa49c318c1a30b3337b91b5a93fc41362a58eb08ced9f9d7fc7ac8597f569eed
 
 ## Literature
 

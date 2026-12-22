@@ -61,22 +61,22 @@ ID | Type | Indicator | Confidence
 10 | File | `/admin/pages/yearlevel.php` | High
 11 | File | `/admin/upload/img` | High
 12 | File | `/admin1/file/download` | High
-13 | File | `/ajax.php?action=read_msg` | High
-14 | File | `/api/baskets/{name}` | High
-15 | File | `/api/public/register/family` | High
-16 | File | `/application/index/controller/Databasesource.php` | High
-17 | File | `/application/index/controller/Datament.php` | High
-18 | File | `/application/index/controller/File.php` | High
-19 | File | `/application/index/controller/Pay.php` | High
-20 | File | `/b2b-supermarket/catalog/all-products` | High
-21 | File | `/cgi-bin/account_mgr.cgi?cmd=cgi_user_add` | High
-22 | File | `/cgi-bin/cstecgi.cgi?action=login&flag=ie8` | High
-23 | File | `/cmsms-2.1.6-install.php/index.php` | High
-24 | File | `/download` | Medium
-25 | File | `/ecommerce/products.php` | High
+13 | File | `/adminapi/product/product` | High
+14 | File | `/ajax.php?action=read_msg` | High
+15 | File | `/api/baskets/{name}` | High
+16 | File | `/api/public/register/family` | High
+17 | File | `/application/index/controller/Databasesource.php` | High
+18 | File | `/application/index/controller/Datament.php` | High
+19 | File | `/application/index/controller/File.php` | High
+20 | File | `/application/index/controller/Pay.php` | High
+21 | File | `/b2b-supermarket/catalog/all-products` | High
+22 | File | `/cgi-bin/account_mgr.cgi?cmd=cgi_user_add` | High
+23 | File | `/cgi-bin/cstecgi.cgi?action=login&flag=ie8` | High
+24 | File | `/cmsms-2.1.6-install.php/index.php` | High
+25 | File | `/download` | Medium
 26 | ... | ... | ...
 
-There are 221 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 223 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

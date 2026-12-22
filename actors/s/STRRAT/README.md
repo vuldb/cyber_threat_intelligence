@@ -10,10 +10,10 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [US](https://vuldb.com/country/us)
 * [DE](https://vuldb.com/country/de)
-* [BR](https://vuldb.com/country/br)
+* [TR](https://vuldb.com/country/tr)
 * ...
 
-There are 46 more country items available. Please use our online service to access the data.
+There are 31 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -93,9 +93,12 @@ ID | IP address | Hostname | Campaign | Confidence
 70 | [45.141.233.85](https://vuldb.com/ip/45.141.233.85) | - | - | High
 71 | [45.144.225.151](https://vuldb.com/ip/45.144.225.151) | - | - | High
 72 | [45.144.225.159](https://vuldb.com/ip/45.144.225.159) | - | - | High
-73 | ... | ... | ... | ...
+73 | [45.144.225.174](https://vuldb.com/ip/45.144.225.174) | - | - | High
+74 | [45.144.225.236](https://vuldb.com/ip/45.144.225.236) | - | - | High
+75 | [45.149.241.35](https://vuldb.com/ip/45.149.241.35) | - | - | High
+76 | ... | ... | ... | ...
 
-There are 290 more IOC items available. Please use our online service to access the data.
+There are 298 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -103,14 +106,14 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-23, CWE-24, CWE-25 | Path Traversal | High
+1 | T1006 | CWE-22, CWE-23, CWE-24 | Path Traversal | High
 2 | T1040 | CWE-294, CWE-319 | Authentication Bypass by Capture-replay | High
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-4 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
+4 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
 5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 6 | ... | ... | ... | ...
 
-There are 18 more TTP items available. Please use our online service to access the data.
+There are 20 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -120,98 +123,92 @@ ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
 1 | File | `../mtd/Config/Sha1Account1` | High
 2 | File | `/?g=log_import_save` | High
-3 | File | `/?page=manage_reservation` | High
-4 | File | `/accomodation.php` | High
-5 | File | `/admin#permissions` | High
-6 | File | `/admin/Add%20notice/notice.php` | High
-7 | File | `/admin/add-category.php` | High
-8 | File | `/admin/add_room.php` | High
-9 | File | `/admin/admin_edit_menu.php` | High
-10 | File | `/admin/admin_edit_supplier.php` | High
-11 | File | `/admin/admin_members.php?ac=search` | High
-12 | File | `/admin/admin_user.php` | High
-13 | File | `/admin/ajax.php?action=login2` | High
-14 | File | `/admin/asign-single-student-subjects.php` | High
-15 | File | `/admin/check_availability.php` | High
-16 | File | `/admin/code/tce_edit_group.php` | High
-17 | File | `/admin/conferences/list/` | High
-18 | File | `/admin/config/list.html` | High
-19 | File | `/admin/contact-us.php` | High
-20 | File | `/admin/contactus.php` | High
-21 | File | `/admin/delete-session.php` | High
-22 | File | `/admin/deleteitem.php` | High
-23 | File | `/admin/delete_bloodGroup.php` | High
-24 | File | `/admin/display-teacher.php` | High
-25 | File | `/admin/edit-class.php?cid=1` | High
-26 | File | `/admin/enquiry` | High
-27 | File | `/admin/login.php` | High
-28 | File | `/admin/manage-notices.php` | High
-29 | File | `/admin/Member/index.html` | High
-30 | File | `/admin/mod_amenities/index.php?view=add` | High
-31 | File | `/admin/network/diag_traceroute6` | High
-32 | File | `/admin/plugins/NP_Referrer.php` | High
-33 | File | `/admin/receipt.php` | High
-34 | File | `/admin/roomdelete.php` | High
-35 | File | `/admin/save_user.php` | High
-36 | File | `/admin/sn_package/sn_https` | High
-37 | File | `/admin/teacher-attendance.php` | High
-38 | File | `/admin/teacher-salary.php` | High
-39 | File | `/admin/updateabout.php` | High
-40 | File | `/admin/update_s3.php` | High
-41 | File | `/admin/update_s4.php` | High
-42 | File | `/admin/update_s7.php` | High
-43 | File | `/admin/user.php` | High
-44 | File | `/admin/v1/blog/edit` | High
-45 | File | `/admin/yesterday-reg-users.php` | High
-46 | File | `/Administrator/PHP/AdminAddUser.php` | High
-47 | File | `/admin_search_student.php` | High
-48 | File | `/admin_state.php` | High
-49 | File | `/advisers.php` | High
-50 | File | `/api/av/removeUnusedAttributeView` | High
-51 | File | `/api/controllers/merchant/shop/PosterController.php` | High
-52 | File | `/api/dept/build` | High
-53 | File | `/api/endpoint` | High
-54 | File | `/api/es/admin/v3/security/user/1` | High
-55 | File | `/api/events/in` | High
-56 | File | `/api/extclients/` | High
-57 | File | `/api/Security/` | High
-58 | File | `/api/smartfilters/testexecutions` | High
-59 | File | `/api/System.php` | High
-60 | File | `/api/v1/admin/` | High
-61 | File | `/api/v1/editor/` | High
-62 | File | `/api/v1/serve/awel/flow/import` | High
-63 | File | `/api/vanna/v2/` | High
-64 | File | `/api/wizard/getCapability` | High
-65 | File | `/app/admin/controller/Images.php` | High
-66 | File | `/app/login` | Medium
-67 | File | `/application/models/Crud_model.php` | High
-68 | File | `/assetsGroupReport/assetsService.j%73p` | High
-69 | File | `/att_single_view.php` | High
-70 | File | `/Base/BaseHandler.ashx` | High
-71 | File | `/Base/BaseService.asmx/DataService` | High
-72 | File | `/bidlog.php` | Medium
-73 | File | `/bin/httpd` | Medium
-74 | File | `/bin/netis.cgi` | High
-75 | File | `/Blood/A+.php` | High
-76 | File | `/boaform/formSamba` | High
-77 | File | `/boafrm/formIpQoS` | High
-78 | File | `/boafrm/formReflashClientTbl` | High
-79 | File | `/boafrm/formSetLg` | High
-80 | File | `/book-appointment.php` | High
-81 | File | `/borrowedequip.php` | High
-82 | File | `/borrowedtool.php` | High
-83 | File | `/borrowed_equip_report.php` | High
-84 | File | `/catageory.php` | High
-85 | File | `/cgi-bin/adm.cgi` | High
-86 | File | `/cgi-bin/cstecgi.cgi` | High
-87 | File | `/cgi-bin/hd_config.cgi` | High
-88 | File | `/cgi-bin/hedwig.cgi` | High
-89 | File | `/cgi-bin/internet.cgi` | High
-90 | File | `/cgi-bin/login.cgi` | High
-91 | File | `/cgi-bin/mesh.cgi?page=upgrade` | High
-92 | ... | ... | ...
+3 | File | `/admin#permissions` | High
+4 | File | `/admin/?page=user/list` | High
+5 | File | `/admin/Add%20notice/notice.php` | High
+6 | File | `/admin/add_trainers.php` | High
+7 | File | `/admin/admin_edit_menu.php` | High
+8 | File | `/admin/admin_edit_supplier.php` | High
+9 | File | `/admin/admin_members.php?ac=search` | High
+10 | File | `/admin/admin_user.php` | High
+11 | File | `/admin/ajax.php?action=login2` | High
+12 | File | `/admin/app/login_crud.php` | High
+13 | File | `/admin/cashadvance_row.php` | High
+14 | File | `/admin/check_availability.php` | High
+15 | File | `/admin/code/tce_edit_group.php` | High
+16 | File | `/admin/config/list.html` | High
+17 | File | `/admin/contact-us.php` | High
+18 | File | `/admin/contactus.php` | High
+19 | File | `/admin/delete_member.php` | High
+20 | File | `/admin/edit-art-medium-detail.php` | High
+21 | File | `/admin/enquiry` | High
+22 | File | `/admin/fetch_product_details.php` | High
+23 | File | `/admin/info_deal.php` | High
+24 | File | `/admin/level.php` | High
+25 | File | `/admin/login.php` | High
+26 | File | `/admin/Member/index.html` | High
+27 | File | `/admin/mod_amenities/index.php?view=add` | High
+28 | File | `/admin/network/diag_traceroute6` | High
+29 | File | `/admin/operations/tax.php` | High
+30 | File | `/admin/plugins/NP_Referrer.php` | High
+31 | File | `/admin/project/update/2` | High
+32 | File | `/admin/roomdelete.php` | High
+33 | File | `/admin/sn_package/sn_https` | High
+34 | File | `/admin/students/manage_academic.php` | High
+35 | File | `/admin/template/edit` | High
+36 | File | `/admin/update_s3.php` | High
+37 | File | `/admin/update_s4.php` | High
+38 | File | `/admin/update_s7.php` | High
+39 | File | `/admin/yesterday-reg-users.php` | High
+40 | File | `/Administrator/PHP/AdminAddUser.php` | High
+41 | File | `/admin_state.php` | High
+42 | File | `/adplanet/PlanetUser` | High
+43 | File | `/airag/word/edit` | High
+44 | File | `/ajax.php?action=save_customer` | High
+45 | File | `/api/av/removeUnusedAttributeView` | High
+46 | File | `/api/controllers/merchant/shop/PosterController.php` | High
+47 | File | `/api/dept/build` | High
+48 | File | `/api/endpoint` | High
+49 | File | `/api/es/admin/v3/security/user/1` | High
+50 | File | `/api/events/in` | High
+51 | File | `/api/smartfilters/testexecutions` | High
+52 | File | `/api/System.php` | High
+53 | File | `/api/v1/admin/` | High
+54 | File | `/api/v1/demo/reset` | High
+55 | File | `/api/v1/editor/` | High
+56 | File | `/api/v1/notifiers/test` | High
+57 | File | `/api/vanna/v2/` | High
+58 | File | `/api/wizard/getCapability` | High
+59 | File | `/app/admin/controller/Images.php` | High
+60 | File | `/app/login` | Medium
+61 | File | `/application/models/Crud_model.php` | High
+62 | File | `/assetsGroupReport/assetsService.j%73p` | High
+63 | File | `/backups/` | Medium
+64 | File | `/bank/transfer.php` | High
+65 | File | `/Base/BaseHandler.ashx` | High
+66 | File | `/Base/BaseService.asmx/DataService` | High
+67 | File | `/bin/httpd` | Medium
+68 | File | `/bin/netis.cgi` | High
+69 | File | `/Blog/BlogSearch.aspx` | High
+70 | File | `/boaform/formSamba` | High
+71 | File | `/boafrm/formSetLg` | High
+72 | File | `/borrowedequip.php` | High
+73 | File | `/borrowedtool.php` | High
+74 | File | `/borrowed_equip_report.php` | High
+75 | File | `/cart_add.php` | High
+76 | File | `/catageory.php` | High
+77 | File | `/cgi-bin/cstecgi.cgi` | High
+78 | File | `/cgi-bin/glc` | Medium
+79 | File | `/cgi-bin/hedwig.cgi` | High
+80 | File | `/cgi-bin/internet.cgi` | High
+81 | File | `/cgi-bin/login.cgi` | High
+82 | File | `/cgi-bin/luci/api/diagnose` | High
+83 | File | `/cgi-bin/mesh.cgi?page=upgrade` | High
+84 | File | `/cgi-bin/nas.cgi` | High
+85 | File | `/cgi-bin/photocenter_mgr.cgi` | High
+86 | ... | ... | ...
 
-There are 812 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 762 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -219,10 +216,15 @@ The following list contains _external sources_ which discuss the actor and the a
 
 * https://bazaar.abuse.ch/sample/0a830444a8c87e98ea93f7e726ecf1aa22aa07799bf6d374edc2c5dfdde511f9/
 * https://bazaar.abuse.ch/sample/0661c14ba768362038628b03491d28010012a8078ec14d2c6428aec2e6b4ecde/
+* https://bazaar.abuse.ch/sample/2c08726d40a1bd521d37c4d6b4a8ff0e423249b374a7aea15dca32600b82bf8f/
 * https://bazaar.abuse.ch/sample/7bd8097de078f21e7f97dc04fac6ed6a4d7bc042934e2ec179706838303efe2f/
 * https://bazaar.abuse.ch/sample/11f48863ce899743c5276b47296e3ba355b3974f1b22401c6c1d90a8ec81321c/
+* https://bazaar.abuse.ch/sample/343d0f4a95e588f4b3e1888cd65f17f15591cc2a010c40baa01b2cbe68350bdb/
+* https://bazaar.abuse.ch/sample/5545db985bc48f969e40e3487215038b9c04de2f5e5ba3126e28cea0948a7ec1/
 * https://bazaar.abuse.ch/sample/62271ce84033d4463bd6f753675466f45ccc6c3a063c78c2c5b0346c23d3c470/
+* https://bazaar.abuse.ch/sample/1289888aeeb1185514df473a72dceb9d5651a95022f8abe66d767bad72f5462f/
 * https://bazaar.abuse.ch/sample/685549196c77e82e6273752a6fe522ee18da8076f0029ad8232c6e0d36853675/
+* https://bazaar.abuse.ch/sample/a8e46f2d6cbf66aa29a5d42ff98fef91e24526a61a0abb286cef0d29febbee16/
 * https://bazaar.abuse.ch/sample/a98d9028b8f90a56e17743affb17f3ad95585e35c225714bec021330f7b9b2bd/
 * https://bazaar.abuse.ch/sample/c6fee7fb70025c071b147b62a8f12eff3fc9f2c05e192e423ca4164de6b02a46/
 * https://bazaar.abuse.ch/sample/cc75bd30c623f080ee5dd003c2802a9c97a008f9fd6f4a1c4113a27b1242d290/
@@ -230,6 +232,7 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://bazaar.abuse.ch/sample/df0b2c36101cbf09511ebfe27d85bf3436dd2f3597356a40eb743825633d6ac6/
 * https://bazaar.abuse.ch/sample/e6e7a195132e49584dd2015d1dcb43e547cd55c1a772f3509b126fdc555a8374/
 * https://bazaar.abuse.ch/sample/e6f93fbf80cf48ca944fd053685061a3c512dcf83952fd440a0f882ebab76e9f/
+* https://bazaar.abuse.ch/sample/ecf8ad892580ee1d46e92bfbc7970d8f3f8857baec59e61d4fe11449988e8a61/
 * https://bazaar.abuse.ch/sample/fe18922a4548bb9230c0fafe2e88b36c325b0a7e1e79f9c50a640b04966f0a81/
 * https://blogs.blackberry.com/en/2021/10/threat-thursday-strrat-malware
 * https://cofense.com/blog/str-rat-phishing-malware-baseline/

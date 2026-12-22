@@ -1,16 +1,16 @@
 # neshta - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [neshta](https://vuldb.com/?actor.neshta). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [neshta](https://vuldb.com/actor/neshta). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.neshta](https://vuldb.com/?actor.neshta)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/neshta](https://vuldb.com/actor/neshta)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with neshta:
 
-* [US](https://vuldb.com/?country.us)
-* [ES](https://vuldb.com/?country.es)
-* [RU](https://vuldb.com/?country.ru)
+* [US](https://vuldb.com/country/us)
+* [ES](https://vuldb.com/country/es)
+* [RU](https://vuldb.com/country/ru)
 * ...
 
 There are 7 more country items available. Please use our online service to access the data.
@@ -21,12 +21,12 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [20.171.9.116](https://vuldb.com/?ip.20.171.9.116) | - | - | High
-2 | [46.165.230.5](https://vuldb.com/?ip.46.165.230.5) | - | - | High
-3 | [59.47.231.53](https://vuldb.com/?ip.59.47.231.53) | 53.231.47.59.broad.bx.ln.dynamic.163data.com.cn | - | High
+1 | [20.171.9.116](https://vuldb.com/ip/20.171.9.116) | - | - | High
+2 | [46.165.230.5](https://vuldb.com/ip/46.165.230.5) | - | - | High
+3 | [59.47.231.53](https://vuldb.com/ip/59.47.231.53) | 53.231.47.59.broad.bx.ln.dynamic.163data.com.cn | - | High
 4 | ... | ... | ... | ...
 
-There are 6 more IOC items available. Please use our online service to access the data.
+There are 7 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -91,14 +91,15 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://www.threat.rip/file/039e252396f9e673a570f95053dc6e53eef475ec23aa1f9a8491a4c1464349c8/config
 * https://www.threat.rip/file/120b28e113da939e8079e4727db6820176b9cd14d1a8878fb7914dbf9ecaf65d/config
 * https://www.threat.rip/file/c34ebcd0c288ca8bcd5b0d70b3d176139cfd8dadec5614afa2c820e66cb1a0ff/config
+* https://www.threat.rip/file/d8d38abc8aa711bcc1007027931051ab2ee52517bf88e3ff156a358a31e1e032/config
 
 ## Literature
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

@@ -1,8 +1,8 @@
 # UAC-0063 - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [UAC-0063](https://vuldb.com/?actor.uac-0063). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [UAC-0063](https://vuldb.com/actor/uac-0063). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.uac-0063](https://vuldb.com/?actor.uac-0063)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/uac-0063](https://vuldb.com/actor/uac-0063)
 
 ## Campaigns
 
@@ -14,12 +14,12 @@ The following _campaigns_ are known and can be associated with UAC-0063:
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with UAC-0063:
 
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* [CN](https://vuldb.com/?country.cn)
+* [US](https://vuldb.com/country/us)
+* [RU](https://vuldb.com/country/ru)
+* [NL](https://vuldb.com/country/nl)
 * ...
 
-There are 19 more country items available. Please use our online service to access the data.
+There are 20 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -27,10 +27,10 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [5.45.70.178](https://vuldb.com/?ip.5.45.70.178) | yyy1.com | CVE-2024-23692 | High
-2 | [38.180.87.154](https://vuldb.com/?ip.38.180.87.154) | - | - | High
-3 | [45.136.198.184](https://vuldb.com/?ip.45.136.198.184) | - | CVE-2024-23692 | High
-4 | [46.183.219.228](https://vuldb.com/?ip.46.183.219.228) | ip-219-228.dataclub.info | - | High
+1 | [5.45.70.178](https://vuldb.com/ip/5.45.70.178) | yyy1.com | CVE-2024-23692 | High
+2 | [38.180.87.154](https://vuldb.com/ip/38.180.87.154) | - | - | High
+3 | [45.136.198.184](https://vuldb.com/ip/45.136.198.184) | - | CVE-2024-23692 | High
+4 | [46.183.219.228](https://vuldb.com/ip/46.183.219.228) | ip-219-228.dataclub.info | - | High
 5 | ... | ... | ... | ...
 
 There are 14 more IOC items available. Please use our online service to access the data.
@@ -89,11 +89,13 @@ ID | Type | Indicator | Confidence
 31 | File | `/cimom` | Low
 32 | File | `/dashboard/Cinvoice/manage_invoice` | High
 33 | File | `/dbhcms/ext/news/ext.news.be.php` | High
-34 | File | `/dental_form.php` | High
-35 | File | `/diario-de-observacoes/` | High
-36 | ... | ... | ...
+34 | File | `/delete_member.php` | High
+35 | File | `/dental_form.php` | High
+36 | File | `/diario-de-observacoes/` | High
+37 | File | `/discuss/uploadMdPic` | High
+38 | ... | ... | ...
 
-There are 312 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 329 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -107,9 +109,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

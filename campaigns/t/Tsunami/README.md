@@ -1,15 +1,14 @@
 # Tsunami - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the campaign known as _Tsunami_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the campaign known as _Tsunami_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor](https://vuldb.com/?actor)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Tsunami:
 
-* [VN](https://vuldb.com/?country.vn)
-* [US](https://vuldb.com/?country.us)
+* [VN](https://vuldb.com/country/vn)
 
 ## Actors
 
@@ -17,8 +16,8 @@ These _actors_ are associated with Tsunami or other actors linked to the campaig
 
 ID | Actor | Confidence
 -- | ----- | ----------
-1 | [SmokeLoader](https://vuldb.com/?actor.smokeloader) | High
-2 | [Tsunami](https://vuldb.com/?actor.tsunami) | High
+1 | [SmokeLoader](https://vuldb.com/actor/smokeloader) | High
+2 | [Tsunami](https://vuldb.com/actor/tsunami) | High
 
 ## IOC - Indicator of Compromise
 
@@ -26,24 +25,37 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [5.101.118.127](https://vuldb.com/?ip.5.101.118.127) | - | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-2 | [5.135.183.146](https://vuldb.com/?ip.5.135.183.146) | freya.stelas.de | [SmokeLoader](https://vuldb.com/?actor.smokeloader) | High
-3 | [5.181.25.210](https://vuldb.com/?ip.5.181.25.210) | vpn1255rm.com | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-4 | [5.181.80.119](https://vuldb.com/?ip.5.181.80.119) | rate-lead.cheapjerseysbrewers.com | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-5 | [5.231.70.214](https://vuldb.com/?ip.5.231.70.214) | - | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-6 | [20.151.71.228](https://vuldb.com/?ip.20.151.71.228) | - | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-7 | [23.95.226.157](https://vuldb.com/?ip.23.95.226.157) | 157-226-scilla.manykril.sbs | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-8 | [31.131.16.127](https://vuldb.com/?ip.31.131.16.127) | moy-dom.biz | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-9 | [37.44.244.106](https://vuldb.com/?ip.37.44.244.106) | - | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-10 | [37.44.244.124](https://vuldb.com/?ip.37.44.244.124) | - | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-11 | [37.120.167.228](https://vuldb.com/?ip.37.120.167.228) | v22017014235143770.goodsrv.de | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-12 | [45.9.148.44](https://vuldb.com/?ip.45.9.148.44) | - | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-13 | [45.9.148.182](https://vuldb.com/?ip.45.9.148.182) | - | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-14 | [45.95.55.24](https://vuldb.com/?ip.45.95.55.24) | flyhosting.de | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-15 | [47.105.158.116](https://vuldb.com/?ip.47.105.158.116) | - | [Tsunami](https://vuldb.com/?actor.tsunami) | High
-16 | ... | ... | ... | ...
+1 | [1.92.101.221](https://vuldb.com/ip/1.92.101.221) | ecs-1-92-101-221.compute.hwclouds-dns.com | [Tsunami](https://vuldb.com/actor/tsunami) | High
+2 | [1.92.136.152](https://vuldb.com/ip/1.92.136.152) | ecs-1-92-136-152.compute.hwclouds-dns.com | [Tsunami](https://vuldb.com/actor/tsunami) | High
+3 | [1.94.221.183](https://vuldb.com/ip/1.94.221.183) | ecs-1-94-221-183.compute.hwclouds-dns.com | [Tsunami](https://vuldb.com/actor/tsunami) | High
+4 | [1.95.51.146](https://vuldb.com/ip/1.95.51.146) | ecs-1-95-51-146.compute.hwclouds-dns.com | [Tsunami](https://vuldb.com/actor/tsunami) | High
+5 | [3.150.67.206](https://vuldb.com/ip/3.150.67.206) | ec2-3-150-67-206.us-east-2.compute.amazonaws.com | [Tsunami](https://vuldb.com/actor/tsunami) | Medium
+6 | [5.101.118.127](https://vuldb.com/ip/5.101.118.127) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+7 | [5.135.183.146](https://vuldb.com/ip/5.135.183.146) | freya.stelas.de | [SmokeLoader](https://vuldb.com/actor/smokeloader) | High
+8 | [5.181.25.210](https://vuldb.com/ip/5.181.25.210) | vpn1255rm.com | [Tsunami](https://vuldb.com/actor/tsunami) | High
+9 | [5.181.80.119](https://vuldb.com/ip/5.181.80.119) | rate-lead.cheapjerseysbrewers.com | [Tsunami](https://vuldb.com/actor/tsunami) | High
+10 | [5.231.70.214](https://vuldb.com/ip/5.231.70.214) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+11 | [20.151.71.228](https://vuldb.com/ip/20.151.71.228) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+12 | [23.95.226.157](https://vuldb.com/ip/23.95.226.157) | 157-226-scilla.manykril.sbs | [Tsunami](https://vuldb.com/actor/tsunami) | High
+13 | [24.199.124.218](https://vuldb.com/ip/24.199.124.218) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+14 | [31.131.16.127](https://vuldb.com/ip/31.131.16.127) | moy-dom.biz | [Tsunami](https://vuldb.com/actor/tsunami) | High
+15 | [34.88.165.144](https://vuldb.com/ip/34.88.165.144) | 144.165.88.34.bc.googleusercontent.com | [Tsunami](https://vuldb.com/actor/tsunami) | Medium
+16 | [37.44.244.106](https://vuldb.com/ip/37.44.244.106) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+17 | [37.44.244.124](https://vuldb.com/ip/37.44.244.124) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+18 | [37.120.167.228](https://vuldb.com/ip/37.120.167.228) | v22017014235143770.goodsrv.de | [Tsunami](https://vuldb.com/actor/tsunami) | High
+19 | [41.87.80.123](https://vuldb.com/ip/41.87.80.123) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+20 | [43.133.157.218](https://vuldb.com/ip/43.133.157.218) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+21 | [43.201.225.240](https://vuldb.com/ip/43.201.225.240) | ec2-43-201-225-240.ap-northeast-2.compute.amazonaws.com | [Tsunami](https://vuldb.com/actor/tsunami) | Medium
+22 | [44.251.73.166](https://vuldb.com/ip/44.251.73.166) | ec2-44-251-73-166.us-west-2.compute.amazonaws.com | [Tsunami](https://vuldb.com/actor/tsunami) | Medium
+23 | [45.9.148.44](https://vuldb.com/ip/45.9.148.44) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+24 | [45.9.148.182](https://vuldb.com/ip/45.9.148.182) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+25 | [45.93.201.74](https://vuldb.com/ip/45.93.201.74) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+26 | [45.95.55.24](https://vuldb.com/ip/45.95.55.24) | flyhosting.de | [Tsunami](https://vuldb.com/actor/tsunami) | High
+27 | [45.198.224.184](https://vuldb.com/ip/45.198.224.184) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+28 | [47.105.158.116](https://vuldb.com/ip/47.105.158.116) | - | [Tsunami](https://vuldb.com/actor/tsunami) | High
+29 | ... | ... | ... | ...
 
-There are 58 more IOC items available. Please use our online service to access the data.
+There are 110 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -51,7 +63,7 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-24, CWE-425 | Path Traversal | High
+1 | T1006 | CWE-21, CWE-22 | Path Traversal | High
 2 | T1040 | CWE-294 | Authentication Bypass by Capture-replay | High
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 4 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
@@ -66,148 +78,58 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `../mtd/Config/Sha1Account1` | High
-2 | File | `/99/ImportSQLTable` | High
-3 | File | `/add-apartment.php` | High
-4 | File | `/add-normal-ticket.php` | High
-5 | File | `/add-notes.php` | High
-6 | File | `/add-product.php` | High
-7 | File | `/add-teacher.php` | High
-8 | File | `/addCatController.php` | High
-9 | File | `/addcatexec.php` | High
-10 | File | `/addcustcom.php` | High
-11 | File | `/add_dealerrequest.php` | High
-12 | File | `/add_employee.php` | High
-13 | File | `/admin` | Low
-14 | File | `/admin-api/bpm/model/deploy` | High
-15 | File | `/admin-cp/file-manager/upload` | High
-16 | File | `/admin-cp/imports` | High
-17 | File | `/admin-profile.php` | High
-18 | File | `/admin/?page=inmates/view_inmate` | High
-19 | File | `/admin/aboutus.php` | High
-20 | File | `/admin/action/add_con.php` | High
-21 | File | `/Admin/add-admin.php` | High
-22 | File | `/admin/add-art-type.php` | High
-23 | File | `/admin/add-services.php` | High
-24 | File | `/Admin/add-student.php` | High
-25 | File | `/admin/add-teacher.php` | High
-26 | File | `/admin/addpackage.php` | High
-27 | File | `/admin/add_topic.php?category=BBS` | High
-28 | File | `/admin/admin-area.php` | High
-29 | File | `/admin/admin-profile.php` | High
-30 | File | `/admin/admin_feature.php` | High
-31 | File | `/admin/admin_football.php` | High
-32 | File | `/admin/admin_running.php` | High
-33 | File | `/admin/admin_user.php` | High
-34 | File | `/admin/ajax.php?action=delete_user` | High
-35 | File | `/admin/ajax_product.php` | High
-36 | File | `/admin/allemployees.php` | High
-37 | File | `/admin/app/profile_crud.php` | High
-38 | File | `/admin/approve.php` | High
-39 | File | `/admin/assets/plugins/DataTables/media/unit_testing/templates/dom_data.php` | High
-40 | File | `/admin/assign/assign.php` | High
-41 | File | `/admin/bookdate.php` | High
-42 | File | `/admin/booktime.php` | High
-43 | File | `/admin/book_add.php` | High
-44 | File | `/admin/bwdates-reports-details.php` | High
-45 | File | `/admin/categories/manage_category.php` | High
-46 | File | `/admin/category/cate-edit-run.php` | High
-47 | File | `/admin/category_update.php` | High
-48 | File | `/admin/changeimage.php` | High
-49 | File | `/admin/chart1.php` | High
-50 | File | `/admin/check_admin.php` | High
-51 | File | `/admin/check_admin_login.php` | High
-52 | File | `/admin/complaint-search.php` | High
-53 | File | `/admin/conferences/list/` | High
-54 | File | `/admin/config/express` | High
-55 | File | `/Admin/consulting_detail.php` | High
-56 | File | `/admin/contact-us.php` | High
-57 | File | `/admin/contactus.php` | High
-58 | File | `/admin/content/index` | High
-59 | File | `/admin/deduction_edit.php` | High
-60 | File | `/admin/delete_room.php` | High
-61 | File | `/Admin/detail.php` | High
-62 | File | `/admin/edit-artist-detail.php?editid=1` | High
-63 | File | `/admin/edit-card-detail.php` | High
-64 | File | `/admin/edit-category.php` | High
-65 | File | `/admin/edit-course.php` | High
-66 | File | `/admin/edit-services.php` | High
-67 | File | `/admin/edit-teacher-detail.php` | High
-68 | File | `/Admin/EditCategory` | High
-69 | File | `/admin/edit_account.php` | High
-70 | File | `/admin/edit_student.php` | High
-71 | File | `/admin/edit_supplier.php` | High
-72 | File | `/admin/employee/controller.php` | High
-73 | File | `/admin/equipment-entry.php` | High
-74 | File | `/admin/forget-password.php` | High
-75 | File | `/admin/forgot-password.php` | High
-76 | File | `/admin/gallery.php` | High
-77 | File | `/admin/group/edit.do` | High
-78 | File | `/admin/home/index.html` | High
-79 | File | `/admin/index.php` | High
-80 | File | `/admin/index.php/news/edit` | High
-81 | File | `/admin/index3.php` | High
-82 | File | `/admin/lastsevendays-reg-users.php` | High
-83 | File | `/admin/manage-card.php` | High
-84 | File | `/admin/manage-normal-ticket.php` | High
-85 | File | `/admin/manage_movie.php` | High
-86 | File | `/admin/modules/subject/edit.php` | High
-87 | File | `/admin/network/wifi_schedule` | High
-88 | File | `/admin/new-requests.php` | High
-89 | File | `/admin/options-theme.php` | High
-90 | File | `/admin/photo.php` | High
-91 | File | `/admin/positions_add.php` | High
-92 | File | `/admin/print1.php` | High
-93 | File | `/admin/reminders/manage_reminder.php` | High
-94 | File | `/admin/salary_slip.php` | High
-95 | File | `/admin/save_settings.php` | High
-96 | File | `/admin/search-appointment.php` | High
-97 | File | `/admin/search-property.php` | High
-98 | File | `/admin/sn_package/sn_https` | High
-99 | File | `/admin/state.php` | High
-100 | File | `/admin/subcategory.php` | High
-101 | File | `/admin/teachers.php` | High
-102 | File | `/admin/template/update` | High
-103 | File | `/admin/update-user.php` | High
-104 | File | `/admin/user-profile.php` | High
-105 | File | `/admin/user.php` | High
-106 | File | `/admin/user/controller.php` | High
-107 | File | `/admin/user/edit.do` | High
-108 | File | `/admin/user/manage_user.php` | High
-109 | File | `/admin/users-applications.php` | High
-110 | File | `/admin/user_save.php` | High
-111 | File | `/admin/view-pass-detail.php` | High
-112 | File | `/admin/view-patient.php` | High
-113 | File | `/adminPage/conf/check` | High
-114 | File | `/adminpanel/admin/query/deleteQuestionExe.php` | High
-115 | File | `/admin_paylog.php` | High
-116 | File | `/adplanet/PlanetCommentList` | High
-117 | File | `/adpweb/a/ica/api/service/rfa/testService` | High
-118 | File | `/ajax.php?action=delete_fees` | High
-119 | File | `/ajax.php?action=delete_member` | High
-120 | File | `/ajax.php?action=login` | High
-121 | File | `/ajax.php?Ajax=GetModal_Sensor_Graph` | High
-122 | File | `/animalsadd.php` | High
-123 | File | `/api/controllers/merchant/design/MaterialController.php` | High
-124 | File | `/api/dept` | Medium
-125 | File | `/api/file/upload` | High
-126 | File | `/api/mjkj-chat/chat/mng/update/questionCou` | High
-127 | File | `/api/sys/login` | High
-128 | File | `/api/test/download` | High
-129 | File | `/api/v1/attack` | High
-130 | File | `/api/wechat/app_auth` | High
-131 | File | `/api/wizard/getNetworkConf` | High
-132 | File | `/app/action/add_staff.php` | High
-133 | File | `/app/platform/controllers/ResetpwdController.php` | High
-134 | File | `/app/sys/article/optimize` | High
-135 | File | `/application/pay/controller/Index.php` | High
-136 | File | `/appointment.php` | High
-137 | File | `/bank/statements.php` | High
-138 | File | `/bin/gpio` | Medium
-139 | File | `/birthing_form.php` | High
-140 | ... | ... | ...
+1 | File | `/admin#themes` | High
+2 | File | `/admin.php` | Medium
+3 | File | `/admin/about-us.php` | High
+4 | File | `/admin/content/editor` | High
+5 | File | `/admin/controller/student_controller.php` | High
+6 | File | `/admin/delete-user.php` | High
+7 | File | `/Admin/mode.php` | High
+8 | File | `/admin/patient_action.php` | High
+9 | File | `/admin/plugin.php` | High
+10 | File | `/admin/product/combinations/update` | High
+11 | File | `/admin/singlelogin.php?submit=1` | High
+12 | File | `/admin/view_order.php` | High
+13 | File | `/adminPage/www/addOver` | High
+14 | File | `/admin_class.php` | High
+15 | File | `/adposition/queryAll` | High
+16 | File | `/ample/app/action/edit_product.php` | High
+17 | File | `/api/agents` | Medium
+18 | File | `/api/esps` | Medium
+19 | File | `/api/log` | Medium
+20 | File | `/api/products_handler.php?action=save` | High
+21 | File | `/api/server/shutdown` | High
+22 | File | `/api/v1/askPMI` | High
+23 | File | `/authz/users` | Medium
+24 | File | `/bidnow.php` | Medium
+25 | File | `/boaform/formLoopBack` | High
+26 | File | `/book_edit_do.html` | High
+27 | File | `/BRS_top.html` | High
+28 | File | `/c6/Jhsoft.Web.projectmanage/TaskManage/AddTask.aspx/?Type=add` | High
+29 | File | `/cart.php` | Medium
+30 | File | `/cgi-bin/cstecgi.cgi` | High
+31 | File | `/cgi-bin/dispatcher.cgi` | High
+32 | File | `/cgi-bin/logs_smtp.cgi` | High
+33 | File | `/cgi-bin/mainfunction.cgi` | High
+34 | File | `/cgi-bin/mainfunction.cgi/uploadlangs` | High
+35 | File | `/cgi-bin/uplinkeditor.cgi` | High
+36 | File | `/cgi/iux_set.cgi` | High
+37 | File | `/cgi/timepro.cgi` | High
+38 | File | `/client/api/json/v2/nfareports/compareReport` | High
+39 | File | `/cluster/local/config` | High
+40 | File | `/cms/collect/getPages` | High
+41 | File | `/collection/` | Medium
+42 | File | `/customer/` | Medium
+43 | File | `/download/` | Medium
+44 | File | `/edit-photo` | Medium
+45 | File | `/en-US/static/` | High
+46 | File | `/etc/emDaemon/mosquitto.conf` | High
+47 | File | `/etc/passwd` | Medium
+48 | File | `/etc/shadow` | Medium
+49 | File | `/EXCU_SHELL` | Medium
+50 | ... | ... | ...
 
-There are 1244 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 430 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -216,6 +138,7 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://asec.ahnlab.com/en/54647/
 * https://bazaar.abuse.ch/sample/02acdc11b6e22b8fa19ebafb10190ac28a7f0e5ee569a058c2df825337e4447a/
 * https://bazaar.abuse.ch/sample/1b40a289556934d67a35d6422f66b3b062e616d0b7e00d23f543d25183ebe8d6/
+* https://bazaar.abuse.ch/sample/2d7fb33059aef0cf23fc068289b92b8746861e87298e10c1230216174075e553/
 * https://bazaar.abuse.ch/sample/2f1854f309c913068700c0c3efec3a84ea48e62393df38bab9c8233053e2b19b/
 * https://bazaar.abuse.ch/sample/6b6338e455c34640ca9eda99c81bbb7246c9736869312da32571365b00e8c2f4/
 * https://bazaar.abuse.ch/sample/6c6888a75d6a62dc7414dd22d0b6a70456a108a14889b8406f7aeb8b61b34633/
@@ -235,16 +158,21 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://bazaar.abuse.ch/sample/76420e2f4edda9c5b643b1d2d1ff895b02373a746a8d004e87f71e2b15122669/
 * https://bazaar.abuse.ch/sample/355807fc92869c656200c3c8a7f41cd204c92a5abf3437324e4a0a6a8a68ed78/
 * https://bazaar.abuse.ch/sample/656639f032e8e10efc8c581cf03bd2a75c89cdb71cf25e857f2bca1d8b983c42/
+* https://bazaar.abuse.ch/sample/a2d67291d87fe8f4d6e92fdb45c0190fb372cdd2c83ccc9ab8fb81bf69c74588/
 * https://bazaar.abuse.ch/sample/a64ddaa1e3747b10863af3b60e79bbef1295a71ffdf3dd15a390d5926a6c3c13/
 * https://bazaar.abuse.ch/sample/aaa03b1810498597909ddb7756779921fd187df1baea91faafeee0e00ffdaccc/
+* https://bazaar.abuse.ch/sample/b26587d97ae8aff4d9ab3e848ace294224c9f9e01185e89f3504eed6fc85b7a6/
 * https://bazaar.abuse.ch/sample/b30702b6432c4a5ca65ebc060b72f28ba71f60b20bb38b6f858af5e6aa61896f/
+* https://bazaar.abuse.ch/sample/c3e21ea3e7ef0cd54bc3b09bde350f97e917b2da84c72c7dc3de9676a83ef934/
 * https://bazaar.abuse.ch/sample/d335c83c0dd5bc9a078e796016f9a9f845ff89ee434c63c7a2e7b360e8be3e95/
 * https://bazaar.abuse.ch/sample/db31b258371a7e643cb35cb84798090a00c6c02cd9879f02187cdbba60be1ce3/
 * https://bazaar.abuse.ch/sample/e21ba3f25330cf22713367d510a50510ec807e73240f4f9ad3e37987754de534/
 * https://bazaar.abuse.ch/sample/fe3c5c4f94b90619f7385606dfb86b6211b030efe19b49c12ead507c8156507a/
 * https://blog.netlab.360.com/threat-alert-log4j-vulnerability-has-been-adopted-by-two-linux-botnets/
 * https://exchange.xforce.ibmcloud.com/threats/guid:94e798f76e8cfd2feab41ea2d028135a
+* https://honeylabs.net/lookup/193.90.12.80
 * https://threatfox.abuse.ch
+* https://twitter.com/NullBlue67
 * https://unit42.paloaltonetworks.com/analysis-of-smoke-loader-in-new-tsunami-campaign/
 * https://urlhaus.abuse.ch/host/202.110.187.205/
 * https://urlhaus.abuse.ch/url/3518097/
@@ -258,15 +186,64 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://urlhaus.abuse.ch/url/3763910/
 * https://urlhaus.abuse.ch/url/3763919/
 * https://urlhaus.abuse.ch/url/3766633/
+* https://urlhaus.abuse.ch/url/3857382/
+* https://urlhaus.abuse.ch/url/3868780/
+* https://urlhaus.abuse.ch/url/3887555/
+* https://urlhaus.abuse.ch/url/3887559/
+* https://urlhaus.abuse.ch/url/3887979/
+* https://urlhaus.abuse.ch/url/3889647/
+* https://urlhaus.abuse.ch/url/3889650/
+* https://urlhaus.abuse.ch/url/3889846/
+* https://urlhaus.abuse.ch/url/3889854/
+* https://urlhaus.abuse.ch/url/3890116/
+* https://urlhaus.abuse.ch/url/3890117/
+* https://urlhaus.abuse.ch/url/3890122/
+* https://urlhaus.abuse.ch/url/3890125/
+* https://urlhaus.abuse.ch/url/3890126/
+* https://urlhaus.abuse.ch/url/3890127/
+* https://urlhaus.abuse.ch/url/3890132/
+* https://urlhaus.abuse.ch/url/3890135/
+* https://urlhaus.abuse.ch/url/3890136/
+* https://urlhaus.abuse.ch/url/3890197/
+* https://urlhaus.abuse.ch/url/3890198/
+* https://urlhaus.abuse.ch/url/3890202/
+* https://urlhaus.abuse.ch/url/3890203/
+* https://urlhaus.abuse.ch/url/3890204/
+* https://urlhaus.abuse.ch/url/3890206/
+* https://urlhaus.abuse.ch/url/3890207/
+* https://urlhaus.abuse.ch/url/3890216/
+* https://urlhaus.abuse.ch/url/3890222/
+* https://urlhaus.abuse.ch/url/3890224/
+* https://urlhaus.abuse.ch/url/3890226/
+* https://urlhaus.abuse.ch/url/3890230/
+* https://urlhaus.abuse.ch/url/3890232/
+* https://urlhaus.abuse.ch/url/3890233/
+* https://urlhaus.abuse.ch/url/3890234/
+* https://urlhaus.abuse.ch/url/3892008/
+* https://urlhaus.abuse.ch/url/3893093/
+* https://urlhaus.abuse.ch/url/3893098/
+* https://urlhaus.abuse.ch/url/3893103/
+* https://urlhaus.abuse.ch/url/3893105/
+* https://urlhaus.abuse.ch/url/3893117/
+* https://urlhaus.abuse.ch/url/3893118/
+* https://urlhaus.abuse.ch/url/3893119/
+* https://urlhaus.abuse.ch/url/3893120/
+* https://urlhaus.abuse.ch/url/3893122/
+* https://urlhaus.abuse.ch/url/3893126/
+* https://urlhaus.abuse.ch/url/3893127/
+* https://urlhaus.abuse.ch/url/3893131/
+* https://urlhaus.abuse.ch/url/3893132/
+* https://urlhaus.abuse.ch/url/3893133/
+* https://urlhaus.abuse.ch/url/3908511/
 * https://www.virustotal.com/gui/file/6c0dbbd757cac412e4f80a761d0084c4dcee7d0ec46d1a0bf769474f8ed153b3
 
 ## Literature
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

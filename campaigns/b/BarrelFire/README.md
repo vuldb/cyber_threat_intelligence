@@ -8,6 +8,7 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with BarrelFire:
 
+* [DE](https://vuldb.com/country/de)
 * [CN](https://vuldb.com/country/cn)
 
 ## Actors
@@ -34,7 +35,8 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+1 | T1006 | CWE-22 | Path Traversal | High
+2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 
 ## IOA - Indicator of Attack
 
@@ -42,7 +44,9 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | Argument | `Host` | Low
+1 | File | `src/index.ts` | Medium
+2 | Argument | `ea_name` | Low
+3 | Argument | `Host` | Low
 
 ## References
 

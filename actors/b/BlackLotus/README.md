@@ -52,10 +52,10 @@ ID | Type | Indicator | Confidence
 3 | File | `/admin/div_data/delete?divId=9` | High
 4 | File | `/admin/sign/out` | High
 5 | File | `/cardo/api` | Medium
-6 | File | `/cgi-bin/wlogin.cgi` | High
+6 | File | `/cgi-bin/photocenter_mgr.cgi` | High
 7 | ... | ... | ...
 
-There are 47 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 50 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -67,7 +67,7 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License

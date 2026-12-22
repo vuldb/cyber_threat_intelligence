@@ -32,7 +32,7 @@ ID | IP address | Hostname | Campaign | Confidence
 3 | [35.192.220.222](https://vuldb.com/ip/35.192.220.222) | 222.220.192.35.bc.googleusercontent.com | - | Medium
 4 | ... | ... | ... | ...
 
-There are 8 more IOC items available. Please use our online service to access the data.
+There are 11 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -61,25 +61,29 @@ ID | Type | Indicator | Confidence
 4 | File | `/admin/assets/plugins/DataTables/media/unit_testing/templates/deferred_table.php` | High
 5 | File | `/admin/class-result.php` | High
 6 | File | `/admin/dialog/select_images_post.php` | High
-7 | File | `/admin/manage_register.php` | High
-8 | File | `/admin/overtime_add.php` | High
-9 | File | `/admin/pass-bwdates-reports-details.php` | High
-10 | File | `/admin/property-details.php` | High
-11 | File | `/Admin/Proses_Edit_Akun.php` | High
-12 | File | `/admin/search-medicalcard.php` | High
-13 | File | `/admin/tag/save` | High
-14 | File | `/ajax.php` | Medium
-15 | File | `/api/admin/common/download/templates` | High
-16 | File | `/ASDKAPI/api/v8.6/item/addfile` | High
-17 | File | `/att_single_view.php` | High
-18 | File | `/boafrm/formNtp` | High
-19 | File | `/boafrm/formVpnConfigSetup` | High
-20 | File | `/boafrm/formWsc` | High
-21 | File | `/cgi-bin/cstecgi.cgi` | High
-22 | File | `/cgi-bin/hd_config.cgi` | High
-23 | ... | ... | ...
+7 | File | `/admin/index.php` | High
+8 | File | `/admin/manage_register.php` | High
+9 | File | `/admin/overtime_add.php` | High
+10 | File | `/admin/pass-bwdates-reports-details.php` | High
+11 | File | `/admin/property-details.php` | High
+12 | File | `/Admin/Proses_Edit_Akun.php` | High
+13 | File | `/admin/search-medicalcard.php` | High
+14 | File | `/admin/tag/save` | High
+15 | File | `/ajax.php` | Medium
+16 | File | `/api/admin/common/download/templates` | High
+17 | File | `/ASDKAPI/api/v8.6/item/addfile` | High
+18 | File | `/att_single_view.php` | High
+19 | File | `/boafrm/formNtp` | High
+20 | File | `/boafrm/formVpnConfigSetup` | High
+21 | File | `/boafrm/formWsc` | High
+22 | File | `/business/qnaire/upload.jsp` | High
+23 | File | `/cgi-bin/cstecgi.cgi` | High
+24 | File | `/cgi-bin/hd_config.cgi` | High
+25 | File | `/cgi-bin/jumpto.php?class=user&page=config_save&isphp=1` | High
+26 | File | `/cgi-bin/mainfunction.cgi` | High
+27 | ... | ... | ...
 
-There are 195 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 224 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -87,9 +91,11 @@ The following list contains _external sources_ which discuss the actor and the a
 
 * https://hunt.io/blog/teampcp-python-toolkit-firescale-github-c2-takedown
 * https://research.jfrog.com/post/xinference-compromise/
+* https://snyk.io/blog/mini-shai-hulud-antv-npm-supply-chain-attack/
 * https://unit42.paloaltonetworks.com/monitoring-npm-supply-chain-attacks/
 * https://www.mend.io/blog/compromised-bitwarden-cli-npm-worm-ai-poisoning/
 * https://www.paloaltonetworks.com/blog/cloud-security/trivy-supply-chain-attack/
+* https://www.wiz.io/blog/mini-shai-hulud-teampcp-hits-antv-supply-chain
 
 ## Literature
 

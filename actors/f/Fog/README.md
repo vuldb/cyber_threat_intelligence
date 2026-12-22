@@ -9,8 +9,8 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Fog:
 
 * [US](https://vuldb.com/country/us)
-* [DE](https://vuldb.com/country/de)
 * [CN](https://vuldb.com/country/cn)
+* [DE](https://vuldb.com/country/de)
 * ...
 
 There are 14 more country items available. Please use our online service to access the data.
@@ -40,7 +40,8 @@ ID | Technique | Weakness | Description | Confidence
 2 | T1040 | CWE-294, CWE-319 | Authentication Bypass by Capture-replay | High
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 4 | T1059 | CWE-94 | Argument Injection | High
-5 | ... | ... | ... | ...
+5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+6 | ... | ... | ... | ...
 
 There are 18 more TTP items available. Please use our online service to access the data.
 
@@ -58,33 +59,36 @@ ID | Type | Indicator | Confidence
 6 | File | `/admin/deleteuser.php` | High
 7 | File | `/admin/edit_supplier.php` | High
 8 | File | `/admin/emp-profile-avatar.php` | High
-9 | File | `/admin/process_category_edit.php` | High
-10 | File | `/Admin/resultdetails.php` | High
-11 | File | `/admin/voters_delete.php` | High
-12 | File | `/administrator/bidlist.php` | High
-13 | File | `/ajax.php?action=delete_member` | High
-14 | File | `/ajax.php?action=save_deductions` | High
-15 | File | `/animalsadd.php` | High
-16 | File | `/api/authentication/login` | High
-17 | File | `/api/wizard/getDualbandSync` | High
-18 | File | `/apiadmin/upload/attach` | High
-19 | File | `/artist-display.php` | High
-20 | File | `/backend/admin/his_admin_register_patient.php` | High
-21 | File | `/billing/test_accesscodelogin.php` | High
-22 | File | `/boafrm/formReflashClientTbl` | High
-23 | File | `/boafrm/formTracerouteDiagnosticRun` | High
-24 | File | `/cancelar-enturmacao-em-lote/` | High
-25 | File | `/cgi-bin/hd_config.cgi` | High
-26 | File | `/cgi-bin/nas_sharing.cgi` | High
-27 | File | `/cgi-bin/supervisor/PwdGrp.cgi` | High
-28 | File | `/classes/profile.class.php` | High
-29 | File | `/dataSet/testTransform;swagger-ui` | High
-30 | File | `/delete_member.php` | High
-31 | File | `/diario-de-observacoes/` | High
-32 | File | `/edit-computer-detail.php` | High
-33 | ... | ... | ...
+9 | File | `/admin/freelist_main.php` | High
+10 | File | `/admin/process_category_edit.php` | High
+11 | File | `/Admin/resultdetails.php` | High
+12 | File | `/admin/voters_delete.php` | High
+13 | File | `/administrator/bidlist.php` | High
+14 | File | `/AFLplusplus/tsMuxer_prev/tsMuxer/hevc.cpp` | High
+15 | File | `/ajax.php?action=delete_member` | High
+16 | File | `/ajax.php?action=save_deductions` | High
+17 | File | `/ample/app/action/edit_product.php` | High
+18 | File | `/animalsadd.php` | High
+19 | File | `/api/authentication/login` | High
+20 | File | `/api/wizard/getDualbandSync` | High
+21 | File | `/apiadmin/upload/attach` | High
+22 | File | `/artist-display.php` | High
+23 | File | `/auth/keycloak/authorize` | High
+24 | File | `/backend/admin/his_admin_register_patient.php` | High
+25 | File | `/billing/test_accesscodelogin.php` | High
+26 | File | `/boafrm/formReflashClientTbl` | High
+27 | File | `/boafrm/formTracerouteDiagnosticRun` | High
+28 | File | `/cancelar-enturmacao-em-lote/` | High
+29 | File | `/ccm/calendar/view_event` | High
+30 | File | `/cgi-bin/hd_config.cgi` | High
+31 | File | `/cgi-bin/nas_sharing.cgi` | High
+32 | File | `/cgi-bin/supervisor/PwdGrp.cgi` | High
+33 | File | `/classes/Login.php` | High
+34 | File | `/classes/profile.class.php` | High
+35 | File | `/dataSet/testTransform;swagger-ui` | High
+36 | ... | ... | ...
 
-There are 277 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 307 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

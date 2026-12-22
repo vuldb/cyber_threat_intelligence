@@ -10,7 +10,10 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [US](https://vuldb.com/country/us)
 * [UA](https://vuldb.com/country/ua)
-* [GB](https://vuldb.com/country/gb)
+* [BR](https://vuldb.com/country/br)
+* ...
+
+There are 2 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -1628,12 +1631,13 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22 | Path Traversal | High
-2 | T1059 | CWE-94 | Argument Injection | High
-3 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-4 | ... | ... | ... | ...
+1 | T1006 | CWE-22, CWE-24 | Path Traversal | High
+2 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
+3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+4 | T1068 | CWE-250, CWE-264, CWE-284 | Execution with Unnecessary Privileges | High
+5 | ... | ... | ... | ...
 
-There are 7 more TTP items available. Please use our online service to access the data.
+There are 14 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -1641,24 +1645,46 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/add_personal_details.php` | High
-2 | File | `/admin/login.php` | High
-3 | File | `/admin/modules/class/index.php?view=view` | High
-4 | File | `/admin/patients/manage_history.php` | High
-5 | File | `/ajax.php?action=delete_expired` | High
-6 | File | `/apartment-visitor/report.php` | High
-7 | File | `/apartment-visitor/visitor-entry.php` | High
-8 | File | `/api/users_handler.php` | High
-9 | File | `/appointmentapproval.php` | High
-10 | File | `/archive4.php` | High
-11 | File | `/attendance-php/Admin/createClass.php` | High
-12 | File | `/base-boot/actuator` | High
-13 | File | `/billing.php` | Medium
-14 | File | `/cap.js` | Low
-15 | File | `/cgi-bin/cstecgi.cgi` | High
-16 | ... | ... | ...
+1 | File | `/addpayment.php` | High
+2 | File | `/admin/` | Low
+3 | File | `/admin/admin-profile.php` | High
+4 | File | `/admin/bwdates-report-details.php` | High
+5 | File | `/admin/category/cate-edit-run.php` | High
+6 | File | `/admin/edit-guard-detail.php` | High
+7 | File | `/admin/eligibility.php` | High
+8 | File | `/admin/file.php` | High
+9 | File | `/admin/index.php` | High
+10 | File | `/admin/list_localuser.php` | High
+11 | File | `/admin/maintenance/brand.php` | High
+12 | File | `/admin/manage_academic.php` | High
+13 | File | `/admin/update-rooms.php` | High
+14 | File | `/admin/update_category.php` | High
+15 | File | `/admin/viewpackage.php` | High
+16 | File | `/admin_link.php?action=delall` | High
+17 | File | `/ajax.php?action=delete_user` | High
+18 | File | `/api/file/` | Medium
+19 | File | `/api/front/order/express` | High
+20 | File | `/api/front/search/books` | High
+21 | File | `/api/v1/bait/set` | High
+22 | File | `/api/ZRnetwork/firstSetup_wifi` | High
+23 | File | `/app/api/controller/default/File.php` | High
+24 | File | `/application/controllers/admin/Dashboard.php` | High
+25 | File | `/application/controllers/admin/Report.php` | High
+26 | File | `/article/app/post` | High
+27 | File | `/bin/boa` | Medium
+28 | File | `/boafrm/formPortFw` | High
+29 | File | `/boafrm/formSiteSurveyProfile` | High
+30 | File | `/cart/update/quantity` | High
+31 | File | `/cgi-bin/app_mgr.cgi` | High
+32 | File | `/cgi-bin/cstecgi.cgi` | High
+33 | File | `/cgi-bin/cstecgi.cgi?action=login` | High
+34 | File | `/cgi-bin/cstecgi.cgi?action=save&setting` | High
+35 | File | `/cgi-bin/login.cgi` | High
+36 | File | `/cgi-bin/luci/api/auth` | High
+37 | File | `/cgi-bin/usb_device.cgi` | High
+38 | ... | ... | ...
 
-There are 124 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 328 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

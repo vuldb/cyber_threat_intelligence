@@ -10,7 +10,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [US](https://vuldb.com/country/us)
 * [CH](https://vuldb.com/country/ch)
-* [RU](https://vuldb.com/country/ru)
+* [GB](https://vuldb.com/country/gb)
 * ...
 
 There are 19 more country items available. Please use our online service to access the data.
@@ -105,50 +105,51 @@ ID | Type | Indicator | Confidence
 39 | File | `/admin/profile.php` | High
 40 | File | `/Admin/Proses_Edit_Akun.php` | High
 41 | File | `/admin/robot.php` | High
-42 | File | `/admin/search-invoices.php` | High
-43 | File | `/admin/search-vehicle.php` | High
-44 | File | `/admin/tags/save` | High
-45 | File | `/admin/twitter.php` | High
-46 | File | `/admin/user-bookings.php` | High
-47 | File | `/admin/user/index.php?view=edit` | High
-48 | File | `/admin/view-card-detail.php` | High
-49 | File | `/admin/yesterday-reg-users.php` | High
-50 | File | `/adminapi/system/file/openfile` | High
-51 | File | `/administrator/addcategory.php` | High
-52 | File | `/Administrator/PHP/AdminUpdateUser.php` | High
-53 | File | `/ajax.php?action=save_payroll` | High
-54 | File | `/ajax.php?Ajax=GetModal_Sensor_Graph` | High
-55 | File | `/alphaware/summary.php` | High
-56 | File | `/api/environments/` | High
-57 | File | `/api/File/downloadFile` | High
-58 | File | `/api/settings` | High
-59 | File | `/api/sys/login` | High
-60 | File | `/api/wizard/getCapability` | High
-61 | File | `/api/wizard/setLanguage` | High
-62 | File | `/app/api/controller/collect.php` | High
-63 | File | `/app/api/v1/openvpn.py` | High
-64 | File | `/app/controller/Api.php` | High
-65 | File | `/app/index/controller/Common.php` | High
-66 | File | `/app/register.php?action=reg` | High
-67 | File | `/app/sys1.php` | High
-68 | File | `/applications/core/modules/admin/editor/toolbar.php` | High
-69 | File | `/Applications/Google\ Drive.app/Contents/MacOS` | High
-70 | File | `/applications/nexus/modules/front/store/store.php` | High
-71 | File | `/assetsGroupReport/assetsService.j%73p` | High
-72 | File | `/auth.asp` | Medium
-73 | File | `/backend/doc/his_doc_update-account.php` | High
-74 | File | `/BalloonSave.ashx` | High
-75 | File | `/bin/httpd` | Medium
-76 | File | `/biurl_grou` | Medium
-77 | File | `/boaform/formSysCmd` | High
-78 | File | `/boafrm/formDMZ` | High
-79 | File | `/boafrm/formTmultiAP` | High
-80 | File | `/boafrm/formWanConfigSetup` | High
-81 | File | `/borrow.php` | Medium
-82 | File | `/browse.php` | Medium
-83 | ... | ... | ...
+42 | File | `/admin/role` | Medium
+43 | File | `/admin/search-invoices.php` | High
+44 | File | `/admin/search-vehicle.php` | High
+45 | File | `/admin/tags/save` | High
+46 | File | `/admin/twitter.php` | High
+47 | File | `/admin/user-bookings.php` | High
+48 | File | `/admin/user/index.php?view=edit` | High
+49 | File | `/admin/view-card-detail.php` | High
+50 | File | `/admin/yesterday-reg-users.php` | High
+51 | File | `/adminapi/system/file/openfile` | High
+52 | File | `/administrator/addcategory.php` | High
+53 | File | `/Administrator/PHP/AdminUpdateUser.php` | High
+54 | File | `/ajax.php?action=save_payroll` | High
+55 | File | `/ajax.php?Ajax=GetModal_Sensor_Graph` | High
+56 | File | `/alphaware/summary.php` | High
+57 | File | `/api/environments/` | High
+58 | File | `/api/File/downloadFile` | High
+59 | File | `/api/settings` | High
+60 | File | `/api/sys/login` | High
+61 | File | `/api/wizard/getCapability` | High
+62 | File | `/api/wizard/setLanguage` | High
+63 | File | `/app/api/controller/collect.php` | High
+64 | File | `/app/api/v1/openvpn.py` | High
+65 | File | `/app/controller/Api.php` | High
+66 | File | `/app/index/controller/Common.php` | High
+67 | File | `/app/register.php?action=reg` | High
+68 | File | `/app/sys1.php` | High
+69 | File | `/applications/core/modules/admin/editor/toolbar.php` | High
+70 | File | `/Applications/Google\ Drive.app/Contents/MacOS` | High
+71 | File | `/applications/nexus/modules/front/store/store.php` | High
+72 | File | `/assetsGroupReport/assetsService.j%73p` | High
+73 | File | `/auth.asp` | Medium
+74 | File | `/backend/doc/his_doc_update-account.php` | High
+75 | File | `/BalloonSave.ashx` | High
+76 | File | `/bin/httpd` | Medium
+77 | File | `/biurl_grou` | Medium
+78 | File | `/boaform/formSysCmd` | High
+79 | File | `/boafrm/formDMZ` | High
+80 | File | `/boafrm/formTmultiAP` | High
+81 | File | `/boafrm/formWanConfigSetup` | High
+82 | File | `/borrow.php` | Medium
+83 | File | `/browse.php` | Medium
+84 | ... | ... | ...
 
-There are 733 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 740 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

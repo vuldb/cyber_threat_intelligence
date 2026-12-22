@@ -78,12 +78,7 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-2 | T1068 | CWE-269 | Execution with Unnecessary Privileges | High
-3 | T1202 | CWE-78 | Command Shell in Externally Accessible Directory | High
-4 | ... | ... | ... | ...
-
-There are 3 more TTP items available. Please use our online service to access the data.
+1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
 
 ## IOA - Indicator of Attack
 
@@ -91,12 +86,7 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/controllers/add_client.php` | High
-2 | File | `/foms/routers/place-order.php` | High
-3 | File | `/vpn/list_vpn_web_custom.php` | High
-4 | ... | ... | ...
-
-There are 8 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+1 | File | `excerpt.js` | Medium
 
 ## References
 

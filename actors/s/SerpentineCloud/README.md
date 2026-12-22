@@ -15,6 +15,7 @@ The following _campaigns_ are known and can be associated with SerpentineCloud:
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with SerpentineCloud:
 
 * [RU](https://vuldb.com/country/ru)
+* [US](https://vuldb.com/country/us)
 * [FR](https://vuldb.com/country/fr)
 
 ## IOC - Indicator of Compromise
@@ -26,6 +27,23 @@ ID | IP address | Hostname | Campaign | Confidence
 1 | [12.202.180.105](https://vuldb.com/ip/12.202.180.105) | - | ClickFix | High
 2 | [12.202.180.133](https://vuldb.com/ip/12.202.180.133) | - | ClickFix | High
 
+## TTP - Tactics, Techniques, Procedures
+
+_Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK techniques used by _SerpentineCloud_. This data is unique as it uses our predictive model for actor profiling.
+
+ID | Technique | Weakness | Description | Confidence
+-- | --------- | -------- | ----------- | ----------
+1 | T1505 | CWE-89 | SQL Injection | High
+
+## IOA - Indicator of Attack
+
+These _indicators of attack_ (IOA) list the potential fragments used for technical activities like reconnaissance, exploitation, privilege escalation, and exfiltration by SerpentineCloud. This data is unique as it uses our predictive model for actor profiling.
+
+ID | Type | Indicator | Confidence
+-- | ---- | --------- | ----------
+1 | File | `/chatbox/insert.php` | High
+2 | Argument | `msg` | Low
+
 ## References
 
 The following list contains _external sources_ which discuss the actor and the associated activities:
@@ -36,7 +54,7 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License

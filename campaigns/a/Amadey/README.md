@@ -1,19 +1,16 @@
 # Amadey - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the campaign known as _Amadey_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the campaign known as _Amadey_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor](https://vuldb.com/?actor)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Amadey:
 
-* [US](https://vuldb.com/?country.us)
-* [DE](https://vuldb.com/?country.de)
-* [CN](https://vuldb.com/?country.cn)
-* ...
-
-There are 58 more country items available. Please use our online service to access the data.
+* [US](https://vuldb.com/country/us)
+* [DE](https://vuldb.com/country/de)
+* [GB](https://vuldb.com/country/gb)
 
 ## Actors
 
@@ -21,9 +18,9 @@ These _actors_ are associated with Amadey or other actors linked to the campaign
 
 ID | Actor | Confidence
 -- | ----- | ----------
-1 | [Amadey](https://vuldb.com/?actor.amadey) | High
-2 | [Amadey Bot](https://vuldb.com/?actor.amadey_bot) | High
-3 | [Autoit](https://vuldb.com/?actor.autoit) | High
+1 | [Amadey](https://vuldb.com/actor/amadey) | High
+2 | [Amadey Bot](https://vuldb.com/actor/amadey_bot) | High
+3 | [Autoit](https://vuldb.com/actor/autoit) | High
 4 | ... | ...
 
 There are 2 more actor items available. Please use our online service to access the data.
@@ -34,110 +31,114 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [2.56.56.210](https://vuldb.com/?ip.2.56.56.210) | nunel.top | [Amadey](https://vuldb.com/?actor.amadey) | High
-2 | [2.56.59.26](https://vuldb.com/?ip.2.56.59.26) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-3 | [2.59.42.63](https://vuldb.com/?ip.2.59.42.63) | vds-cw08597.timeweb.ru | [Amadey Bot](https://vuldb.com/?actor.amadey_bot) | High
-4 | [5.42.64.4](https://vuldb.com/?ip.5.42.64.4) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-5 | [5.42.64.33](https://vuldb.com/?ip.5.42.64.33) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-6 | [5.42.64.44](https://vuldb.com/?ip.5.42.64.44) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-7 | [5.42.64.45](https://vuldb.com/?ip.5.42.64.45) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-8 | [5.42.65.1](https://vuldb.com/?ip.5.42.65.1) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-9 | [5.42.65.28](https://vuldb.com/?ip.5.42.65.28) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-10 | [5.42.65.44](https://vuldb.com/?ip.5.42.65.44) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-11 | [5.42.65.80](https://vuldb.com/?ip.5.42.65.80) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-12 | [5.42.65.114](https://vuldb.com/?ip.5.42.65.114) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-13 | [5.42.65.125](https://vuldb.com/?ip.5.42.65.125) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-14 | [5.42.66.0](https://vuldb.com/?ip.5.42.66.0) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-15 | [5.42.66.9](https://vuldb.com/?ip.5.42.66.9) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-16 | [5.42.66.32](https://vuldb.com/?ip.5.42.66.32) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-17 | [5.42.67.14](https://vuldb.com/?ip.5.42.67.14) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-18 | [5.42.92.67](https://vuldb.com/?ip.5.42.92.67) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-19 | [5.42.96.7](https://vuldb.com/?ip.5.42.96.7) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-20 | [5.42.96.141](https://vuldb.com/?ip.5.42.96.141) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-21 | [5.75.139.35](https://vuldb.com/?ip.5.75.139.35) | static.35.139.75.5.clients.your-server.de | [Amadey](https://vuldb.com/?actor.amadey) | High
-22 | [5.181.86.244](https://vuldb.com/?ip.5.181.86.244) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-23 | [5.182.4.47](https://vuldb.com/?ip.5.182.4.47) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-24 | [5.188.118.7](https://vuldb.com/?ip.5.188.118.7) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-25 | [5.252.153.134](https://vuldb.com/?ip.5.252.153.134) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-26 | [8.140.62.166](https://vuldb.com/?ip.8.140.62.166) | - | [Emmenhtal](https://vuldb.com/?actor.emmenhtal) | High
-27 | [8.208.15.65](https://vuldb.com/?ip.8.208.15.65) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-28 | [13.124.220.164](https://vuldb.com/?ip.13.124.220.164) | ec2-13-124-220-164.ap-northeast-2.compute.amazonaws.com | [Amadey](https://vuldb.com/?actor.amadey) | Medium
-29 | [23.94.145.109](https://vuldb.com/?ip.23.94.145.109) | 23-94-145-109-host.colocrossing.com | [Amadey](https://vuldb.com/?actor.amadey) | High
-30 | [23.94.252.8](https://vuldb.com/?ip.23.94.252.8) | 23-94-252-8-host.colocrossing.com | [Amadey](https://vuldb.com/?actor.amadey) | High
-31 | [23.106.215.95](https://vuldb.com/?ip.23.106.215.95) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-32 | [23.236.181.108](https://vuldb.com/?ip.23.236.181.108) | 108.181.236.23.in-addr.arpa | [Kimsuky](https://vuldb.com/?actor.kimsuky) | High
-33 | [23.254.229.88](https://vuldb.com/?ip.23.254.229.88) | client-23-254-229-88.hostwindsdns.com | [Amadey](https://vuldb.com/?actor.amadey) | High
-34 | [31.31.197.4](https://vuldb.com/?ip.31.31.197.4) | server267.hosting.reg.ru | [Amadey](https://vuldb.com/?actor.amadey) | High
-35 | [31.41.244.9](https://vuldb.com/?ip.31.41.244.9) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-36 | [31.41.244.10](https://vuldb.com/?ip.31.41.244.10) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-37 | [31.41.244.11](https://vuldb.com/?ip.31.41.244.11) | - | [Autoit](https://vuldb.com/?actor.autoit) | High
-38 | [31.41.244.12](https://vuldb.com/?ip.31.41.244.12) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-39 | [31.41.244.15](https://vuldb.com/?ip.31.41.244.15) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-40 | [31.41.244.17](https://vuldb.com/?ip.31.41.244.17) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-41 | [31.41.244.60](https://vuldb.com/?ip.31.41.244.60) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-42 | [31.41.244.146](https://vuldb.com/?ip.31.41.244.146) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-43 | [31.41.244.158](https://vuldb.com/?ip.31.41.244.158) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-44 | [31.41.244.167](https://vuldb.com/?ip.31.41.244.167) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-45 | [31.41.244.200](https://vuldb.com/?ip.31.41.244.200) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-46 | [31.41.244.237](https://vuldb.com/?ip.31.41.244.237) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-47 | [31.43.185.30](https://vuldb.com/?ip.31.43.185.30) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-48 | [37.220.87.85](https://vuldb.com/?ip.37.220.87.85) | ipn-37-220-87-85.artem-catv.ru | [Amadey](https://vuldb.com/?actor.amadey) | High
-49 | [38.55.194.34](https://vuldb.com/?ip.38.55.194.34) | - | [Emmenhtal](https://vuldb.com/?actor.emmenhtal) | High
-50 | [39.107.156.136](https://vuldb.com/?ip.39.107.156.136) | - | [Emmenhtal](https://vuldb.com/?actor.emmenhtal) | High
-51 | [45.9.74.5](https://vuldb.com/?ip.45.9.74.5) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-52 | [45.9.74.70](https://vuldb.com/?ip.45.9.74.70) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-53 | [45.9.74.80](https://vuldb.com/?ip.45.9.74.80) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-54 | [45.9.74.141](https://vuldb.com/?ip.45.9.74.141) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-55 | [45.9.74.164](https://vuldb.com/?ip.45.9.74.164) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-56 | [45.9.74.166](https://vuldb.com/?ip.45.9.74.166) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-57 | [45.9.74.182](https://vuldb.com/?ip.45.9.74.182) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-58 | [45.9.149.112](https://vuldb.com/?ip.45.9.149.112) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-59 | [45.15.156.216](https://vuldb.com/?ip.45.15.156.216) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-60 | [45.32.200.113](https://vuldb.com/?ip.45.32.200.113) | 45.32.200.113.vultrusercontent.com | [Amadey](https://vuldb.com/?actor.amadey) | Medium
-61 | [45.66.230.123](https://vuldb.com/?ip.45.66.230.123) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-62 | [45.76.93.204](https://vuldb.com/?ip.45.76.93.204) | 45.76.93.204.vultrusercontent.com | [Kimsuky](https://vuldb.com/?actor.kimsuky) | Medium
-63 | [45.80.158.31](https://vuldb.com/?ip.45.80.158.31) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-64 | [45.93.20.135](https://vuldb.com/?ip.45.93.20.135) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-65 | [45.93.20.224](https://vuldb.com/?ip.45.93.20.224) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-66 | [45.134.26.131](https://vuldb.com/?ip.45.134.26.131) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-67 | [45.140.19.240](https://vuldb.com/?ip.45.140.19.240) | sendboxmailer.com | [Amadey](https://vuldb.com/?actor.amadey) | High
-68 | [45.141.233.196](https://vuldb.com/?ip.45.141.233.196) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-69 | [45.152.112.146](https://vuldb.com/?ip.45.152.112.146) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-70 | [45.152.112.174](https://vuldb.com/?ip.45.152.112.174) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-71 | [45.155.7.60](https://vuldb.com/?ip.45.155.7.60) | 7-60.static.ipcserver.net | [Amadey](https://vuldb.com/?actor.amadey) | High
-72 | [45.155.205.172](https://vuldb.com/?ip.45.155.205.172) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-73 | [45.156.23.149](https://vuldb.com/?ip.45.156.23.149) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-74 | [45.156.23.186](https://vuldb.com/?ip.45.156.23.186) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-75 | [45.159.189.140](https://vuldb.com/?ip.45.159.189.140) | . | [Amadey](https://vuldb.com/?actor.amadey) | High
-76 | [45.202.35.101](https://vuldb.com/?ip.45.202.35.101) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-77 | [45.227.255.49](https://vuldb.com/?ip.45.227.255.49) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-78 | [46.8.229.59](https://vuldb.com/?ip.46.8.229.59) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-79 | [46.17.96.36](https://vuldb.com/?ip.46.17.96.36) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-80 | [46.173.214.136](https://vuldb.com/?ip.46.173.214.136) | free.example.com | [Amadey](https://vuldb.com/?actor.amadey) | High
-81 | [46.173.214.142](https://vuldb.com/?ip.46.173.214.142) | free.example.com | [Amadey](https://vuldb.com/?actor.amadey) | High
-82 | [46.173.214.183](https://vuldb.com/?ip.46.173.214.183) | tehnika-pov-it.example.com | [Amadey](https://vuldb.com/?actor.amadey) | High
-83 | [46.173.214.218](https://vuldb.com/?ip.46.173.214.218) | free.example.com | [Amadey](https://vuldb.com/?actor.amadey) | High
-84 | [47.116.178.227](https://vuldb.com/?ip.47.116.178.227) | - | [Emmenhtal](https://vuldb.com/?actor.emmenhtal) | High
-85 | [49.12.117.51](https://vuldb.com/?ip.49.12.117.51) | static.51.117.12.49.clients.your-server.de | [Amadey](https://vuldb.com/?actor.amadey) | High
-86 | [49.13.60.242](https://vuldb.com/?ip.49.13.60.242) | static.242.60.13.49.clients.your-server.de | [Amadey](https://vuldb.com/?actor.amadey) | High
-87 | [51.15.226.0](https://vuldb.com/?ip.51.15.226.0) | 0-226-15-51.instances.scw.cloud | [Amadey](https://vuldb.com/?actor.amadey) | High
-88 | [51.81.69.127](https://vuldb.com/?ip.51.81.69.127) | ip127.ip-51-81-69.us | [Amadey](https://vuldb.com/?actor.amadey) | High
-89 | [51.254.45.174](https://vuldb.com/?ip.51.254.45.174) | ns3022790.ip-51-254-45.eu | [Amadey](https://vuldb.com/?actor.amadey) | High
-90 | [57.128.52.136](https://vuldb.com/?ip.57.128.52.136) | gra108b.superfasthost01.cloud | [Amadey](https://vuldb.com/?actor.amadey) | High
-91 | [62.60.226.15](https://vuldb.com/?ip.62.60.226.15) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-92 | [62.60.226.159](https://vuldb.com/?ip.62.60.226.159) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-93 | [62.60.227.98](https://vuldb.com/?ip.62.60.227.98) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-94 | [62.182.156.152](https://vuldb.com/?ip.62.182.156.152) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-95 | [62.204.41.4](https://vuldb.com/?ip.62.204.41.4) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-96 | [62.204.41.5](https://vuldb.com/?ip.62.204.41.5) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-97 | [62.204.41.6](https://vuldb.com/?ip.62.204.41.6) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-98 | [62.204.41.13](https://vuldb.com/?ip.62.204.41.13) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-99 | [62.204.41.17](https://vuldb.com/?ip.62.204.41.17) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-100 | [62.204.41.25](https://vuldb.com/?ip.62.204.41.25) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-101 | [62.204.41.27](https://vuldb.com/?ip.62.204.41.27) | - | [Amadey](https://vuldb.com/?actor.amadey) | High
-102 | ... | ... | ... | ...
+1 | [2.56.56.210](https://vuldb.com/ip/2.56.56.210) | nunel.top | [Amadey](https://vuldb.com/actor/amadey) | High
+2 | [2.56.59.26](https://vuldb.com/ip/2.56.59.26) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+3 | [2.59.42.63](https://vuldb.com/ip/2.59.42.63) | vds-cw08597.timeweb.ru | [Amadey Bot](https://vuldb.com/actor/amadey_bot) | High
+4 | [5.42.64.4](https://vuldb.com/ip/5.42.64.4) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+5 | [5.42.64.33](https://vuldb.com/ip/5.42.64.33) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+6 | [5.42.64.44](https://vuldb.com/ip/5.42.64.44) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+7 | [5.42.64.45](https://vuldb.com/ip/5.42.64.45) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+8 | [5.42.65.1](https://vuldb.com/ip/5.42.65.1) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+9 | [5.42.65.28](https://vuldb.com/ip/5.42.65.28) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+10 | [5.42.65.44](https://vuldb.com/ip/5.42.65.44) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+11 | [5.42.65.80](https://vuldb.com/ip/5.42.65.80) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+12 | [5.42.65.114](https://vuldb.com/ip/5.42.65.114) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+13 | [5.42.65.125](https://vuldb.com/ip/5.42.65.125) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+14 | [5.42.66.0](https://vuldb.com/ip/5.42.66.0) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+15 | [5.42.66.9](https://vuldb.com/ip/5.42.66.9) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+16 | [5.42.66.32](https://vuldb.com/ip/5.42.66.32) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+17 | [5.42.67.14](https://vuldb.com/ip/5.42.67.14) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+18 | [5.42.92.67](https://vuldb.com/ip/5.42.92.67) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+19 | [5.42.96.7](https://vuldb.com/ip/5.42.96.7) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+20 | [5.42.96.141](https://vuldb.com/ip/5.42.96.141) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+21 | [5.75.139.35](https://vuldb.com/ip/5.75.139.35) | static.35.139.75.5.clients.your-server.de | [Amadey](https://vuldb.com/actor/amadey) | High
+22 | [5.181.86.244](https://vuldb.com/ip/5.181.86.244) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+23 | [5.182.4.47](https://vuldb.com/ip/5.182.4.47) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+24 | [5.188.118.7](https://vuldb.com/ip/5.188.118.7) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+25 | [5.252.153.134](https://vuldb.com/ip/5.252.153.134) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+26 | [8.140.62.166](https://vuldb.com/ip/8.140.62.166) | - | [Emmenhtal](https://vuldb.com/actor/emmenhtal) | High
+27 | [8.208.15.65](https://vuldb.com/ip/8.208.15.65) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+28 | [13.124.220.164](https://vuldb.com/ip/13.124.220.164) | ec2-13-124-220-164.ap-northeast-2.compute.amazonaws.com | [Amadey](https://vuldb.com/actor/amadey) | Medium
+29 | [23.94.145.109](https://vuldb.com/ip/23.94.145.109) | 23-94-145-109-host.colocrossing.com | [Amadey](https://vuldb.com/actor/amadey) | High
+30 | [23.94.252.8](https://vuldb.com/ip/23.94.252.8) | 23-94-252-8-host.colocrossing.com | [Amadey](https://vuldb.com/actor/amadey) | High
+31 | [23.106.215.95](https://vuldb.com/ip/23.106.215.95) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+32 | [23.236.181.108](https://vuldb.com/ip/23.236.181.108) | 108.181.236.23.in-addr.arpa | [Kimsuky](https://vuldb.com/actor/kimsuky) | High
+33 | [23.254.229.88](https://vuldb.com/ip/23.254.229.88) | client-23-254-229-88.hostwindsdns.com | [Amadey](https://vuldb.com/actor/amadey) | High
+34 | [31.31.197.4](https://vuldb.com/ip/31.31.197.4) | server267.hosting.reg.ru | [Amadey](https://vuldb.com/actor/amadey) | High
+35 | [31.41.244.9](https://vuldb.com/ip/31.41.244.9) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+36 | [31.41.244.10](https://vuldb.com/ip/31.41.244.10) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+37 | [31.41.244.11](https://vuldb.com/ip/31.41.244.11) | - | [Autoit](https://vuldb.com/actor/autoit) | High
+38 | [31.41.244.12](https://vuldb.com/ip/31.41.244.12) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+39 | [31.41.244.15](https://vuldb.com/ip/31.41.244.15) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+40 | [31.41.244.17](https://vuldb.com/ip/31.41.244.17) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+41 | [31.41.244.60](https://vuldb.com/ip/31.41.244.60) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+42 | [31.41.244.146](https://vuldb.com/ip/31.41.244.146) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+43 | [31.41.244.158](https://vuldb.com/ip/31.41.244.158) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+44 | [31.41.244.167](https://vuldb.com/ip/31.41.244.167) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+45 | [31.41.244.200](https://vuldb.com/ip/31.41.244.200) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+46 | [31.41.244.237](https://vuldb.com/ip/31.41.244.237) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+47 | [31.43.185.30](https://vuldb.com/ip/31.43.185.30) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+48 | [37.1.213.59](https://vuldb.com/ip/37.1.213.59) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+49 | [37.220.87.85](https://vuldb.com/ip/37.220.87.85) | ipn-37-220-87-85.artem-catv.ru | [Amadey](https://vuldb.com/actor/amadey) | High
+50 | [38.55.194.34](https://vuldb.com/ip/38.55.194.34) | - | [Emmenhtal](https://vuldb.com/actor/emmenhtal) | High
+51 | [39.107.156.136](https://vuldb.com/ip/39.107.156.136) | - | [Emmenhtal](https://vuldb.com/actor/emmenhtal) | High
+52 | [45.9.74.5](https://vuldb.com/ip/45.9.74.5) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+53 | [45.9.74.70](https://vuldb.com/ip/45.9.74.70) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+54 | [45.9.74.80](https://vuldb.com/ip/45.9.74.80) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+55 | [45.9.74.141](https://vuldb.com/ip/45.9.74.141) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+56 | [45.9.74.164](https://vuldb.com/ip/45.9.74.164) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+57 | [45.9.74.166](https://vuldb.com/ip/45.9.74.166) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+58 | [45.9.74.182](https://vuldb.com/ip/45.9.74.182) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+59 | [45.9.149.112](https://vuldb.com/ip/45.9.149.112) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+60 | [45.15.156.216](https://vuldb.com/ip/45.15.156.216) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+61 | [45.32.200.113](https://vuldb.com/ip/45.32.200.113) | 45.32.200.113.vultrusercontent.com | [Amadey](https://vuldb.com/actor/amadey) | Medium
+62 | [45.66.230.123](https://vuldb.com/ip/45.66.230.123) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+63 | [45.76.93.204](https://vuldb.com/ip/45.76.93.204) | 45.76.93.204.vultrusercontent.com | [Kimsuky](https://vuldb.com/actor/kimsuky) | Medium
+64 | [45.80.158.31](https://vuldb.com/ip/45.80.158.31) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+65 | [45.93.20.135](https://vuldb.com/ip/45.93.20.135) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+66 | [45.93.20.224](https://vuldb.com/ip/45.93.20.224) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+67 | [45.134.26.131](https://vuldb.com/ip/45.134.26.131) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+68 | [45.140.19.240](https://vuldb.com/ip/45.140.19.240) | sendboxmailer.com | [Amadey](https://vuldb.com/actor/amadey) | High
+69 | [45.141.233.196](https://vuldb.com/ip/45.141.233.196) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+70 | [45.152.112.146](https://vuldb.com/ip/45.152.112.146) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+71 | [45.152.112.174](https://vuldb.com/ip/45.152.112.174) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+72 | [45.155.7.60](https://vuldb.com/ip/45.155.7.60) | 7-60.static.ipcserver.net | [Amadey](https://vuldb.com/actor/amadey) | High
+73 | [45.155.205.172](https://vuldb.com/ip/45.155.205.172) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+74 | [45.156.23.149](https://vuldb.com/ip/45.156.23.149) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+75 | [45.156.23.186](https://vuldb.com/ip/45.156.23.186) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+76 | [45.159.189.140](https://vuldb.com/ip/45.159.189.140) | . | [Amadey](https://vuldb.com/actor/amadey) | High
+77 | [45.202.35.101](https://vuldb.com/ip/45.202.35.101) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+78 | [45.227.255.49](https://vuldb.com/ip/45.227.255.49) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+79 | [46.8.229.59](https://vuldb.com/ip/46.8.229.59) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+80 | [46.17.96.36](https://vuldb.com/ip/46.17.96.36) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+81 | [46.173.214.136](https://vuldb.com/ip/46.173.214.136) | free.example.com | [Amadey](https://vuldb.com/actor/amadey) | High
+82 | [46.173.214.142](https://vuldb.com/ip/46.173.214.142) | free.example.com | [Amadey](https://vuldb.com/actor/amadey) | High
+83 | [46.173.214.183](https://vuldb.com/ip/46.173.214.183) | tehnika-pov-it.example.com | [Amadey](https://vuldb.com/actor/amadey) | High
+84 | [46.173.214.218](https://vuldb.com/ip/46.173.214.218) | free.example.com | [Amadey](https://vuldb.com/actor/amadey) | High
+85 | [47.116.178.227](https://vuldb.com/ip/47.116.178.227) | - | [Emmenhtal](https://vuldb.com/actor/emmenhtal) | High
+86 | [47.236.116.9](https://vuldb.com/ip/47.236.116.9) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+87 | [49.12.117.51](https://vuldb.com/ip/49.12.117.51) | static.51.117.12.49.clients.your-server.de | [Amadey](https://vuldb.com/actor/amadey) | High
+88 | [49.13.60.242](https://vuldb.com/ip/49.13.60.242) | static.242.60.13.49.clients.your-server.de | [Amadey](https://vuldb.com/actor/amadey) | High
+89 | [51.15.226.0](https://vuldb.com/ip/51.15.226.0) | 0-226-15-51.instances.scw.cloud | [Amadey](https://vuldb.com/actor/amadey) | High
+90 | [51.81.69.127](https://vuldb.com/ip/51.81.69.127) | ip127.ip-51-81-69.us | [Amadey](https://vuldb.com/actor/amadey) | High
+91 | [51.254.45.174](https://vuldb.com/ip/51.254.45.174) | ns3022790.ip-51-254-45.eu | [Amadey](https://vuldb.com/actor/amadey) | High
+92 | [57.128.52.136](https://vuldb.com/ip/57.128.52.136) | gra108b.superfasthost01.cloud | [Amadey](https://vuldb.com/actor/amadey) | High
+93 | [62.60.226.15](https://vuldb.com/ip/62.60.226.15) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+94 | [62.60.226.140](https://vuldb.com/ip/62.60.226.140) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+95 | [62.60.226.159](https://vuldb.com/ip/62.60.226.159) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+96 | [62.60.227.98](https://vuldb.com/ip/62.60.227.98) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+97 | [62.182.156.152](https://vuldb.com/ip/62.182.156.152) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+98 | [62.204.41.4](https://vuldb.com/ip/62.204.41.4) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+99 | [62.204.41.5](https://vuldb.com/ip/62.204.41.5) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+100 | [62.204.41.6](https://vuldb.com/ip/62.204.41.6) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+101 | [62.204.41.13](https://vuldb.com/ip/62.204.41.13) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+102 | [62.204.41.17](https://vuldb.com/ip/62.204.41.17) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+103 | [62.204.41.25](https://vuldb.com/ip/62.204.41.25) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+104 | [62.204.41.27](https://vuldb.com/ip/62.204.41.27) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+105 | [62.204.41.32](https://vuldb.com/ip/62.204.41.32) | - | [Amadey](https://vuldb.com/actor/amadey) | High
+106 | ... | ... | ... | ...
 
-There are 403 more IOC items available. Please use our online service to access the data.
+There are 420 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -145,14 +146,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22, CWE-25, CWE-425 | Path Traversal | High
-2 | T1040 | CWE-294 | Authentication Bypass by Capture-replay | High
-3 | T1059 | CWE-88, CWE-94 | Argument Injection | High
-4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-5 | T1068 | CWE-264, CWE-269, CWE-274, CWE-284 | Execution with Unnecessary Privileges | High
-6 | ... | ... | ... | ...
+1 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+2 | T1204.001 | CWE-601 | Open Redirect | High
+3 | T1222 | CWE-280 | Permission Issues | High
+4 | ... | ... | ... | ...
 
-There are 20 more TTP items available. Please use our online service to access the data.
+There are 1 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -160,89 +159,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/?page=manage_reservation` | High
-2 | File | `/accomodation.php` | High
-3 | File | `/add_user.php` | High
-4 | File | `/admin/aboutPost.php` | High
-5 | File | `/admin/aboutus.php` | High
-6 | File | `/admin/add-category.php` | High
-7 | File | `/admin/adddoctorclinic.php` | High
-8 | File | `/admin/add_expenses.php` | High
-9 | File | `/admin/add_room.php` | High
-10 | File | `/admin/admin/save` | High
-11 | File | `/admin/admin_feature.php` | High
-12 | File | `/admin/admin_running.php` | High
-13 | File | `/admin/announcement/index.php?view=add` | High
-14 | File | `/admin/archives_add.php` | High
-15 | File | `/admin/asign-single-student-subjects.php` | High
-16 | File | `/Admin/assets/backend/seller/add_seller.php` | High
-17 | File | `/admin/display-teacher.php` | High
-18 | File | `/admin/editsite.php` | High
-19 | File | `/admin/forget-password.php` | High
-20 | File | `/admin/index.php` | High
-21 | File | `/admin/login_query.php` | High
-22 | File | `/admin/manage-notices.php` | High
-23 | File | `/admin/manage-users.php` | High
-24 | File | `/admin/pass-bwdates-report.php` | High
-25 | File | `/admin/receipt.php` | High
-26 | File | `/admin/save_user.php` | High
-27 | File | `/admin/settings/index.php?page=accounts` | High
-28 | File | `/admin/teacher-attendance.php` | High
-29 | File | `/admin/teacher-salary.php` | High
-30 | File | `/admin/update-rooms.php` | High
-31 | File | `/admin/updateabout.php` | High
-32 | File | `/admin/user.php` | High
-33 | File | `/admin/user/manage_user.php` | High
-34 | File | `/admin/v1/blog/edit` | High
-35 | File | `/admindetail.php?action=edit` | High
-36 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
-37 | File | `/Administrator/PHP/AdminEditUser.php` | High
-38 | File | `/Administrator/PHP/AdminReply.php` | High
-39 | File | `/adminPage/conf/check` | High
-40 | File | `/admin_search_student.php` | High
-41 | File | `/advisers.php` | High
-42 | File | `/adv_mac_filter.php` | High
-43 | File | `/ajax.php?action=delete_payment` | High
-44 | File | `/ajax.php?action=login` | High
-45 | File | `/api/extclients/` | High
-46 | File | `/api/Security/` | High
-47 | File | `/api/store_integral/order/detail/:uni` | High
-48 | File | `/api/users/updateAvatar` | High
-49 | File | `/api/v1/devices/register` | High
-50 | File | `/api/v1/serve/awel/flow/import` | High
-51 | File | `/app/uploading/upload-mp3.php` | High
-52 | File | `/att_single_view.php` | High
-53 | File | `/auth/userkey/logout.php` | High
-54 | File | `/auth_files/photo/` | High
-55 | File | `/bidlog.php` | Medium
-56 | File | `/binutils/debug.c` | High
-57 | File | `/Blood/A+.php` | High
-58 | File | `/boaform/formSamba` | High
-59 | File | `/boaform/formSysCmd` | High
-60 | File | `/boafrm/formDdns` | High
-61 | File | `/boafrm/formFilter` | High
-62 | File | `/boafrm/formIpQoS` | High
-63 | File | `/boafrm/formLtefotaUpgradeQuectel` | High
-64 | File | `/boafrm/formNtp` | High
-65 | File | `/boafrm/formPortFw` | High
-66 | File | `/boafrm/formReflashClientTbl` | High
-67 | File | `/boafrm/formSysCmd` | High
-68 | File | `/boafrm/formSysLog` | High
-69 | File | `/book-appointment.php` | High
-70 | File | `/booking/show_bookings/` | High
-71 | File | `/C6/Jhsoft.Web.officesupply/OfficeSupplyTypeRight.aspx` | High
-72 | File | `/cgi-bin/adm.cgi` | High
-73 | File | `/cgi-bin/api.values.post` | High
-74 | File | `/cgi-bin/cstecgi.cgi` | High
-75 | File | `/cgi-bin/DownloadFlash` | High
-76 | File | `/cgi-bin/DownloadLog` | High
-77 | File | `/cgi-bin/hd_config.cgi` | High
-78 | File | `/cgi-bin/luci/admin/openvpn_apply` | High
-79 | File | `/cgi-bin/mbox-config?method=SET&section=ntp_timezone` | High
-80 | File | `/cgi-bin/mbox-config?method=SET&section=ping_config` | High
-81 | ... | ... | ...
+1 | File | `/admin/?page=system_info/contact_info` | High
+2 | File | `/updatedetailsfromstudent.php?eno=146891650` | High
+3 | Argument | `fname` | Low
+4 | ... | ... | ...
 
-There are 714 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 3 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -423,6 +345,7 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://tria.ge/251119-ejtshafm8w
 * https://tria.ge/251120-rs3szswkdt
 * https://tria.ge/260128-mrrbcact3f
+* https://tria.ge/260329-gt8erafy4v
 * https://twitter.com/banthisguy9349/status/1769999255228367090
 * https://urlhaus.abuse.ch/host/130.12.180.43/
 * https://urlhaus.abuse.ch/url/2739361/
@@ -458,6 +381,8 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://urlhaus.abuse.ch/url/3764950/
 * https://urlhaus.abuse.ch/url/3776462/
 * https://urlhaus.abuse.ch/url/3790605/
+* https://urlhaus.abuse.ch/url/3832039/
+* https://urlhaus.abuse.ch/url/3952403/
 * https://urlquery.net/report/0f4cae12-41b0-4cac-98f0-9e95a3bded1a
 * https://urlquery.net/report/07a9f8ce-0426-4145-85db-2af2d112be9f
 * https://urlquery.net/report/092c3517-2e9c-43dc-933a-0585d8f8d15b
@@ -469,6 +394,7 @@ The following list contains _external sources_ which discuss the campaign and th
 * https://urlscan.io/result/019b211f-e78c-72ca-9d97-d3bad77c7c1e
 * https://urlscan.io/result/019b211f-e397-70ec-82ce-92df843d8c5c
 * https://urlscan.io/result/019c2e02-d39e-703e-afe2-eb8f3a703fa6
+* https://urlscan.io/result/019d25d5-c53f-75e3-8399-98c240f259d7
 * https://urlscan.io/result/01959e09-45f2-733e-93f6-afa88be368c9
 * https://urlscan.io/result/01960c9a-c030-740e-8ba0-5899217fc2eb
 * https://urlscan.io/result/01963318-ff4a-74d0-b14e-589ef095153a
@@ -497,9 +423,9 @@ The following list contains _external sources_ which discuss the campaign and th
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

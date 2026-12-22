@@ -42,11 +42,11 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-21, CWE-22, CWE-23 | Path Traversal | High
-2 | T1059 | CWE-94 | Argument Injection | High
-3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+3 | T1059 | CWE-94 | Argument Injection | High
 4 | ... | ... | ... | ...
 
-There are 11 more TTP items available. Please use our online service to access the data.
+There are 12 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -58,18 +58,19 @@ ID | Type | Indicator | Confidence
 2 | File | `/admin/delete_s3.php` | High
 3 | File | `/admin/index.php` | High
 4 | File | `/amssplus/modules/book/main/bookdetail_school_person.php` | High
-5 | File | `/api/blade-log/api/list` | High
-6 | File | `/api /v3/auth` | High
-7 | File | `/boafrm/formRoute` | High
-8 | File | `/category.php` | High
-9 | File | `/classes/SystemSettings.php?f=update_settings` | High
-10 | File | `/data/remove` | Medium
-11 | File | `/dede/file_manage_control.php` | High
-12 | File | `/files/list-file` | High
-13 | File | `/forum/away.php` | High
-14 | ... | ... | ...
+5 | File | `/api/backend/ext/import-data/import-channel` | High
+6 | File | `/api/blade-log/api/list` | High
+7 | File | `/api /v3/auth` | High
+8 | File | `/boafrm/formRoute` | High
+9 | File | `/category.php` | High
+10 | File | `/classes/SystemSettings.php?f=update_settings` | High
+11 | File | `/data/remove` | Medium
+12 | File | `/dede/file_manage_control.php` | High
+13 | File | `/files/list-file` | High
+14 | File | `/forum/away.php` | High
+15 | ... | ... | ...
 
-There are 115 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 116 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

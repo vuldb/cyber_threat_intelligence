@@ -10,7 +10,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [MY](https://vuldb.com/country/my)
 * [LA](https://vuldb.com/country/la)
-* [US](https://vuldb.com/country/us)
+* [NL](https://vuldb.com/country/nl)
 * ...
 
 There are 5 more country items available. Please use our online service to access the data.
@@ -85,11 +85,11 @@ ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
 1 | T1006 | CWE-22, CWE-40 | Path Traversal | High
 2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
+3 | T1059 | CWE-94 | Argument Injection | High
 4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 5 | ... | ... | ... | ...
 
-There are 14 more TTP items available. Please use our online service to access the data.
+There are 15 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -160,36 +160,33 @@ ID | Type | Indicator | Confidence
 61 | File | `/admin/index.php/advtext/add` | High
 62 | File | `/admin/index.php/datafile/delfile` | High
 63 | File | `/admin/index.php/datafile/download` | High
-64 | File | `/admin/index2.html` | High
-65 | File | `/admin/invoiceprint.php` | High
-66 | File | `/admin/login.php` | High
-67 | File | `/admin/login_query.php` | High
-68 | File | `/admin/newsletterdel.php` | High
-69 | File | `/admin/products/index.php?view=add` | High
-70 | File | `/admin/products/index.php?view=edit` | High
-71 | File | `/admin/quesadd.php` | High
-72 | File | `/admin/receipt.php` | High
-73 | File | `/admin/reservation.php` | High
-74 | File | `/admin/reset-password.php` | High
-75 | File | `/admin/roombook.php` | High
-76 | File | `/admin/roomdel.php` | High
-77 | File | `/admin/save_student.php` | High
-78 | File | `/admin/save_user.php` | High
-79 | File | `/admin/search-invoices.php` | High
-80 | File | `/admin/search.php` | High
-81 | File | `/admin/search1.php` | High
-82 | File | `/admin/siteconfig.php` | High
-83 | File | `/admin/spec_add.php` | High
-84 | File | `/admin/stateadd.php` | High
-85 | File | `/admin/templets_one_edit.php` | High
-86 | File | `/admin/update-progress.php` | High
-87 | File | `/admin/update_student.php` | High
-88 | File | `/admin/update_user.php` | High
-89 | File | `/admin/user-bookings.php` | High
-90 | File | `/admin/user/index.php?view=edit` | High
-91 | ... | ... | ...
+64 | File | `/admin/invoiceprint.php` | High
+65 | File | `/admin/login.php` | High
+66 | File | `/admin/login_query.php` | High
+67 | File | `/admin/newsletterdel.php` | High
+68 | File | `/admin/products/index.php?view=add` | High
+69 | File | `/admin/products/index.php?view=edit` | High
+70 | File | `/admin/quesadd.php` | High
+71 | File | `/admin/receipt.php` | High
+72 | File | `/admin/reservation.php` | High
+73 | File | `/admin/reset-password.php` | High
+74 | File | `/admin/roombook.php` | High
+75 | File | `/admin/roomdel.php` | High
+76 | File | `/admin/save_student.php` | High
+77 | File | `/admin/save_user.php` | High
+78 | File | `/admin/search-invoices.php` | High
+79 | File | `/admin/search.php` | High
+80 | File | `/admin/search1.php` | High
+81 | File | `/admin/siteconfig.php` | High
+82 | File | `/admin/spec_add.php` | High
+83 | File | `/admin/stateadd.php` | High
+84 | File | `/admin/templets_one_edit.php` | High
+85 | File | `/admin/update-progress.php` | High
+86 | File | `/admin/update_student.php` | High
+87 | File | `/admin/update_user.php` | High
+88 | ... | ... | ...
 
-There are 806 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 775 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

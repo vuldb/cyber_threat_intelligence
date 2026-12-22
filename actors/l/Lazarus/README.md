@@ -15,15 +15,10 @@ The following _campaigns_ are known and can be associated with Lazarus:
 * Hidden Cobra
 * Hoplight
 * Hotcroissant
+* Keymarble
 * ...
 
 There are 15 more campaign items available. Please use our online service to access the data.
-
-## Countries
-
-These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Lazarus:
-
-* [CN](https://vuldb.com/country/cn)
 
 ## IOC - Indicator of Compromise
 
@@ -305,9 +300,10 @@ ID | IP address | Hostname | Campaign | Confidence
 272 | [52.148.148.114](https://vuldb.com/ip/52.148.148.114) | - | - | High
 273 | [52.202.193.124](https://vuldb.com/ip/52.202.193.124) | ec2-52-202-193-124.compute-1.amazonaws.com | MagicRAT | Medium
 274 | [52.231.162.138](https://vuldb.com/ip/52.231.162.138) | - | - | High
-275 | ... | ... | ... | ...
+275 | [54.38.11.132](https://vuldb.com/ip/54.38.11.132) | ip132.ip-54-38-11.eu | - | High
+276 | ... | ... | ... | ...
 
-There are 1094 more IOC items available. Please use our online service to access the data.
+There are 1098 more IOC items available. Please use our online service to access the data.
 
 ## References
 
@@ -340,12 +336,16 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://labs.f-secure.com/assets/BlogFiles/f-secureLABS-tlp-white-lazarus-threat-intel-report2.pdf
 * https://media.kasperskycontenthub.com/wp-content/uploads/sites/43/2018/03/07180244/Lazarus_Under_The_Hood_PDF_final.pdf
 * https://research.checkpoint.com/2019/north-korea-turns-against-russian-targets/
+* https://research.checkpoint.com/2026/shattering-the-dream-when-a-job-offer-becomes-a-zero-day-attack/
 * https://rewterz.com/threat-advisory/lazarus-tricks-users-with-device-warnings-to-install-rat-active-iocs
 * https://securelist.com/dtrack-targeting-europe-latin-america/107798/
 * https://socket.dev/blog/lazarus-strikes-npm-again-with-a-new-wave-of-malicious-packages
 * https://symantec-enterprise-blogs.security.com/blogs/threat-intelligence/lazarus-dream-job-chemical
 * https://thecybersecurity.news/general-cyber-security-news/etherrat-distribution-spoofing-administrative-tools-via-github-facades-36597/
 * https://threatbook.io/blog/id/1093
+* https://urlhaus.abuse.ch/url/3887013/
+* https://urlhaus.abuse.ch/url/3887017/
+* https://urlhaus.abuse.ch/url/3887019/
 * https://us-cert.cisa.gov/ncas/alerts/aa21-048a
 * https://us-cert.cisa.gov/ncas/alerts/TA17-164A
 * https://us-cert.cisa.gov/ncas/alerts/TA17-318A

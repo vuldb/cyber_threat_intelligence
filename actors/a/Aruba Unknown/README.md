@@ -8,12 +8,12 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Aruba Unknown:
 
-* [US](https://vuldb.com/country/us)
 * [CN](https://vuldb.com/country/cn)
-* [ES](https://vuldb.com/country/es)
+* [AU](https://vuldb.com/country/au)
+* [SA](https://vuldb.com/country/sa)
 * ...
 
-There are 22 more country items available. Please use our online service to access the data.
+There are 12 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -49,14 +49,14 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-21, CWE-22, CWE-23, CWE-24, CWE-35 | Path Traversal | High
-2 | T1040 | CWE-294, CWE-319 | Authentication Bypass by Capture-replay | High
+1 | T1006 | CWE-22 | Path Traversal | High
+2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
 3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-4 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
-5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+4 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
+5 | T1059.007 | CWE-79, CWE-80, CWE-87 | Basic Cross Site Scripting | High
 6 | ... | ... | ... | ...
 
-There are 21 more TTP items available. Please use our online service to access the data.
+There are 18 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -64,62 +64,86 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `%PROGRAMFILES%\1E\Client\Tachyon.Performance.Metrics.exe` | High
-2 | File | `%PROGRAMFILES(X86)%\TSplus\UserDesktop\themes.` | High
-3 | File | `/&quot` | Low
-4 | File | `//etc/RT2870STA.dat` | High
-5 | File | `/add_deductions.php` | High
+1 | File | `/actuator` | Medium
+2 | File | `/add_new_invoice.php` | High
+3 | File | `/admin#article/edit?id=2` | High
+4 | File | `/admin#links` | Medium
+5 | File | `/admin-cp/imports` | High
 6 | File | `/admin.php?p=/Area/index#tab=t2` | High
-7 | File | `/admin/add_cars.php` | High
-8 | File | `/admin/ajax.php?action=confirm_order` | High
-9 | File | `/admin/ajax.php?action=save_order` | High
+7 | File | `/admin/?page=sales/view_sale` | High
+8 | File | `/admin/?page=user` | High
+9 | File | `/admin/add_ikev2.php` | High
 10 | File | `/admin/ajax_products_list.php` | High
-11 | File | `/admin/approve.php` | High
-12 | File | `/Admin/changepassword.php` | High
-13 | File | `/admin/delete_student.php` | High
-14 | File | `/admin/manage_academic.php` | High
-15 | File | `/admin/new-autoortaxi-entry-form.php` | High
-16 | File | `/admin/registration.php` | High
-17 | File | `/admin/upload.php` | High
-18 | File | `/admin/uploads/` | High
-19 | File | `/admin/user/user-move-run.php` | High
-20 | File | `/ajax_city.php` | High
-21 | File | `/api/admin/update_account/` | High
-22 | File | `/api/baskets/{name}` | High
-23 | File | `/api/blade-user/submit` | High
-24 | File | `/api/v1` | Low
-25 | File | `/api /v3/auth` | High
-26 | File | `/application/admin/logic/FilemanagerLogic.php` | High
-27 | File | `/application/index/controller/Databasesource.php` | High
-28 | File | `/backup.pl` | Medium
-29 | File | `/bidlog.php` | Medium
-30 | File | `/blog` | Low
-31 | File | `/booknow.php?roomname=Duplex` | High
-32 | File | `/C6/JHSoft.Web.AcceptAip/AcceptShow.aspx/` | High
-33 | File | `/cas/logout` | Medium
-34 | File | `/cfgFile/fileContent` | High
-35 | File | `/cgi-bin/account_mgr.cgi?cmd=cgi_user_add` | High
-36 | File | `/cgi-bin/cstecgi.cgi` | High
-37 | File | `/cgi-bin/download_config.cgi` | High
-38 | File | `/cgi-bin/wlogin.cgi` | High
-39 | File | `/conf/app.conf` | High
-40 | File | `/config/config.json` | High
-41 | File | `/contact.php` | Medium
-42 | File | `/controllers/Blocks.php` | High
-43 | File | `/CPE` | Low
-44 | File | `/details.php` | Medium
-45 | File | `/download` | Medium
-46 | File | `/downloadas/` | Medium
-47 | File | `/Employer/EditProfile.php` | High
-48 | File | `/etc/passwd` | Medium
-49 | File | `/fossasia/open-event-server/blob/development/app/api/helpers/mail.py` | High
-50 | File | `/function/audit/newstatistics/mon_stat_hist_new.php` | High
-51 | File | `/gena.cgi` | Medium
-52 | File | `/goform/apPortalPhoneAuth` | High
-53 | File | `/goform/ArpNerworkSet` | High
-54 | ... | ... | ...
+11 | File | `/admin/apply.php` | High
+12 | File | `/admin/archives/edit` | High
+13 | File | `/admin/controller/JobLogController.java` | High
+14 | File | `/admin/core/new_user` | High
+15 | File | `/admin/edituser.php` | High
+16 | File | `/admin/extended` | High
+17 | File | `/admin/friendlylink/list` | High
+18 | File | `/admin/index.php?language=en&nv=upload` | High
+19 | File | `/admin/index/index.html#/admin/mall.goods/index.html` | High
+20 | File | `/admin/manage-admins.php` | High
+21 | File | `/admin/modules/course/index.php` | High
+22 | File | `/admin/product.php` | High
+23 | File | `/admin/search-medicalcard.php` | High
+24 | File | `/admin/service` | High
+25 | File | `/admin/system/structure/getdirectorydata/web/baseinfo/companyManage` | High
+26 | File | `/admin/tag.php` | High
+27 | File | `/admin/theme-edit.php` | High
+28 | File | `/admin/unreadenq.php` | High
+29 | File | `/admin/update_user.php` | High
+30 | File | `/admin/usersettingdel.php` | High
+31 | File | `/adminapi/product/product_export` | High
+32 | File | `/api/fleet/health_check` | High
+33 | File | `/api/pipelines/upload` | High
+34 | File | `/api/semantic/database/testConnect` | High
+35 | File | `/api/stl/actions/search` | High
+36 | File | `/api/system/cluster_config/` | High
+37 | File | `/api/system/sendWebSocketMsg` | High
+38 | File | `/api/v1/challenges//solves` | High
+39 | File | `/app/admin/controller/Images.php` | High
+40 | File | `/app/login` | Medium
+41 | File | `/ap_ip.cgi` | Medium
+42 | File | `/backend/admin/his_admin_register_patient.php` | High
+43 | File | `/backend/app/api/v1/module_system/params/controller.py` | High
+44 | File | `/bin/httpd` | Medium
+45 | File | `/boa/formWSC` | Medium
+46 | File | `/boafrm/formWanConfigSetup` | High
+47 | File | `/boafrm/formWlSiteSurvey` | High
+48 | File | `/book-appointment.php` | High
+49 | File | `/business/qnaire/upload.jsp` | High
+50 | File | `/callrec/pci_dss_status.jsp` | High
+51 | File | `/carbon/mediation_secure_vault/properties/ajaxprocessor.jsp` | High
+52 | File | `/CDGServer3/ukey/usbkey;logindojojs` | High
+53 | File | `/cgi-bin/adm.cgi` | High
+54 | File | `/cgi-bin/cstecgi.cgi` | High
+55 | File | `/cms/category/list` | High
+56 | File | `/config-manager/save` | High
+57 | File | `/control/add_act.php` | High
+58 | File | `/controller.php` | High
+59 | File | `/controllers/updatesettings.php` | High
+60 | File | `/cusfindambulence2.php` | High
+61 | File | `/dashboard/settings` | High
+62 | File | `/dataSet/testTransform;swagger-ui` | High
+63 | File | `/debug/pprof` | Medium
+64 | File | `/detailed.php` | High
+65 | File | `/download-medical-cards.php` | High
+66 | File | `/expedit.php` | Medium
+67 | File | `/file-manager/upload.php` | High
+68 | File | `/firmware.php` | High
+69 | File | `/fort/ip_and_port/port_validate` | High
+70 | File | `/goform/execCommand` | High
+71 | File | `/goform/GstDhcpSetSer` | High
+72 | File | `/goform/SetServerConfig` | High
+73 | File | `/goform/set_blacklist` | High
+74 | File | `/goform/WriteFacMac` | High
+75 | File | `/halo_host/archives/` | High
+76 | File | `/htdocs/cardRegisterNew.php` | High
+77 | File | `/index.php` | Medium
+78 | ... | ... | ...
 
-There are 467 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 686 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

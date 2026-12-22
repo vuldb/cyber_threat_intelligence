@@ -33,9 +33,10 @@ ID | IP address | Hostname | Actor | Confidence
 1 | [2.152.208.135](https://vuldb.com/ip/2.152.208.135) | 2.152.208.135.dyn.user.ono.com | [DarkVNC](https://vuldb.com/actor/darkvnc) | High
 2 | [20.211.121.138](https://vuldb.com/ip/20.211.121.138) | - | [DarkVNC](https://vuldb.com/actor/darkvnc) | High
 3 | [23.27.49.106](https://vuldb.com/ip/23.27.49.106) | - | [DarkVNC](https://vuldb.com/actor/darkvnc) | High
-4 | ... | ... | ... | ...
+4 | [31.59.220.26](https://vuldb.com/ip/31.59.220.26) | - | [DarkVNC](https://vuldb.com/actor/darkvnc) | High
+5 | ... | ... | ... | ...
 
-There are 13 more IOC items available. Please use our online service to access the data.
+There are 15 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 

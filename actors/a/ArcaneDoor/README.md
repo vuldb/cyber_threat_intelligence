@@ -1,19 +1,19 @@
 # ArcaneDoor - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [ArcaneDoor](https://vuldb.com/?actor.arcanedoor). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [ArcaneDoor](https://vuldb.com/actor/arcanedoor). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.arcanedoor](https://vuldb.com/?actor.arcanedoor)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/arcanedoor](https://vuldb.com/actor/arcanedoor)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with ArcaneDoor:
 
-* [US](https://vuldb.com/?country.us)
-* [CN](https://vuldb.com/?country.cn)
-* [GB](https://vuldb.com/?country.gb)
+* [US](https://vuldb.com/country/us)
+* [CN](https://vuldb.com/country/cn)
+* [GB](https://vuldb.com/country/gb)
 * ...
 
-There are 24 more country items available. Please use our online service to access the data.
+There are 25 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -21,20 +21,20 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [4.157.42.62](https://vuldb.com/?ip.4.157.42.62) | - | - | High
-2 | [5.183.95.95](https://vuldb.com/?ip.5.183.95.95) | characteristic.miibeian.co.uk | - | High
-3 | [40.88.54.192](https://vuldb.com/?ip.40.88.54.192) | - | - | High
-4 | [45.63.119.131](https://vuldb.com/?ip.45.63.119.131) | 45.63.119.131.vultrusercontent.com | - | Medium
-5 | [45.76.118.87](https://vuldb.com/?ip.45.76.118.87) | 45.76.118.87.vultrusercontent.com | - | Medium
-6 | [45.77.52.253](https://vuldb.com/?ip.45.77.52.253) | 45.77.52.253.vultrusercontent.com | - | Medium
-7 | [45.77.54.14](https://vuldb.com/?ip.45.77.54.14) | 45.77.54.14.vultrusercontent.com | - | Medium
-8 | [45.86.163.224](https://vuldb.com/?ip.45.86.163.224) | - | - | High
-9 | [45.86.163.244](https://vuldb.com/?ip.45.86.163.244) | interactive-bat.crispdisk.com | - | High
-10 | [45.128.134.189](https://vuldb.com/?ip.45.128.134.189) | - | - | High
-11 | [45.154.138.39](https://vuldb.com/?ip.45.154.138.39) | - | - | High
-12 | [47.154.86.24](https://vuldb.com/?ip.47.154.86.24) | - | - | High
-13 | [51.15.145.37](https://vuldb.com/?ip.51.15.145.37) | 51-15-145-37.rev.poneytelecom.eu | - | High
-14 | [52.188.53.135](https://vuldb.com/?ip.52.188.53.135) | - | - | High
+1 | [4.157.42.62](https://vuldb.com/ip/4.157.42.62) | - | - | High
+2 | [5.183.95.95](https://vuldb.com/ip/5.183.95.95) | characteristic.miibeian.co.uk | - | High
+3 | [40.88.54.192](https://vuldb.com/ip/40.88.54.192) | - | - | High
+4 | [45.63.119.131](https://vuldb.com/ip/45.63.119.131) | 45.63.119.131.vultrusercontent.com | - | Medium
+5 | [45.76.118.87](https://vuldb.com/ip/45.76.118.87) | 45.76.118.87.vultrusercontent.com | - | Medium
+6 | [45.77.52.253](https://vuldb.com/ip/45.77.52.253) | 45.77.52.253.vultrusercontent.com | - | Medium
+7 | [45.77.54.14](https://vuldb.com/ip/45.77.54.14) | 45.77.54.14.vultrusercontent.com | - | Medium
+8 | [45.86.163.224](https://vuldb.com/ip/45.86.163.224) | - | - | High
+9 | [45.86.163.244](https://vuldb.com/ip/45.86.163.244) | interactive-bat.crispdisk.com | - | High
+10 | [45.128.134.189](https://vuldb.com/ip/45.128.134.189) | - | - | High
+11 | [45.154.138.39](https://vuldb.com/ip/45.154.138.39) | - | - | High
+12 | [47.154.86.24](https://vuldb.com/ip/47.154.86.24) | - | - | High
+13 | [51.15.145.37](https://vuldb.com/ip/51.15.145.37) | 51-15-145-37.rev.poneytelecom.eu | - | High
+14 | [52.188.53.135](https://vuldb.com/ip/52.188.53.135) | - | - | High
 15 | ... | ... | ... | ...
 
 There are 55 more IOC items available. Please use our online service to access the data.
@@ -96,27 +96,30 @@ ID | Type | Indicator | Confidence
 34 | File | `/admin/users.php` | High
 35 | File | `/ajax.php` | Medium
 36 | File | `/ajax.php?action=delete_tenant` | High
-37 | File | `/api/controllers/merchant/shop/PosterController.php` | High
-38 | File | `/api/swaggerui/static` | High
-39 | File | `/api/system/other` | High
-40 | File | `/api2/html/` | Medium
-41 | File | `/app/platform/controllers/ResetpwdController.php` | High
-42 | File | `/AttendanceMonitoring/report/index.php` | High
-43 | File | `/auth/auth.php?user=1` | High
-44 | File | `/authMonitCallcenter` | High
-45 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-46 | File | `/backend/admin/his_admin_register_patient.php` | High
-47 | File | `/backend/register.php` | High
-48 | File | `/bin/boa` | Medium
-49 | File | `/bitrix/admin/ldap_server_edit.php` | High
-50 | File | `/bloodrequest.php` | High
-51 | File | `/boafrm/formFilter` | High
-52 | File | `/booklist.php` | High
-53 | File | `/cgi-bin/cstecgi.cgi` | High
-54 | File | `/cgi-bin/hd_config.cgi` | High
-55 | ... | ... | ...
+37 | File | `/ajax.php?action=save_user` | High
+38 | File | `/api/controllers/merchant/shop/PosterController.php` | High
+39 | File | `/api/swaggerui/static` | High
+40 | File | `/api/system/other` | High
+41 | File | `/api2/html/` | Medium
+42 | File | `/app/platform/controllers/ResetpwdController.php` | High
+43 | File | `/AttendanceMonitoring/report/index.php` | High
+44 | File | `/auth/auth.php?user=1` | High
+45 | File | `/authMonitCallcenter` | High
+46 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+47 | File | `/backend/admin/his_admin_register_patient.php` | High
+48 | File | `/backend/register.php` | High
+49 | File | `/bin/boa` | Medium
+50 | File | `/bin/main` | Medium
+51 | File | `/bitrix/admin/ldap_server_edit.php` | High
+52 | File | `/bloodrequest.php` | High
+53 | File | `/boafrm/formFilter` | High
+54 | File | `/booklist.php` | High
+55 | File | `/cart.php` | Medium
+56 | File | `/cgi-bin` | Medium
+57 | File | `/cgi-bin/cstecgi.cgi` | High
+58 | ... | ... | ...
 
-There are 483 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 506 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -128,9 +131,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

@@ -10,13 +10,17 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [196.251.107.117](https://vuldb.com/ip/196.251.107.117) | - | - | High
+1 | [193.178.158.57](https://vuldb.com/ip/193.178.158.57) | - | - | High
+2 | [196.251.107.117](https://vuldb.com/ip/196.251.107.117) | - | - | High
+3 | [196.251.107.186](https://vuldb.com/ip/196.251.107.186) | - | - | High
 
 ## References
 
 The following list contains _external sources_ which discuss the actor and the associated activities:
 
+* https://app.any.run/tasks/69de2958-b593-4d93-802b-6b2601a2f93b
 * https://tria.ge/260422-d6re8agt6q
+* https://urlhaus.abuse.ch/url/3924928/
 
 ## Literature
 

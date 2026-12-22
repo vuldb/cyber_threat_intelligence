@@ -87,35 +87,35 @@ ID | Type | Indicator | Confidence
 20 | File | `/classes/Users.php?f=save` | High
 21 | File | `/common/download?filename=1.jsp&delete=false` | High
 22 | File | `/context/%2e/WEB-INF/web.xml` | High
-23 | File | `/crmeb/crmeb/services/UploadService.php` | High
-24 | File | `/debug/pprof` | Medium
-25 | File | `/etc/postfix/sender_login` | High
-26 | File | `/example/editor` | High
-27 | File | `/filemanager/php/connector.php` | High
-28 | File | `/filemanager/upload.php` | High
-29 | File | `/forgetpassword.php` | High
-30 | File | `/forum/away.php` | High
-31 | File | `/ghost/preview` | High
-32 | File | `/goForm/aspForm` | High
-33 | File | `/goform/aspForm` | High
-34 | File | `/home/www/cgi-bin/login.cgi` | High
-35 | File | `/index.php?app=main&inc=feature_inboxgroup&op=list` | High
-36 | File | `/index/ajax/lang` | High
-37 | File | `/Items/*/RemoteImages/Download` | High
-38 | File | `/items/view_item.php` | High
-39 | File | `/javascript.php` | High
-40 | File | `/jeecg-boot/sys/common/upload` | High
-41 | File | `/librarian/bookdetails.php` | High
-42 | File | `/login.php` | Medium
-43 | File | `/login.php?m=admin&c=Field&a=channel_edit` | High
-44 | File | `/mail/index.html` | High
-45 | File | `/medical/inventories.php` | High
-46 | File | `/modules/profile/index.php` | High
-47 | File | `/oews/classes/Master.php?f=save_product` | High
-48 | File | `/opac_css/pmb.php` | High
+23 | File | `/core/api/calls/Throughput.php` | High
+24 | File | `/crmeb/crmeb/services/UploadService.php` | High
+25 | File | `/debug/pprof` | Medium
+26 | File | `/etc/postfix/sender_login` | High
+27 | File | `/example/editor` | High
+28 | File | `/filemanager/php/connector.php` | High
+29 | File | `/filemanager/upload.php` | High
+30 | File | `/forgetpassword.php` | High
+31 | File | `/forum/away.php` | High
+32 | File | `/ghost/preview` | High
+33 | File | `/goForm/aspForm` | High
+34 | File | `/goform/aspForm` | High
+35 | File | `/home/www/cgi-bin/login.cgi` | High
+36 | File | `/index.php?app=main&inc=feature_inboxgroup&op=list` | High
+37 | File | `/index/ajax/lang` | High
+38 | File | `/Items/*/RemoteImages/Download` | High
+39 | File | `/items/view_item.php` | High
+40 | File | `/javascript.php` | High
+41 | File | `/jeecg-boot/sys/common/upload` | High
+42 | File | `/librarian/bookdetails.php` | High
+43 | File | `/login.php` | Medium
+44 | File | `/login.php?m=admin&c=Field&a=channel_edit` | High
+45 | File | `/mail/index.html` | High
+46 | File | `/medical/inventories.php` | High
+47 | File | `/modules/profile/index.php` | High
+48 | File | `/oews/classes/Master.php?f=save_product` | High
 49 | ... | ... | ...
 
-There are 421 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 423 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

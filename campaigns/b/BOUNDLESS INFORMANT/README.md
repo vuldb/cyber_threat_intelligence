@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [GR](https://vuldb.com/country/gr)
 * ...
 
-There are 29 more country items available. Please use our online service to access the data.
+There are 28 more country items available. Please use our online service to access the data.
 
 ## Actors
 
@@ -76,50 +76,50 @@ ID | Type | Indicator | Confidence
 14 | File | `/admin/photo.php` | High
 15 | File | `/adms/admin/?page=vehicles/view_transaction` | High
 16 | File | `/anony/mjpg.cgi` | High
-17 | File | `/api/wizard/setsyncpppoecfg` | High
-18 | File | `/application/plugins/controller/Upload.php` | High
-19 | File | `/apply.cgi` | Medium
-20 | File | `/auth` | Low
-21 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-22 | File | `/catcompany.php` | High
-23 | File | `/cms/category/list` | High
-24 | File | `/core/tools/customblock.php` | High
-25 | File | `/dashboard/updatelogo.php` | High
-26 | File | `/dashboard/view-chair-list.php` | High
-27 | File | `/Default/Bd` | Medium
-28 | File | `/ebics-server/ebics.aspx` | High
-29 | File | `/egroupware/index.php` | High
-30 | File | `/etc/hosts` | Medium
-31 | File | `/etc/shadow.sample` | High
-32 | File | `/filemanager/upload.php` | High
-33 | File | `/forms/doLogin` | High
-34 | File | `/forum/away.php` | High
-35 | File | `/general/address/private/address/query/delete.php` | High
-36 | File | `/GponForm/device_Form?script/` | High
-37 | File | `/GponForm/fsetup_Form` | High
-38 | File | `/GponForm/usb_restore_Form?script/` | High
-39 | File | `/hrm/employeeview.php` | High
-40 | File | `/html/device-id` | High
-41 | File | `/importexport.php` | High
-42 | File | `/includes/decorators/global-translations.jsp` | High
-43 | File | `/index.php` | Medium
-44 | File | `/index/ajax/lang` | High
-45 | File | `/loginsave.php` | High
-46 | File | `/param.file.tgz` | High
-47 | File | `/payment_save.php` | High
-48 | File | `/product_list.php` | High
-49 | File | `/public_html/users.php` | High
-50 | File | `/resolve` | Medium
-51 | File | `/secure/QueryComponent!Default.jspa` | High
-52 | File | `/see_more_details.php` | High
-53 | File | `/server-status` | High
-54 | File | `/setSystemAdmin` | High
-55 | File | `/spip.php` | Medium
-56 | File | `/src/main/java/com/jsh/erp/controller/SystemConfigController.java` | High
-57 | File | `/uncpath/` | Medium
+17 | File | `/api/login/auth` | High
+18 | File | `/api/wizard/setsyncpppoecfg` | High
+19 | File | `/application/plugins/controller/Upload.php` | High
+20 | File | `/apply.cgi` | Medium
+21 | File | `/auth` | Low
+22 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+23 | File | `/catcompany.php` | High
+24 | File | `/cms/category/list` | High
+25 | File | `/core/tools/customblock.php` | High
+26 | File | `/dashboard/updatelogo.php` | High
+27 | File | `/dashboard/view-chair-list.php` | High
+28 | File | `/Default/Bd` | Medium
+29 | File | `/ebics-server/ebics.aspx` | High
+30 | File | `/egroupware/index.php` | High
+31 | File | `/etc/hosts` | Medium
+32 | File | `/etc/shadow.sample` | High
+33 | File | `/filemanager/upload.php` | High
+34 | File | `/forms/doLogin` | High
+35 | File | `/forum/away.php` | High
+36 | File | `/general/address/private/address/query/delete.php` | High
+37 | File | `/GponForm/device_Form?script/` | High
+38 | File | `/GponForm/fsetup_Form` | High
+39 | File | `/GponForm/usb_restore_Form?script/` | High
+40 | File | `/hrm/employeeview.php` | High
+41 | File | `/html/device-id` | High
+42 | File | `/importexport.php` | High
+43 | File | `/includes/decorators/global-translations.jsp` | High
+44 | File | `/index.php` | Medium
+45 | File | `/index/ajax/lang` | High
+46 | File | `/loginsave.php` | High
+47 | File | `/param.file.tgz` | High
+48 | File | `/payment_save.php` | High
+49 | File | `/product_list.php` | High
+50 | File | `/public_html/users.php` | High
+51 | File | `/resolve` | Medium
+52 | File | `/secure/QueryComponent!Default.jspa` | High
+53 | File | `/see_more_details.php` | High
+54 | File | `/server-status` | High
+55 | File | `/setSystemAdmin` | High
+56 | File | `/spip.php` | Medium
+57 | File | `/src/main/java/com/jsh/erp/controller/SystemConfigController.java` | High
 58 | ... | ... | ...
 
-There are 506 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 504 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

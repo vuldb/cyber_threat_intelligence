@@ -23,6 +23,7 @@ ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
 1 | [2.57.122.82](https://vuldb.com/ip/2.57.122.82) | - | - | High
 2 | [77.232.41.206](https://vuldb.com/ip/77.232.41.206) | host-77-232-41-206.macloud.host | - | High
+3 | [95.85.238.53](https://vuldb.com/ip/95.85.238.53) | - | - | High
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -66,6 +67,7 @@ There are 106 more IOA items available (file, library, argument, input value, pa
 The following list contains _external sources_ which discuss the actor and the associated activities:
 
 * https://github.com/avast/ioc/tree/master/Bobik
+* https://threatfox.abuse.ch
 
 ## Literature
 

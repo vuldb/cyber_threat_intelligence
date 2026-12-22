@@ -52,22 +52,24 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/addproduct.php` | High
-2 | File | `/add_book.php` | High
-3 | File | `/Admin/Controller/CustomController.class.php` | High
-4 | File | `/admin/emp-profile-avatar.php` | High
-5 | File | `/admin/mod_room/index.php?view=edit` | High
-6 | File | `/admin/network/wifi_schedule` | High
-7 | File | `/admin/quote-details.php` | High
-8 | File | `/admin/team_save.php` | High
-9 | File | `/admin/user/user-move-run.php` | High
-10 | File | `/admin_class.php` | High
-11 | File | `/ajax.php?action=login` | High
-12 | File | `/animalsadd.php` | High
-13 | File | `/boafrm/formDosCfg` | High
-14 | ... | ... | ...
+1 | File | `/addcustcom.php` | High
+2 | File | `/addproduct.php` | High
+3 | File | `/add_book.php` | High
+4 | File | `/Admin/Controller/CustomController.class.php` | High
+5 | File | `/admin/emp-profile-avatar.php` | High
+6 | File | `/admin/mod_room/index.php?view=edit` | High
+7 | File | `/admin/network/wifi_schedule` | High
+8 | File | `/admin/quote-details.php` | High
+9 | File | `/admin/team_save.php` | High
+10 | File | `/admin/user/user-move-run.php` | High
+11 | File | `/admin_class.php` | High
+12 | File | `/ajax.php?action=login` | High
+13 | File | `/animalsadd.php` | High
+14 | File | `/boafrm/formDosCfg` | High
+15 | File | `/cgi-bin/cstecgi.cgi` | High
+16 | ... | ... | ...
 
-There are 113 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 127 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

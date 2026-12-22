@@ -8,6 +8,7 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 The following _campaigns_ are known and can be associated with North Korea Unknown:
 
+* Contagious Interview
 * H0lyGh0st
 
 ## Countries
@@ -15,11 +16,11 @@ The following _campaigns_ are known and can be associated with North Korea Unkno
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with North Korea Unknown:
 
 * [US](https://vuldb.com/country/us)
-* [JP](https://vuldb.com/country/jp)
 * [CO](https://vuldb.com/country/co)
+* [JP](https://vuldb.com/country/jp)
 * ...
 
-There are 25 more country items available. Please use our online service to access the data.
+There are 26 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -44,9 +45,10 @@ ID | IP address | Hostname | Campaign | Confidence
 15 | [70.32.3.15](https://vuldb.com/ip/70.32.3.15) | ip-70.32.3.15.hosted.by.gigenet.com | - | High
 16 | [70.39.70.194](https://vuldb.com/ip/70.39.70.194) | - | - | High
 17 | [77.247.126.189](https://vuldb.com/ip/77.247.126.189) | - | - | High
-18 | ... | ... | ... | ...
+18 | [80.71.157.55](https://vuldb.com/ip/80.71.157.55) | av2.german | - | High
+19 | ... | ... | ... | ...
 
-There are 69 more IOC items available. Please use our online service to access the data.
+There are 70 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -54,14 +56,14 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-21, CWE-22, CWE-23, CWE-24 | Path Traversal | High
-2 | T1040 | CWE-319 | Authentication Bypass by Capture-replay | High
-3 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-4 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
-5 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+1 | T1006 | CWE-22, CWE-24, CWE-25 | Path Traversal | High
+2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
+3 | T1059 | CWE-94, CWE-1321 | Argument Injection | High
+4 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+5 | T1068 | CWE-264, CWE-266, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
 6 | ... | ... | ... | ...
 
-There are 21 more TTP items available. Please use our online service to access the data.
+There are 20 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -74,53 +76,57 @@ ID | Type | Indicator | Confidence
 3 | File | `/admin.php` | Medium
 4 | File | `/admin/` | Low
 5 | File | `/admin/addemployee.php` | High
-6 | File | `/admin/barcode.php` | High
-7 | File | `/admin/bookList?page=1&limit=10` | High
-8 | File | `/Admin/changepassword.php` | High
-9 | File | `/admin/chatroom.php` | High
-10 | File | `/admin/create_product.php` | High
-11 | File | `/admin/deleteroom.php` | High
-12 | File | `/admin/edit_fuel.php` | High
-13 | File | `/admin/edit_member.php` | High
-14 | File | `/admin/login.php` | High
-15 | File | `/admin/modules/class/index.php` | High
-16 | File | `/admin/mod_reports/index.php` | High
-17 | File | `/admin/pages/list` | High
-18 | File | `/admin/profile.php` | High
-19 | File | `/admin/read.php?mudi=getSignal` | High
-20 | File | `/admin/update-user.php` | High
-21 | File | `/admin/user/user-move-run.php` | High
-22 | File | `/ajax.php?action=login` | High
-23 | File | `/ajax_city.php` | High
-24 | File | `/animalsadd.php` | High
-25 | File | `/api/Common/uploadFile` | High
-26 | File | `/api/GylOperator/UpdatePasswordBatch` | High
-27 | File | `/api/swaggerui/static` | High
-28 | File | `/Applications/Endurance.app/Contents/Library/LaunchServices/com.MagnetismStudios.endurance.helper` | High
-29 | File | `/artist-display.php` | High
-30 | File | `/att_add.php` | Medium
-31 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-32 | File | `/backend/admin/his_admin_register_patient.php` | High
-33 | File | `/bin/httpd` | Medium
-34 | File | `/Blood/A+.php` | High
-35 | File | `/Bloodgroop_process.php` | High
-36 | File | `/boafrm/formWirelessTbl` | High
-37 | File | `/cgi` | Low
-38 | File | `/cgi-bin/cstecgi.cgi` | High
-39 | File | `/cgi-bin/wireless.cgi` | High
-40 | File | `/classes/Master.php` | High
-41 | File | `/classes/profile.class.php` | High
-42 | File | `/com/tiandy/easy7/core/bo/CLSBODownLoad.java` | High
-43 | File | `/config/config.json` | High
-44 | File | `/control/add_act.php` | High
-45 | File | `/Customers/settings.php` | High
-46 | File | `/DataSrvs/UCCGSrv.asmx` | High
-47 | File | `/department.php` | High
-48 | File | `/download.php?file=author.png` | High
-49 | File | `/download/image` | High
-50 | ... | ... | ...
+6 | File | `/admin/admin-profile.php` | High
+7 | File | `/admin/ajax.php?action=login` | High
+8 | File | `/admin/article.php?action=upload_cover` | High
+9 | File | `/admin/barcode.php` | High
+10 | File | `/admin/bookList?page=1&limit=10` | High
+11 | File | `/Admin/changepassword.php` | High
+12 | File | `/admin/chatroom.php` | High
+13 | File | `/admin/create_product.php` | High
+14 | File | `/admin/deleteroom.php` | High
+15 | File | `/admin/edit_category.php` | High
+16 | File | `/admin/edit_fuel.php` | High
+17 | File | `/admin/edit_member.php` | High
+18 | File | `/admin/freelist_main.php` | High
+19 | File | `/admin/index.php` | High
+20 | File | `/admin/login.php` | High
+21 | File | `/admin/modules/class/index.php` | High
+22 | File | `/admin/pages/list` | High
+23 | File | `/admin/profile.php` | High
+24 | File | `/admin/read.php?mudi=getSignal` | High
+25 | File | `/admin/receipt.php` | High
+26 | File | `/admin/update-user.php` | High
+27 | File | `/admin/user/index.php?view=edit` | High
+28 | File | `/admin/user/user-move-run.php` | High
+29 | File | `/AFLplusplus/tsMuxer_prev/tsMuxer/hevc.cpp` | High
+30 | File | `/ajax.php` | Medium
+31 | File | `/ajax.php?action=delete_loan` | High
+32 | File | `/ajax.php?action=login` | High
+33 | File | `/ajax_city.php` | High
+34 | File | `/ample/app/action/edit_product.php` | High
+35 | File | `/animalsadd.php` | High
+36 | File | `/api/files/extract-text` | High
+37 | File | `/api/GylOperator/UpdatePasswordBatch` | High
+38 | File | `/Applications/Endurance.app/Contents/Library/LaunchServices/com.MagnetismStudios.endurance.helper` | High
+39 | File | `/artist-display.php` | High
+40 | File | `/att_add.php` | Medium
+41 | File | `/auth/keycloak/authorize` | High
+42 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+43 | File | `/backend/admin/his_admin_register_patient.php` | High
+44 | File | `/bin/httpd` | Medium
+45 | File | `/Blood/A+.php` | High
+46 | File | `/Bloodgroop_process.php` | High
+47 | File | `/boafrm/formWirelessTbl` | High
+48 | File | `/cart.php` | Medium
+49 | File | `/ccm/calendar/view_event` | High
+50 | File | `/cgi` | Low
+51 | File | `/cgi-bin/cstecgi.cgi` | High
+52 | File | `/cgi-bin/lighttpd.cgi` | High
+53 | File | `/cgi-bin/tosei_kikai.php` | High
+54 | ... | ... | ...
 
-There are 432 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 475 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -131,6 +137,7 @@ The following list contains _external sources_ which discuss the actor and the a
 * https://github.com/firehol/blocklist-ipsets/blob/master/geolite2_country/country_kp.netset
 * https://github.com/firehol/blocklist-ipsets/blob/master/ipip_country/ipip_country_kp.netset
 * https://hunt.io/blog/dprk-phishing-targets-naver-apple-domain-spoofing
+* https://www.jamf.com/blog/contagious-interview-trojanized-macos-installers/
 * https://www.microsoft.com/en-us/security/blog/2022/07/14/north-korean-threat-actor-targets-small-and-midsize-businesses-with-h0lygh0st-ransomware/
 * https://www.securonix.com/blog/analysis-of-devpopper-new-attack-campaign-targeting-software-developers-likely-associated-with-north-korean-threat-actors/
 * https://www.sentinelone.com/labs/contagious-interview-threat-actors-scout-cyber-intel-platforms-reveal-plans-and-ops/

@@ -3734,12 +3734,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-22 | Path Traversal | High
-2 | T1059 | CWE-88 | Argument Injection | High
-3 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
+1 | T1006 | CWE-22, CWE-425 | Path Traversal | High
+2 | T1059 | CWE-94 | Argument Injection | High
+3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 4 | ... | ... | ... | ...
 
-There are 7 more TTP items available. Please use our online service to access the data.
+There are 11 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -3747,13 +3747,22 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/addelivery.php` | High
-2 | File | `/admin/Add%20notice/add%20notice.php` | High
-3 | File | `/admin/index.php` | High
-4 | File | `/goform/formSetDDNS` | High
-5 | ... | ... | ...
+1 | File | `/Actions.php` | Medium
+2 | File | `/admin/` | Low
+3 | File | `/admin/add-category.php` | High
+4 | File | `/admin/bookings/view_booking.php` | High
+5 | File | `/admin/delete_s3.php` | High
+6 | File | `/admin/refreshToken` | High
+7 | File | `/ajax.php?action=delete_category` | High
+8 | File | `/api/admin/sys-file/upload` | High
+9 | File | `/api/GylOperator/LoadData` | High
+10 | File | `/api/v1/auth/existing-account-check` | High
+11 | File | `/boa/formWSC` | Medium
+12 | File | `/cgi-bin/cstecgi.cgi` | High
+13 | File | `/controller/admin.php` | High
+14 | ... | ... | ...
 
-There are 32 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 108 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

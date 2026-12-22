@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [AT](https://vuldb.com/country/at)
 * ...
 
-There are 10 more country items available. Please use our online service to access the data.
+There are 12 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -28,7 +28,7 @@ ID | IP address | Hostname | Campaign | Confidence
 5 | [41.128.181.199](https://vuldb.com/ip/41.128.181.199) | - | - | High
 6 | ... | ... | ... | ...
 
-There are 19 more IOC items available. Please use our online service to access the data.
+There are 20 more IOC items available. Please use our online service to access the data.
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -58,13 +58,14 @@ ID | Type | Indicator | Confidence
 7 | File | `/signin.php` | Medium
 8 | ... | ... | ...
 
-There are 52 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 54 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
 The following list contains _external sources_ which discuss the actor and the associated activities:
 
 * https://isc.sans.edu/diary/Guest+Diary+New+Malware+Libraries+means+New+Signatures/32986
+* https://urlhaus.abuse.ch/url/3916506/
 
 ## Literature
 

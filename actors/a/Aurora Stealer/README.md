@@ -1,19 +1,8 @@
 # Aurora Stealer - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the actor known as [Aurora Stealer](https://vuldb.com/?actor.aurora_stealer). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the actor known as [Aurora Stealer](https://vuldb.com/actor/aurora_stealer). The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor.aurora_stealer](https://vuldb.com/?actor.aurora_stealer)
-
-## Countries
-
-These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Aurora Stealer:
-
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* [CN](https://vuldb.com/?country.cn)
-* ...
-
-There are 1 more country items available. Please use our online service to access the data.
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor/aurora_stealer](https://vuldb.com/actor/aurora_stealer)
 
 ## IOC - Indicator of Compromise
 
@@ -21,95 +10,69 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Campaign | Confidence
 -- | ---------- | -------- | -------- | ----------
-1 | [2.232.150.231](https://vuldb.com/?ip.2.232.150.231) | 2-232-150-231.ip213.fastwebnet.it | - | High
-2 | [3.238.130.38](https://vuldb.com/?ip.3.238.130.38) | ec2-3-238-130-38.compute-1.amazonaws.com | - | Medium
-3 | [5.9.85.111](https://vuldb.com/?ip.5.9.85.111) | static.111.85.9.5.clients.your-server.de | - | High
-4 | [5.34.180.208](https://vuldb.com/?ip.5.34.180.208) | s28.friendhosting.net | - | High
-5 | [5.75.144.249](https://vuldb.com/?ip.5.75.144.249) | passbolt.purlab.de | - | High
-6 | [5.75.160.178](https://vuldb.com/?ip.5.75.160.178) | static.178.160.75.5.clients.your-server.de | - | High
-7 | [5.75.171.250](https://vuldb.com/?ip.5.75.171.250) | static.250.171.75.5.clients.your-server.de | - | High
-8 | [5.75.175.231](https://vuldb.com/?ip.5.75.175.231) | static.231.175.75.5.clients.your-server.de | - | High
-9 | [5.199.169.19](https://vuldb.com/?ip.5.199.169.19) | - | - | High
-10 | [9.152.217.95](https://vuldb.com/?ip.9.152.217.95) | - | - | High
-11 | [20.68.243.166](https://vuldb.com/?ip.20.68.243.166) | - | - | High
-12 | [23.88.97.138](https://vuldb.com/?ip.23.88.97.138) | static.138.97.88.23.clients.your-server.de | - | High
-13 | [37.220.87.8](https://vuldb.com/?ip.37.220.87.8) | ipn-37-220-87-8.artem-catv.ru | - | High
-14 | [37.220.87.13](https://vuldb.com/?ip.37.220.87.13) | ipn-37-220-87-13.artem-catv.ru | - | High
-15 | [37.220.87.50](https://vuldb.com/?ip.37.220.87.50) | ipn-37-220-87-50.artem-catv.ru | - | High
-16 | [41.216.182.181](https://vuldb.com/?ip.41.216.182.181) | - | - | High
-17 | [45.9.74.11](https://vuldb.com/?ip.45.9.74.11) | - | - | High
-18 | [45.9.74.87](https://vuldb.com/?ip.45.9.74.87) | - | - | High
-19 | [45.10.40.246](https://vuldb.com/?ip.45.10.40.246) | host-45-10-40-246.hosted-by-vdsina.ru | - | High
-20 | [45.15.156.7](https://vuldb.com/?ip.45.15.156.7) | - | - | High
-21 | [45.15.156.22](https://vuldb.com/?ip.45.15.156.22) | - | - | High
-22 | [45.15.156.24](https://vuldb.com/?ip.45.15.156.24) | - | - | High
-23 | [45.15.156.26](https://vuldb.com/?ip.45.15.156.26) | - | - | High
-24 | [45.15.156.33](https://vuldb.com/?ip.45.15.156.33) | - | - | High
-25 | [45.15.156.54](https://vuldb.com/?ip.45.15.156.54) | - | - | High
-26 | [45.15.156.59](https://vuldb.com/?ip.45.15.156.59) | - | - | High
-27 | [45.15.156.67](https://vuldb.com/?ip.45.15.156.67) | - | - | High
-28 | [45.15.156.70](https://vuldb.com/?ip.45.15.156.70) | - | - | High
-29 | [45.15.156.80](https://vuldb.com/?ip.45.15.156.80) | - | - | High
-30 | [45.15.156.83](https://vuldb.com/?ip.45.15.156.83) | - | - | High
-31 | [45.15.156.86](https://vuldb.com/?ip.45.15.156.86) | - | - | High
-32 | [45.15.156.97](https://vuldb.com/?ip.45.15.156.97) | - | - | High
-33 | [45.15.156.115](https://vuldb.com/?ip.45.15.156.115) | - | - | High
-34 | [45.15.156.130](https://vuldb.com/?ip.45.15.156.130) | - | - | High
-35 | [45.15.156.135](https://vuldb.com/?ip.45.15.156.135) | - | - | High
-36 | [45.15.156.140](https://vuldb.com/?ip.45.15.156.140) | - | - | High
-37 | [45.15.156.147](https://vuldb.com/?ip.45.15.156.147) | - | - | High
-38 | [45.15.156.151](https://vuldb.com/?ip.45.15.156.151) | - | - | High
-39 | [45.15.156.153](https://vuldb.com/?ip.45.15.156.153) | - | - | High
-40 | [45.15.156.158](https://vuldb.com/?ip.45.15.156.158) | - | - | High
-41 | [45.15.156.165](https://vuldb.com/?ip.45.15.156.165) | - | - | High
-42 | [45.15.156.172](https://vuldb.com/?ip.45.15.156.172) | - | - | High
-43 | [45.15.156.174](https://vuldb.com/?ip.45.15.156.174) | - | - | High
-44 | [45.15.156.175](https://vuldb.com/?ip.45.15.156.175) | - | - | High
-45 | [45.15.156.176](https://vuldb.com/?ip.45.15.156.176) | - | - | High
-46 | [45.15.156.182](https://vuldb.com/?ip.45.15.156.182) | - | - | High
-47 | [45.15.156.184](https://vuldb.com/?ip.45.15.156.184) | - | - | High
-48 | [45.15.156.187](https://vuldb.com/?ip.45.15.156.187) | - | - | High
-49 | [45.15.156.206](https://vuldb.com/?ip.45.15.156.206) | - | - | High
-50 | [45.15.156.209](https://vuldb.com/?ip.45.15.156.209) | - | - | High
-51 | [45.15.156.210](https://vuldb.com/?ip.45.15.156.210) | - | - | High
-52 | [45.15.156.219](https://vuldb.com/?ip.45.15.156.219) | - | - | High
-53 | [45.15.156.220](https://vuldb.com/?ip.45.15.156.220) | - | - | High
-54 | [45.15.156.221](https://vuldb.com/?ip.45.15.156.221) | - | - | High
-55 | [45.15.156.224](https://vuldb.com/?ip.45.15.156.224) | - | - | High
-56 | [45.15.156.234](https://vuldb.com/?ip.45.15.156.234) | - | - | High
-57 | [45.15.156.237](https://vuldb.com/?ip.45.15.156.237) | - | - | High
-58 | [45.15.156.242](https://vuldb.com/?ip.45.15.156.242) | - | - | High
-59 | [45.15.156.246](https://vuldb.com/?ip.45.15.156.246) | - | - | High
-60 | [45.15.156.249](https://vuldb.com/?ip.45.15.156.249) | - | - | High
+1 | [2.232.150.231](https://vuldb.com/ip/2.232.150.231) | 2-232-150-231.ip213.fastwebnet.it | - | High
+2 | [3.238.130.38](https://vuldb.com/ip/3.238.130.38) | ec2-3-238-130-38.compute-1.amazonaws.com | - | Medium
+3 | [5.9.85.111](https://vuldb.com/ip/5.9.85.111) | static.111.85.9.5.clients.your-server.de | - | High
+4 | [5.34.180.208](https://vuldb.com/ip/5.34.180.208) | s28.friendhosting.net | - | High
+5 | [5.75.144.249](https://vuldb.com/ip/5.75.144.249) | passbolt.purlab.de | - | High
+6 | [5.75.160.178](https://vuldb.com/ip/5.75.160.178) | static.178.160.75.5.clients.your-server.de | - | High
+7 | [5.75.171.250](https://vuldb.com/ip/5.75.171.250) | static.250.171.75.5.clients.your-server.de | - | High
+8 | [5.75.175.231](https://vuldb.com/ip/5.75.175.231) | static.231.175.75.5.clients.your-server.de | - | High
+9 | [5.199.169.19](https://vuldb.com/ip/5.199.169.19) | - | - | High
+10 | [9.152.217.95](https://vuldb.com/ip/9.152.217.95) | - | - | High
+11 | [20.68.243.166](https://vuldb.com/ip/20.68.243.166) | - | - | High
+12 | [23.88.97.138](https://vuldb.com/ip/23.88.97.138) | static.138.97.88.23.clients.your-server.de | - | High
+13 | [37.220.87.8](https://vuldb.com/ip/37.220.87.8) | ipn-37-220-87-8.artem-catv.ru | - | High
+14 | [37.220.87.13](https://vuldb.com/ip/37.220.87.13) | ipn-37-220-87-13.artem-catv.ru | - | High
+15 | [37.220.87.50](https://vuldb.com/ip/37.220.87.50) | ipn-37-220-87-50.artem-catv.ru | - | High
+16 | [41.216.182.181](https://vuldb.com/ip/41.216.182.181) | - | - | High
+17 | [45.9.74.11](https://vuldb.com/ip/45.9.74.11) | - | - | High
+18 | [45.9.74.87](https://vuldb.com/ip/45.9.74.87) | - | - | High
+19 | [45.10.40.246](https://vuldb.com/ip/45.10.40.246) | host-45-10-40-246.hosted-by-vdsina.ru | - | High
+20 | [45.15.156.7](https://vuldb.com/ip/45.15.156.7) | - | - | High
+21 | [45.15.156.22](https://vuldb.com/ip/45.15.156.22) | - | - | High
+22 | [45.15.156.24](https://vuldb.com/ip/45.15.156.24) | - | - | High
+23 | [45.15.156.26](https://vuldb.com/ip/45.15.156.26) | - | - | High
+24 | [45.15.156.33](https://vuldb.com/ip/45.15.156.33) | - | - | High
+25 | [45.15.156.54](https://vuldb.com/ip/45.15.156.54) | - | - | High
+26 | [45.15.156.59](https://vuldb.com/ip/45.15.156.59) | - | - | High
+27 | [45.15.156.67](https://vuldb.com/ip/45.15.156.67) | - | - | High
+28 | [45.15.156.70](https://vuldb.com/ip/45.15.156.70) | - | - | High
+29 | [45.15.156.80](https://vuldb.com/ip/45.15.156.80) | - | - | High
+30 | [45.15.156.83](https://vuldb.com/ip/45.15.156.83) | - | - | High
+31 | [45.15.156.86](https://vuldb.com/ip/45.15.156.86) | - | - | High
+32 | [45.15.156.97](https://vuldb.com/ip/45.15.156.97) | - | - | High
+33 | [45.15.156.115](https://vuldb.com/ip/45.15.156.115) | - | - | High
+34 | [45.15.156.130](https://vuldb.com/ip/45.15.156.130) | - | - | High
+35 | [45.15.156.135](https://vuldb.com/ip/45.15.156.135) | - | - | High
+36 | [45.15.156.140](https://vuldb.com/ip/45.15.156.140) | - | - | High
+37 | [45.15.156.147](https://vuldb.com/ip/45.15.156.147) | - | - | High
+38 | [45.15.156.151](https://vuldb.com/ip/45.15.156.151) | - | - | High
+39 | [45.15.156.153](https://vuldb.com/ip/45.15.156.153) | - | - | High
+40 | [45.15.156.158](https://vuldb.com/ip/45.15.156.158) | - | - | High
+41 | [45.15.156.165](https://vuldb.com/ip/45.15.156.165) | - | - | High
+42 | [45.15.156.172](https://vuldb.com/ip/45.15.156.172) | - | - | High
+43 | [45.15.156.174](https://vuldb.com/ip/45.15.156.174) | - | - | High
+44 | [45.15.156.175](https://vuldb.com/ip/45.15.156.175) | - | - | High
+45 | [45.15.156.176](https://vuldb.com/ip/45.15.156.176) | - | - | High
+46 | [45.15.156.182](https://vuldb.com/ip/45.15.156.182) | - | - | High
+47 | [45.15.156.184](https://vuldb.com/ip/45.15.156.184) | - | - | High
+48 | [45.15.156.187](https://vuldb.com/ip/45.15.156.187) | - | - | High
+49 | [45.15.156.206](https://vuldb.com/ip/45.15.156.206) | - | - | High
+50 | [45.15.156.209](https://vuldb.com/ip/45.15.156.209) | - | - | High
+51 | [45.15.156.210](https://vuldb.com/ip/45.15.156.210) | - | - | High
+52 | [45.15.156.219](https://vuldb.com/ip/45.15.156.219) | - | - | High
+53 | [45.15.156.220](https://vuldb.com/ip/45.15.156.220) | - | - | High
+54 | [45.15.156.221](https://vuldb.com/ip/45.15.156.221) | - | - | High
+55 | [45.15.156.224](https://vuldb.com/ip/45.15.156.224) | - | - | High
+56 | [45.15.156.234](https://vuldb.com/ip/45.15.156.234) | - | - | High
+57 | [45.15.156.237](https://vuldb.com/ip/45.15.156.237) | - | - | High
+58 | [45.15.156.242](https://vuldb.com/ip/45.15.156.242) | - | - | High
+59 | [45.15.156.246](https://vuldb.com/ip/45.15.156.246) | - | - | High
+60 | [45.15.156.249](https://vuldb.com/ip/45.15.156.249) | - | - | High
 61 | ... | ... | ... | ...
 
 There are 239 more IOC items available. Please use our online service to access the data.
-
-## TTP - Tactics, Techniques, Procedures
-
-_Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK techniques used by _Aurora Stealer_. This data is unique as it uses our predictive model for actor profiling.
-
-ID | Technique | Weakness | Description | Confidence
--- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-21 | Path Traversal | High
-2 | T1059.007 | CWE-79 | Basic Cross Site Scripting | High
-3 | T1068 | CWE-284 | Execution with Unnecessary Privileges | High
-4 | ... | ... | ... | ...
-
-There are 9 more TTP items available. Please use our online service to access the data.
-
-## IOA - Indicator of Attack
-
-These _indicators of attack_ (IOA) list the potential fragments used for technical activities like reconnaissance, exploitation, privilege escalation, and exfiltration by Aurora Stealer. This data is unique as it uses our predictive model for actor profiling.
-
-ID | Type | Indicator | Confidence
--- | ---- | --------- | ----------
-1 | File | `/backend/doc/his_doc_update-account.php` | High
-2 | File | `/mobileredir/openApp.jsp` | High
-3 | File | `config.xml` | Medium
-4 | ... | ... | ...
-
-There are 7 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -312,9 +275,9 @@ The following list contains _external sources_ which discuss the actor and the a
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

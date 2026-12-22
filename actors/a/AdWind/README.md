@@ -13,7 +13,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 * [GB](https://vuldb.com/country/gb)
 * ...
 
-There are 18 more country items available. Please use our online service to access the data.
+There are 17 more country items available. Please use our online service to access the data.
 
 ## IOC - Indicator of Compromise
 
@@ -56,7 +56,8 @@ ID | IP address | Hostname | Campaign | Confidence
 33 | [51.254.21.25](https://vuldb.com/ip/51.254.21.25) | ip25.ip-51-254-21.eu | - | High
 34 | [65.99.225.111](https://vuldb.com/ip/65.99.225.111) | hv36svg168.neubox.net | - | High
 35 | [66.154.111.3](https://vuldb.com/ip/66.154.111.3) | - | - | High
-36 | ... | ... | ... | ...
+36 | [67.215.4.74](https://vuldb.com/ip/67.215.4.74) | - | - | High
+37 | ... | ... | ... | ...
 
 There are 142 more IOC items available. Please use our online service to access the data.
 
@@ -66,14 +67,14 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-21, CWE-22, CWE-24, CWE-25 | Path Traversal | High
+1 | T1006 | CWE-22, CWE-24, CWE-25 | Path Traversal | High
 2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
 3 | T1059 | CWE-88, CWE-94, CWE-1321 | Argument Injection | High
 4 | T1059.007 | CWE-79, CWE-80, CWE-85 | Basic Cross Site Scripting | High
 5 | T1068 | CWE-264, CWE-269, CWE-284 | Execution with Unnecessary Privileges | High
 6 | ... | ... | ... | ...
 
-There are 21 more TTP items available. Please use our online service to access the data.
+There are 20 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -90,45 +91,45 @@ ID | Type | Indicator | Confidence
 7 | File | `/admin/categories/save` | High
 8 | File | `/admin/contact-us.php` | High
 9 | File | `/admin/delete_user.php` | High
-10 | File | `/admin/index.php` | High
-11 | File | `/admin/newsletterdel.php` | High
-12 | File | `/admin/pages/` | High
-13 | File | `/admin/positions.php` | High
-14 | File | `/admin/receipt.php` | High
-15 | File | `/admin/search-appointment.php` | High
-16 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=0` | High
-17 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=1` | High
-18 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
-19 | File | `/Administrator/PHP/AdminEditUser.php` | High
-20 | File | `/Administrator/PHP/AdminReply.php` | High
-21 | File | `/admins` | Low
-22 | File | `/adv_mac_filter.php` | High
-23 | File | `/ajax.php?action=login` | High
-24 | File | `/ajax/getBasicInfo.php` | High
-25 | File | `/api/admin/system/store/order/list` | High
-26 | File | `/api/controllers/merchant/shop/PosterController.php` | High
-27 | File | `/api/files/recipepictures/` | High
-28 | File | `/api/v2/open/rowsInfo` | High
-29 | File | `/api/v4/users/ids` | High
-30 | File | `/app/register.php?action=reg` | High
-31 | File | `/apply.cgi` | Medium
-32 | File | `/authentication.cgi` | High
-33 | File | `/bbdms/sign-up.php` | High
-34 | File | `/boaform/formSamba` | High
-35 | File | `/boafrm/formDdns` | High
-36 | File | `/boafrm/formTracerouteDiagnosticRun` | High
-37 | File | `/boafrm/formVpnConfigSetup` | High
-38 | File | `/car.php` | Medium
-39 | File | `/cgi-bin/cstecgi.cgi` | High
-40 | File | `/cgi-bin/wlogin.cgi` | High
-41 | File | `/clientdetails/admin/regester.php` | High
-42 | File | `/core/admin/categories.php` | High
-43 | File | `/debug/pprof` | Medium
-44 | File | `/detailtransac.php` | High
-45 | File | `/dev/ptpX` | Medium
-46 | File | `/editeddonor.php` | High
-47 | File | `/editprofile.php` | High
-48 | File | `/etc/shadow` | Medium
+10 | File | `/admin/fetch_product_details.php` | High
+11 | File | `/admin/index.php` | High
+12 | File | `/admin/newsletterdel.php` | High
+13 | File | `/admin/pages/` | High
+14 | File | `/admin/positions.php` | High
+15 | File | `/admin/project/update/2` | High
+16 | File | `/admin/receipt.php` | High
+17 | File | `/admin/search-appointment.php` | High
+18 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=0` | High
+19 | File | `/admind45f74adbd95.php?c=field&m=add&rname=site&rid=1&page=1` | High
+20 | File | `/Administrator/PHP/AdminDeleteUser.php` | High
+21 | File | `/Administrator/PHP/AdminEditUser.php` | High
+22 | File | `/Administrator/PHP/AdminReply.php` | High
+23 | File | `/admins` | Low
+24 | File | `/adplanet/PlanetUser` | High
+25 | File | `/adv_mac_filter.php` | High
+26 | File | `/ajax.php?action=login` | High
+27 | File | `/ajax/getBasicInfo.php` | High
+28 | File | `/api/admin/system/store/order/list` | High
+29 | File | `/api/controllers/merchant/shop/PosterController.php` | High
+30 | File | `/api/files/recipepictures/` | High
+31 | File | `/api/v2/open/rowsInfo` | High
+32 | File | `/app/register.php?action=reg` | High
+33 | File | `/authentication.cgi` | High
+34 | File | `/bbdms/sign-up.php` | High
+35 | File | `/boaform/formSamba` | High
+36 | File | `/boafrm/formDdns` | High
+37 | File | `/boafrm/formTracerouteDiagnosticRun` | High
+38 | File | `/boafrm/formVpnConfigSetup` | High
+39 | File | `/car.php` | Medium
+40 | File | `/cgi-bin/cstecgi.cgi` | High
+41 | File | `/cgi-bin/wlogin.cgi` | High
+42 | File | `/clientdetails/admin/regester.php` | High
+43 | File | `/core/admin/categories.php` | High
+44 | File | `/debug/pprof` | Medium
+45 | File | `/detailtransac.php` | High
+46 | File | `/dev/ptpX` | Medium
+47 | File | `/editeddonor.php` | High
+48 | File | `/editprofile.php` | High
 49 | File | `/farm/product.php` | High
 50 | File | `/foreigner-search.php` | High
 51 | File | `/forum/away.php` | High
@@ -136,10 +137,9 @@ ID | Type | Indicator | Confidence
 53 | File | `/function.php` | High
 54 | File | `/gallery/api/status/` | High
 55 | File | `/goform/AdvSetLanip` | High
-56 | File | `/goform/AdvSetMacMtuWa` | High
-57 | ... | ... | ...
+56 | ... | ... | ...
 
-There are 501 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 487 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

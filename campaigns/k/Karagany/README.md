@@ -1,16 +1,16 @@
 # Karagany - Cyber Threat Intelligence
 
-These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/?kb.cti) of the campaign known as _Karagany_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
+These _indicators_ were reported, collected, and generated during the [VulDB CTI analysis](https://vuldb.com/kb/cti) of the campaign known as _Karagany_. The _activity monitoring_ correlates data from social media, forums, chat rooms, and darknet markets. It helps to determine associated actors, specific activities, expected intentions, emerging research, and ongoing attacks. Our unique _predictive model_ uses _big data_ to forecast activities and their characteristics.
 
-_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/?actor](https://vuldb.com/?actor)
+_Live data_ and more _analysis capabilities_ are available at [https://vuldb.com/actor](https://vuldb.com/actor)
 
 ## Countries
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with Karagany:
 
-* [US](https://vuldb.com/?country.us)
-* [RU](https://vuldb.com/?country.ru)
-* [GB](https://vuldb.com/?country.gb)
+* [US](https://vuldb.com/country/us)
+* [RU](https://vuldb.com/country/ru)
+* [GB](https://vuldb.com/country/gb)
 * ...
 
 There are 6 more country items available. Please use our online service to access the data.
@@ -21,7 +21,7 @@ These _actors_ are associated with Karagany or other actors linked to the campai
 
 ID | Actor | Confidence
 -- | ----- | ----------
-1 | [Dragonfly](https://vuldb.com/?actor.dragonfly) | High
+1 | [Dragonfly](https://vuldb.com/actor/dragonfly) | High
 
 ## IOC - Indicator of Compromise
 
@@ -29,9 +29,9 @@ These _indicators of compromise_ (IOC) indicate associated network resources whi
 
 ID | IP address | Hostname | Actor | Confidence
 -- | ---------- | -------- | ----- | ----------
-1 | [5.135.104.77](https://vuldb.com/?ip.5.135.104.77) | - | [Dragonfly](https://vuldb.com/?actor.dragonfly) | High
-2 | [185.103.110.210](https://vuldb.com/?ip.185.103.110.210) | server-185-103-110-210.creanova.org | [Dragonfly](https://vuldb.com/?actor.dragonfly) | High
-3 | [188.42.223.39](https://vuldb.com/?ip.188.42.223.39) | ip.theideahosting.local | [Dragonfly](https://vuldb.com/?actor.dragonfly) | High
+1 | [5.135.104.77](https://vuldb.com/ip/5.135.104.77) | - | [Dragonfly](https://vuldb.com/actor/dragonfly) | High
+2 | [185.103.110.210](https://vuldb.com/ip/185.103.110.210) | server-185-103-110-210.creanova.org | [Dragonfly](https://vuldb.com/actor/dragonfly) | High
+3 | [188.42.223.39](https://vuldb.com/ip/188.42.223.39) | ip.theideahosting.local | [Dragonfly](https://vuldb.com/actor/dragonfly) | High
 
 ## TTP - Tactics, Techniques, Procedures
 
@@ -60,7 +60,7 @@ ID | Type | Indicator | Confidence
 6 | File | `14all.cgi/14all-1.1.cgi/traffic.cgi/mrtg.cgi` | High
 7 | ... | ... | ...
 
-There are 43 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 48 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
@@ -72,9 +72,9 @@ The following list contains _external sources_ which discuss the campaign and th
 
 The following _articles_ explain our unique predictive cyber threat intelligence:
 
-* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/?kb.cti)
+* [VulDB Cyber Threat Intelligence Documentation](https://vuldb.com/kb/cti)
 * [Cyber Threat Intelligence - Early Anticipation of Attacks](https://www.scip.ch/en/?labs.20201022)
 
 ## License
 
-(c) [1997-2026](https://vuldb.com/?kb.changelog) by [vuldb.com](https://vuldb.com/?kb.about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/?kb.faq), read the [documentation](https://vuldb.com/?kb) or [contact us](https://vuldb.com/?contact)!
+(c) [1997-2026](https://vuldb.com/kb/changelog) by [vuldb.com](https://vuldb.com/kb/about). All data on this page is shared under the license [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). Questions? Check the [FAQ](https://vuldb.com/kb/faq), read the [documentation](https://vuldb.com/kb) or [contact us](https://vuldb.com/contact)!

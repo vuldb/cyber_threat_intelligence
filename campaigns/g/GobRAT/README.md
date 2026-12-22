@@ -8,9 +8,9 @@ _Live data_ and more _analysis capabilities_ are available at [https://vuldb.com
 
 These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. access by proxy) associated with GobRAT:
 
-* [CN](https://vuldb.com/country/cn)
 * [US](https://vuldb.com/country/us)
-* [RU](https://vuldb.com/country/ru)
+* [CN](https://vuldb.com/country/cn)
+* [GB](https://vuldb.com/country/gb)
 * ...
 
 There are 5 more country items available. Please use our online service to access the data.
@@ -82,12 +82,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1006 | CWE-21, CWE-22, CWE-24, CWE-37, CWE-425 | Path Traversal | High
-2 | T1055 | CWE-74 | Improper Neutralization of Data within XPath Expressions | High
-3 | T1059 | CWE-94 | Argument Injection | High
+1 | T1006 | CWE-425 | Path Traversal | High
+2 | T1059 | CWE-94 | Argument Injection | High
+3 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
 4 | ... | ... | ... | ...
 
-There are 13 more TTP items available. Please use our online service to access the data.
+There are 7 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -95,16 +95,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/ajax` | Low
-2 | File | `/auth_files/photo/` | High
-3 | File | `/cgi-bin/mainfunction.cgi/apmcfgupload` | High
-4 | File | `/etc/passwd` | Medium
-5 | File | `/h/autoSaveDraft` | High
-6 | File | `/queryDevInfo` | High
-7 | File | `/service/upload` | High
-8 | ... | ... | ...
+1 | File | `/auth_files/photo/` | High
+2 | File | `/cgi-bin/mainfunction.cgi/apmcfgupload` | High
+3 | File | `/uncpath/` | Medium
+4 | ... | ... | ...
 
-There are 54 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 18 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

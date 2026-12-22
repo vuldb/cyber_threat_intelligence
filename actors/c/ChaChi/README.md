@@ -10,7 +10,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [US](https://vuldb.com/country/us)
 * [CN](https://vuldb.com/country/cn)
-* [RU](https://vuldb.com/country/ru)
+* [GB](https://vuldb.com/country/gb)
 * ...
 
 There are 18 more country items available. Please use our online service to access the data.
@@ -64,36 +64,37 @@ ID | Type | Indicator | Confidence
 10 | File | `/cgi-bin/mesh.cgi?page=upgrade` | High
 11 | File | `/cgi-bin/touchlist_sync.cgi` | High
 12 | File | `/classes/Master.php` | High
-13 | File | `/etc/quagga` | Medium
-14 | File | `/export` | Low
-15 | File | `/foms/routers/place-order.php` | High
-16 | File | `/forms/doLogin` | High
-17 | File | `/get_getnetworkconf.cgi` | High
-18 | File | `/guestbook` | Medium
-19 | File | `/index.php` | Medium
-20 | File | `/intrams_sams/manage_student.php` | High
-21 | File | `/librarian/bookdetails.php` | High
-22 | File | `/manage_sy.php` | High
-23 | File | `/messageboard/view.php` | High
-24 | File | `/nova/bin/detnet` | High
-25 | File | `/opensis/modules/users/Staff.php` | High
-26 | File | `/orrs/admin/reservations/view_details.php` | High
-27 | File | `/php_action/createUser.php` | High
-28 | File | `/plugins/servlet/gadgets/makeRequest` | High
-29 | File | `/product.php` | Medium
-30 | File | `/REBOOTSYSTEM` | High
-31 | File | `/req_password_user.php` | High
-32 | File | `/schedule_edit1.php` | High
-33 | File | `/services` | Medium
-34 | File | `/Setting/change_password_save` | High
-35 | File | `/smsa/add_class_submit.php` | High
-36 | File | `/spip.php` | Medium
-37 | File | `/stockmovment/stockmovment/delete/` | High
-38 | File | `/student-view.php` | High
-39 | File | `/tmp` | Low
-40 | ... | ... | ...
+13 | File | `/data/data/com.phonepe.app/databases/` | High
+14 | File | `/etc/quagga` | Medium
+15 | File | `/export` | Low
+16 | File | `/foms/routers/place-order.php` | High
+17 | File | `/forms/doLogin` | High
+18 | File | `/get_getnetworkconf.cgi` | High
+19 | File | `/guestbook` | Medium
+20 | File | `/index.php` | Medium
+21 | File | `/intrams_sams/manage_student.php` | High
+22 | File | `/librarian/bookdetails.php` | High
+23 | File | `/manage_sy.php` | High
+24 | File | `/messageboard/view.php` | High
+25 | File | `/nova/bin/detnet` | High
+26 | File | `/OpenPublicCourse.aspx` | High
+27 | File | `/opensis/modules/users/Staff.php` | High
+28 | File | `/orrs/admin/reservations/view_details.php` | High
+29 | File | `/php_action/createUser.php` | High
+30 | File | `/plugins/servlet/gadgets/makeRequest` | High
+31 | File | `/product.php` | Medium
+32 | File | `/REBOOTSYSTEM` | High
+33 | File | `/req_password_user.php` | High
+34 | File | `/reviewer_0/admins/assessments/databank/btn_functions.php?action=add` | High
+35 | File | `/schedule_edit1.php` | High
+36 | File | `/services` | Medium
+37 | File | `/Setting/change_password_save` | High
+38 | File | `/smsa/add_class_submit.php` | High
+39 | File | `/spip.php` | Medium
+40 | File | `/stockmovment/stockmovment/delete/` | High
+41 | ... | ... | ...
 
-There are 345 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 354 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 

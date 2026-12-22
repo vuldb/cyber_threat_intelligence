@@ -10,7 +10,7 @@ These _countries_ are directly (e.g. origin of attacks) or indirectly (e.g. acce
 
 * [US](https://vuldb.com/country/us)
 * [RU](https://vuldb.com/country/ru)
-* [GB](https://vuldb.com/country/gb)
+* [ES](https://vuldb.com/country/es)
 * ...
 
 There are 1 more country items available. Please use our online service to access the data.
@@ -78,12 +78,12 @@ _Tactics, techniques, and procedures_ (TTP) summarize the suspected MITRE ATT&CK
 
 ID | Technique | Weakness | Description | Confidence
 -- | --------- | -------- | ----------- | ----------
-1 | T1059 | CWE-94 | Argument Injection | High
-2 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
-3 | T1202 | CWE-77 | Command Shell in Externally Accessible Directory | High
+1 | T1059.007 | CWE-79, CWE-80 | Basic Cross Site Scripting | High
+2 | T1449.003 | CWE-1333 | Inefficient Regular Expression Complexity | High
+3 | T1505 | CWE-89 | SQL Injection | High
 4 | ... | ... | ... | ...
 
-There are 6 more TTP items available. Please use our online service to access the data.
+There are 2 more TTP items available. Please use our online service to access the data.
 
 ## IOA - Indicator of Attack
 
@@ -91,13 +91,12 @@ These _indicators of attack_ (IOA) list the potential fragments used for technic
 
 ID | Type | Indicator | Confidence
 -- | ---- | --------- | ----------
-1 | File | `/admin/emp-profile-avatar.php` | High
-2 | File | `/admin/SysModule/upload/ajaxmodel/upload/uploadfilepath/sysmodule_1` | High
-3 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
-4 | File | `/backend/admin/his_admin_register_patient.php` | High
-5 | ... | ... | ...
+1 | File | `/admin/search-appointment.php` | High
+2 | File | `/backend/admin/his_admin_add_lab_equipment.php` | High
+3 | File | `/backend/admin/his_admin_register_patient.php` | High
+4 | ... | ... | ...
 
-There are 33 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
+There are 18 more IOA items available (file, library, argument, input value, pattern, network port). Please use our online service to access the data.
 
 ## References
 
